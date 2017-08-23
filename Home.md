@@ -2,7 +2,7 @@
 
 ## Pré-rastreabilidade
 
-### Primeira Reunião
+### Primeira Reunião - 20/08/2017
 
 #### Definindo as estratégias
 
@@ -15,8 +15,8 @@
 ##### Começar com RichPicture? Qual seria o foco?
 
 <p align='justify'>
-&nbsp;&nbsp;&nbsp;&nbsp;A intenção inicialmente era de começar desenhando os rich pictures. Porém, ainda não tinhamos informações suficientes sobre a ferramenta e o seu contexto.
-</p>
+&nbsp;&nbsp;&nbsp;&nbsp;A intenção inicial era de começar desenhando os rich pictures. Nesse momento, percebemos duas duas visões importantes, uma mais abrangente, relacionada à empresa que adotaria a ferramenta, e a outra, em um contexto mais específico, relacionada ao funcionário que teria de se adaptar com a nova tecnologia. Porém, ainda não tinhamos informações suficientes sobre a ferramenta e o seu contexto para elaborarmos algum artefato (um Rich Picture, por exemplo).
+ </p>
 
 
 #### Investigando a ferramenta
@@ -31,10 +31,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Enquanto isso, membros do time anotavam aspectos importantes em rascunhos para posterior discussão.	Algumas informações utilizamos ainda para essa etapa de conhecimento da ferramenta:
 </p>
 
-* Várias integrações com outras ferramentas
-* Flexibilidade de autorizações
-* Pensado para grupos e sub-grupos
-* SLACK (Searchable Log of All Conversation and Knowledge)
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;Durante a coleta de informações sobre o Slack, nos
+
+</p>
+
+* Várias integrações com outras ferramentas;
+* Flexibilidade de autorizações;
+* Pensado para grupos e sub-grupos;
+* SLACK ("Searchable Log of All Conversation and Knowledge").
 
 ##### Para quem ele foi feito?
 
@@ -46,12 +51,15 @@
 * É uma ferramenta para desenvolvedores?
 * Seu foco é a troca de mensagens?
 
-<p align='justify'>
-&nbsp;&nbsp;&nbsp;&nbsp;Ao avaliar o site do Slack e sua história como start-up, descobrimos que ele, na verdade, une diversos recursos para o auxílio no controle de projetos no âmbito corporativo.
-</p>
+
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;Antes de pesquisar a história de criação do Slack, surgiu um debate entre os integrantes sobre o possível público alvo que a ferramenta buscava atingir. Alguns membros acreditavam que ela tinha como objetivo atender as demandas de grupos de desenvolvedores de software enquanto outros pensavam que a ferramenta auxiliaria um grupo mais genérico.
 
 <p align='justify'>
-&nbsp;&nbsp;&nbsp;&nbsp;Com isso, foi notado que ele não tinha como foco apenas mensagens ou desenvolvedores. Ele facilita a comunicação entre grupos e subgrupos, além de oferecer integração com diversas outras ferramentas como google docs, trello e polly, além das ferramentas para desenvolvedores como github, travis e codeclimate.	
+<p align='justify'>
+&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, ao avaliar o site do Slack e sua história como start-up, descobrimos que ele, na verdade, une diversos recursos para o auxílio no controle de projetos no âmbito corporativo.
+</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, foi notado que ele não tinha como foco apenas mensagens ou desenvolvedores. Ele facilita a comunicação entre grupos e subgrupos, além de oferecer integração com diversas outras ferramentas como google docs, trello e polly, além das ferramentas para desenvolvedores como github, travis e codeclimate.
 </p>
 
 <p align='justify'>
@@ -70,13 +78,46 @@
 ##### Modelo de argumentação
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao.png" width=800></img>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Uma nova ferramenta de comunicação será implantada numa empresa hipotética. Alguns funcionários discutem sobre essa decisão:
 
-### Segunda Reunião
+* i(f1): “A nova ferramenta irá nos ajudar a terminar o projeto antes do prazo.”
 
-#### Rich Picture 1 v2
+* i(f2): “Essa nova ferramenta irá agilizar a distribuição de tarefas entre os novos integrantes do grupo.”
+
+* i(f3): “A boa distribuição de tarefas irá balancear o trabalho entre os membro do grupo.”
+
+* i(f4): “Na verdade, a nova ferramenta irá nos atrasar pois seu uso é complicado.”
+
+* i(f5): “E não será fornecido nenhum treinamento sobre ela.”
+
+
+
+
+### Segunda Reunião - 22/08/2017
+
+#### Definindo as estratégias
+
+##### Forma de trabalho
+
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;Após a primeira dinâmica de grupo, onde a professora Milene fez suas ressalvas acerca do artefatos produzidos, o grupo decidiu se reunir novamente para concretizar quais seriam as possíveis melhorias propostas, pois as ideias ainda não estavam alinhadas.
+</p>
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;No início da reunião, pensamos e debatemos maneiras de aplicar as mudanças sugeridas pela professora Milene. Primeiramente, buscamos compreender os conceitos citados pela professora, principalmente o da "pré-rastreabilidade". Ao pesquisar sobre o conceito, nos deparamos com um trabalho acadêmico que poderia auxiliar na reformulação dos rich pictures.  
+</p>
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;Na continuação da reunião, criamos um repositório no Github e documentamos na wiki as decisões e estratégias adotadas desde a primeira reunião realizadas.
+</p>
+
+#### Melhorias dos artefatos
+<p align="justify">
+&nbsp;&nbsp;&nbsp;&nbsp;Após analisar algumas opções levantadas sobre como melhorar o rich picture, foi decidido a implantação do slack no rich picture através do mapeamento de suas funcionalidades, ligando os problemas do contexto empresarial descritos anteriormente.
+</p>
+
+#### Rich Picture 1.1
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_compania_v2.png" width=800></img>
 
-#### Rich Picture 2 v2
+#### Rich Picture 2.1
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2.png" width=800></img>
