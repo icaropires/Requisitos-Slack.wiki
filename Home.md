@@ -18,6 +18,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;A intenção inicialmente era de começar desenhando os rich pictures. Porém, ainda não tinhamos informações suficientes sobre a ferramenta e o seu contexto.
 </p>
 
+
 #### Investigando a ferramenta
 
 ##### Vamos criar um time no Slack!
@@ -71,3 +72,11 @@
 
 
 ### Segunda Reunião
+
+#### Rich Picture 1 v2
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_compania_v2.png" width=800></img>
+
+#### Rich Picture 2 v2
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2" width=800></img>
