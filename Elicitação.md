@@ -31,7 +31,7 @@ Visando a priorização de usuários mais relevantes, identificamos através de 
 
 #### Entrevista
 <p align='justify'>
-Após sugestão de um dos membros do grupo, optamos por entrevistar o Rafael Bragança, um dos membros da Orc'hestra, empresa Júnior de Software da FGA, com o intuito de mapear como se dá a comunicação entre os membros da empresa. Além disso, iremos entrevistar uma outra empresa júnior que não utiliza a ferramenta Slack, para, dessa forma, incitar a utilização da mesma.  
+Após sugestão de um dos membros do grupo, optamos por entrevistar um ex-membro da Orc'hestra, empresa Júnior de Software da FGA, com o intuito de mapear como se dá a comunicação entre os membros da empresa. Além disso, iremos entrevistar uma outra empresa júnior que não utiliza a ferramenta Slack, para, dessa forma, incitar a utilização da mesma.
 </p>
 
 #### Questionário
@@ -42,5 +42,11 @@ A abordagem do questionário será necessária para que possamos levantar quest�
 #### Introspecção
 
 <p align='justify'>
-A introspecção pode ser útil para esta fase de elicitação dos requisitos do Slack pois, como os membros do grupo fazem parte de uma área de atuação na qual o slack começou a ser difundido ([Quem usa o Slack](https://tecnoblog.net/179267/slack-motivos-para-usar/)), torna-se mais fácil a reflexão das experiências reais dos interessados.
+A introspecção pode ser útil para esta fase de elicitação dos requisitos do Slack pois, como os membros do grupo fazem parte de uma área de atuação na qual o slack começou a ser difundido, torna-se mais fácil a reflexão das experiências reais dos interessados.
+</p>
+
+#### Observação Participativa
+
+<p align='justify'>
+Optamos por utilizar o Slack na organização do nosso projeto, aprendendo o máximo de seus recursos e integrando o máximo de ferramentas aplicáveis ao nosso projeto.
 </p>
