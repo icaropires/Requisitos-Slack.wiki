@@ -66,14 +66,14 @@ Das pessoas que não cursam Engenharia de Software, 1 achou difícil utilizar o 
 ### MoSCoW segundo as votações
 
 <p align='justify'>
-Baseado na avaliação feita pelas pessoas que responderam o quesitonário onde era pedido para que elas pontuassem as funcionalidades do Slack entre os níveis: "Pouco importante", "Razoavelmente importante", "Importante" e "Muito importante"; criamos a tabela abaixo:
+Baseado na avaliação feita pelas pessoas que responderam o quesitonário, onde era pedido para que elas pontuassem as funcionalidades do Slack entre os níveis: "Pouco importante", "Razoavelmente importante", "Importante" e "Muito importante"; criamos a tabela abaixo:
 </p>
 
-|                            | Must      | Should         |Could |        Won't   |
+|                            | MI      | I         |RI|       PI   |
 |:-------------------------- | :-------- | :------------- | :--- | :------------- |
 | Divisão do time em channels| 32  | 3 | 2 |        0        |
 | Threads                    | 13 |  5     |   8   |    1  |
-| "Pinar" mensagens          | 18  |  11       |   3   |    2  |
+| "Pinar" mensagens          | 18  |  11       |   3  |    2  |
 |Mensagens diretas (privada) |      25     |        9        |   2   |  2    |
 |Bot                         |     11      |         11       |    7  |  5   |
 |API                         |     8      |        4        |   9   |   4   |
@@ -82,7 +82,33 @@ Baseado na avaliação feita pelas pessoas que responderam o quesitonário onde 
 |Estatística gera|11|8|10|3|
 |Compartilhamento de arquivos|32|6|0|0|
 |Integração de outras ferramentas|29|8|0|0||
-* Os valores apresentados representam o número de pessoas que votaram em cada nível (Must = "Muito importante", Should = "Importante", Could = "Razoavelmente Importante", Won't = "Pouco importante")
+<p align="justify">* Os valores apresentados representam o número de pessoas que votaram em cada nível (MI = "Muito importante", I = "Importante", RI = "Razoavelmente Importante", PI = "Pouco importante")</p>
+
+<p align="justify">
+Dessa maneira, a partir desses dados coletados, estabelecemos a prioridade das funcionalidades segundo o método MoSCoW. Assim, foi considerado que o nível de prioridade é decidido pela quantidade de votos em cada grau de importância e que esses graus equivalem as categorias do MoSCoW, ou seja, "Muito importante" equivale a "Must", "Importante" a "Should", "Razoavelmente importante" a "Could" e "Pouco importante" a "Won't".
+
+Como resultado, se obtêm a tabela abaixo:
+</p>
+
+|                            | Must      | Should         |Could|       Won't|
+|:-------------------------- | :--------: | :-------------: | :---: | :-------------: |
+| Divisão do time em channels|  X  | | |                |
+| Threads                    | X |       |     |      |
+| "Pinar" mensagens          | X |        |      |     |
+|Mensagens diretas (privada) |   X    |                |     |     |
+|Bot *              |     X      |              |     |    |
+|API                       |        |               |   X   |      |
+|Adicionar mensagens/channels ao favoritos||X|||
+|Adicionar reações as mensagens||||X|
+|Estatística gera|X||||
+|Compartilhamento de arquivos|X||||
+|Integração de outras ferramentas|X|||||
+
+<p align="justify">
+* No caso de empate entre níveis de importância, foi decidido que o grau mais alto seria preponderante.
+</p>
+
+
 
 ### Problemas de comunicação de equipes
 
