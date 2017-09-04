@@ -50,3 +50,40 @@ A introspecção pode ser útil para esta fase de elicitação dos requisitos do
 <p align='justify'>
 Optamos por utilizar o Slack na organização do nosso projeto, aprendendo o máximo de seus recursos e integrando o máximo de ferramentas aplicáveis ao nosso projeto.
 </p>
+
+## Aplicação da estratégia
+
+### Perfil das pessoas que usam o Slack
+
+<p align='justify'>
+Analisando os dados foi descoberto que, de 67 pessoas que responderam o questionário, 53.7% (36 pessoas) utilizam o slack sendo que, dessas 36 pessoas, 29 cursam Engenharia de Software. Porém, apenas 6 pessoas que cursam Engenharia de Software e usam o Slack relataram que o Slack é/foi a principal ferramenta utilizada pelas equipes no qual participaram.
+</p>
+
+<p align='justify'>
+Das pessoas que não cursam Engenharia de Software, 1 achou difícil utilizar o Slack, 1 achou de dificuldade média e 5 fácil sendo que nenhuma delas usou o tutorial do Slack.
+</p>
+
+### MoSCoW segundo as votações
+
+<p align='justify'>
+Baseado na avaliação feita pelas pessoas que responderam o quesitonário onde era pedido para que elas pontuassem as funcionalidades do Slack entre os níveis: "Pouco importante", "Razoavelmente importante", "Importante" e "Muito importante"; criamos a tabela abaixo:
+</p>
+
+|                            | Must      | Should         |Could |        Won't   |
+|:-------------------------- | :-------- | :------------- | :--- | :------------- |
+| Divisão do time em channels| 32  | 3 | 2 |        0        |
+| Threads                    | 13 |  5     |   8   |    1  |
+| "Pinar" mensagens          | 18  |  11       |   3   |    2  |
+|Mensagens diretas (privada) |      25     |        9        |   2   |  2    |
+|Bot                         |     11      |         11       |    7  |  5   |
+|API                         |     8      |        4        |   9   |   4   |
+|Adicionar mensagens/channels ao favoritos|8|11|5|8|
+|Adicionar reações as mensagens|5|6|11|12|
+|Estatística gera|11|8|10|3|
+|Compartilhamento de arquivos|32|6|0|0|
+|Integração de outras ferramentas|29|8|0|0||
+* Os valores apresentados representam o número de pessoas que votaram em cada nível (Must = "Muito importante", Should = "Importante", Could = "Razoavelmente Importante", Won't = "Pouco importante")
+
+### Problemas de comunicação de equipes
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/problemas.png" width=800></img>
