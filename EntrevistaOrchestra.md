@@ -19,7 +19,7 @@ O entrevistado foi o Paulo Markes Rodrigues de Oliveira Calado, graduando de Eng
 <li>2ª etapa: Quais foram os meios de comunicação já utilizados na empresa?</li>
 </ul>
 <p align='justify'>
-A empresa já utilizou WhatsApp, Telegram, Slack e Discord. pararam no telegram por estar havendo uma indecisão muito viciosa.
+A empresa já utilizou WhatsApp, Telegram, Slack e Discord.
 </p>
 
 <ul>
