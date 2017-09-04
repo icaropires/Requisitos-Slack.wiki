@@ -86,4 +86,8 @@ Baseado na avaliação feita pelas pessoas que responderam o quesitonário onde 
 
 ### Problemas de comunicação de equipes
 
+<p align='justify'>
+Através do questionário, foi possível analizar os problemas comuns de comunicação que ocorrem entre membros de equipe. Os dados permitem inferir que esses problemas não dependem do tamanho da equipe e se utilizam ou não o Slack.
+</p>
+
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/problemas.png" width=800></img>
