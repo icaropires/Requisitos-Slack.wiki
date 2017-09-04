@@ -79,7 +79,7 @@ Baseado na avaliação feita pelas pessoas que responderam o quesitonário, onde
 |API                         |     8      |        4        |   9   |   4   |
 |Adicionar mensagens/channels ao favoritos|8|11|5|8|
 |Adicionar reações as mensagens|5|6|11|12|
-|Estatística gera|11|8|10|3|
+|Estatística geral|11|8|10|3|
 |Compartilhamento de arquivos|32|6|0|0|
 |Integração de outras ferramentas|29|8|0|0||
 <p align="justify">* Os valores apresentados representam o número de pessoas que votaram em cada nível (MI = "Muito importante", I = "Importante", RI = "Razoavelmente Importante", PI = "Pouco importante")</p>
@@ -100,7 +100,7 @@ Como resultado, se obtêm a tabela abaixo:
 |API                       |        |               |   X   |      |
 |Adicionar mensagens/channels ao favoritos||X|||
 |Adicionar reações as mensagens||||X|
-|Estatística gera|X||||
+|Estatística geral|X||||
 |Compartilhamento de arquivos|X||||
 |Integração de outras ferramentas|X|||||
 
