@@ -90,6 +90,7 @@ Dessa maneira, a partir desses dados coletados, estabelecemos a prioridade das f
 Como resultado, se obtêm a tabela abaixo:
 </p>
 
+
 |                            | Must      | Should         |Could|       Won't|
 |:-------------------------- | :--------: | :-------------: | :---: | :-------------: |
 | Divisão do time em channels|  X  | | |                |
@@ -108,12 +109,41 @@ Como resultado, se obtêm a tabela abaixo:
 * No caso de empate entre níveis de importância, foi decidido que o grau mais alto seria preponderante.
 </p>
 
+### MoSCoW segundo os problemas
 
-
-### Problemas de comunicação de equipes
+#### Problemas de comunicação de equipes
 
 <p align='justify'>
 Através do questionário, foi possível analizar os problemas comuns de comunicação que ocorrem entre membros de equipe. Os dados permitem inferir que esses problemas não dependem do tamanho da equipe e se utilizam ou não o Slack.
 </p>
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/problemas.png" width=800></img>
+
+<p align="justify">
+Baseado nos principais problemas de comunicação mapeados de acordo com o resultado do questionário fizemos uma relação entre esses problemas e a priorização das funcionalidades. São elas:
+</p>
+
+* Divisão dos times em channels: "Acompanhamento dos diálogos", "Vários assuntos em paralelo" e "Desvio de foco";
+* Threads: "Dificuldade de rastrear mensagens/decisões" e"Acompanhamento dos diálogos";
+* "Pinar" mensagens: "Dificuldade de rastrear mensagens/decisões";
+* Mensagens diretas (privadas): "Não conseguir contactar membros do grupo" e "Mistura entre assuntos pessoais e de trabalho";
+* Adicionar mensagens/channels ao favoritos:
+"Dificuldade de rastrear mensagens/decisões", "Acompanhamento nos diálogos";
+* Integração de outras ferramentas: "Falta de opções para gestão do grupo";
+<p align="justify">
+Dessa forma, de acordo com o mapeamento mostrado acima e as principais reclamações das pessoas segundo o resultado do questionário, montamos a tabela abaixo:
+</p>
+
+|                            | Must      | Should         |Could|       Won't|
+|:-------------------------- | :--------: | :-------------: | :---: | :-------------: |
+| Divisão do time em channels|  X  | | |                |
+| Threads                    |  X|       |     |      |
+| "Pinar" mensagens          |  |      X  |      |     |
+|Mensagens diretas (privada) |   X    |                |     |     |
+|Bot *              |       |              |    X     |    |
+|API                       |        |               |   X   |      |
+|Adicionar mensagens/channels ao favoritos||X|||
+|Adicionar reações as mensagens||||X|
+|Estatística gera|||X||
+|Compartilhamento de arquivos|||X||
+|Integração de outras ferramentas|||X|||
