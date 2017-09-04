@@ -144,6 +144,6 @@ Dessa forma, de acordo com o mapeamento mostrado acima e as principais reclamaç
 |API                       |        |               |   X   |      |
 |Adicionar mensagens/channels ao favoritos||X|||
 |Adicionar reações as mensagens||||X|
-|Estatística gera|||X||
+|Estatística geral|||X||
 |Compartilhamento de arquivos|||X||
 |Integração de outras ferramentas|||X|||
