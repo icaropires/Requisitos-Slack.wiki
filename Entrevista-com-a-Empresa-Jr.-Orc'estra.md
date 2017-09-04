@@ -1,5 +1,3 @@
-# Entrevista
-
 <p align='justify'>
 A entrevista começou via hangout, mas devido à indisponibilidade do entrevistado para permanecer online continuamente na conversa, transferimos a entrevista para o whatsapp através de áudios, o que auxiliou para a transcrição do diálogo em forma de texto.
 </p>
