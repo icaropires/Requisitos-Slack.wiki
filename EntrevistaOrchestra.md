@@ -30,7 +30,7 @@ A empresa já utilizou WhatsApp, Telegram, Slack e Discord.
 A Orc’estra utiliza o Telegram como meio principal e oficial, juntamente com grupos no whatsapp pra divulgar cursos e palestras. A divulgação dos projeto das empresas e assembleias são divididas entre whatsapp e telegram, além de banners e pôsteres, divulgados digitalmente e, às vezes, em material físico na FGA. Resolveram adotar por serem ferramentas já muito presentes no cotidiano dos membros.
 </p>
 
-* Pergunta adicionada baseada nas respostas anteriores:
+**Pergunta adicionada baseada nas respostas anteriores:**
 <ul>
 <li>Por quais motivos vocês deixaram de utilizar o Slack e o Discord?
 </li>
