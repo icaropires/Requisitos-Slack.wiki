@@ -26,7 +26,7 @@
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li> Limite de 5GB para armazenamento.</li></ul>|
 |**Episódios**|  <ul><li>Usuário clica em adicionar arquivo;</li><li>Usuário seleciona a origem do arquivo;</li><li>Usuário envia o arquivo.</li></ul>|
 
-| Título|Acompanhamento das estatísticas sobre a atividade dos mebros|
+| Título|Acompanhamento das estatísticas sobre a atividade dos membros|
 |:-----:|-----|
 |**Objetivo**|		Monitorar atividades das pessoas em um determinado canal|
 |**Contexto**| 	Monitorar atividades das pessoas em um determinado canal.|
