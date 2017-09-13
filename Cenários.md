@@ -81,6 +81,8 @@
 
 [23. workspace](#23-workspace)</br>
 
+# C
+
 ## 1. Channel
 Noção:
 [channels](#1-channel) são canais de comunicação de um [time](#22-time) do Slack no qual cada [time](#22-time) pode ter vários [channels](#1-channel) podendo esses serem privados para alguns usuários ou não.
@@ -90,12 +92,13 @@ Dividir grupos em subgrupos com objetivos mais específicos.
 
 ## 2. Collapse
 Sinônimo: estreitar, diminuir
-Noção: 
+Noção:
 Possibilidade de estreitar todos os arquivos de um canal atual.
 
 Impacto:
-Arquivos que antes poderiam estar [expand](#5-expand)idos podem ser estreitados na tela de um canal atual. 
+Arquivos que antes poderiam estar [expand](#5-expand)idos podem ser estreitados na tela de um canal atual.
 
+# E
 
 ## 3. Edit message
 sinônimo: [edit](#3-edit)ar [mensagem](#11-mensagem)
@@ -109,20 +112,24 @@ Modificar [mensagem](#11-mensagem) enviada.
 Noção:
 Símbolos que transmitem uma ideia, palavra ou frase.
 
-Impacto: 
+Impacto:
 Membros de um [time](#22-time) podem expressar ideias, reações, palavras ou frases através de imagens (símbolo).
 
 ## 5. Expand
-Noção: 
+Noção:
 Possibilidade de [expand](#5-expand)ir todos os arquivos de um canal atual.
 
-Impacto: 
+Impacto:
 Arquivos que estavam estreitos podem ser [expand](#5-expand)idos na tela de um canal atual.
+
+# F
 
 ## 6. Feed
 Noção:
 Adicionar um [feed](#6-feed) do diretório de aplicativos
 impacto:
+
+# H
 
 ## 7. Highlight
 
@@ -141,6 +148,8 @@ Adjetivo usado para descrever mensagens que foram marcadas pois não foram lidas
 Impacto:
 Atualizar usuário sobre assuntos passados não lidos.
 
+# J
+
 ## 9. Jump to date
 Sinônimo: pular para data
 Noção:
@@ -149,6 +158,7 @@ Ir para uma data específica na linha do tempo do slack.
 Impacto:
 Usuário vê mensagens do dia para o qual realizou o jump.
 
+# M
 ## 10. Make Calls
 Sinônimo: ligar
 Noção:
@@ -159,8 +169,8 @@ Iniciar uma chamada de voz ou vídeo utilizando o ícone do telefone existente n
 
 ##11. Mensagem
 
-Noção: 
-Texto enviado por um membro em um [channel](#1-channel) que transmite uma ideia ou opinião. 
+Noção:
+Texto enviado por um membro em um [channel](#1-channel) que transmite uma ideia ou opinião.
 
 Impacto:
 Comunicar membro(s) de um [channel](#1-channel).
@@ -176,6 +186,8 @@ Impacto:
 Notificar membros de forma especializada e chamativa.
 Registrar menções a algum usuário para [post](#14-post)erior consulta.
 
+# P
+
 ## 13. Pinar mensagens
 Noção:
 Mensagens pinadas ficam salvas na área "pined items" do respectivo [channel](#1-channel) no qual ela foi pinada por algum usuário.
@@ -186,8 +198,9 @@ Marcar mensagens importantes para o [time](#22-time).
 ## 14. Post
 Noção: Um [post](#14-post) é uma maneira de criar e compartilhar conteúdos (como planos de projeto, por exemplo) diretamente no Slack. Nele, existem as opções de permitir que outras pessoas colaborem e criar um link público que pode ser visualizado em um navegador.
 
-Impacto: 
+Impacto:
 
+# R
 ## 15. Reminder
 Sinônimo: lembrete
 Noção:
@@ -197,6 +210,7 @@ Impacto:
 Lembrar membro(s) de alguma atividade ou tarefa a ser realizada.
 Lembrar membro(s) de alguma informação importante.
 
+# S
 ## 16.  Search
 Sinônimo: busca
 Noção:
@@ -222,9 +236,9 @@ Impacto:
 Usuário envia um [snippet](#18-snippet) com trecho de código ou texto.
 
 ## 19. Snoozar
-Sinônimo: cochilar, sonecar  (https://www.conjugacao.com.br/verbo-sonecar/) 
-Noção: 
-Membros de um [time](#22-time) podem ativar o modo cochilar no Slack, para quando precisarem de um tempo de inatividade. 
+Sinônimo: cochilar, sonecar  (https://www.conjugacao.com.br/verbo-sonecar/)
+Noção:
+Membros de um [time](#22-time) podem ativar o modo cochilar no Slack, para quando precisarem de um tempo de inatividade.
 
 Impacto:
 Notificações serão desabilitadas enquanto o modo cochilar estiver ativado
@@ -232,13 +246,13 @@ Notificações serão desabilitadas enquanto o modo cochilar estiver ativado
 
 ## 20. Starrar
 Sinônimo: Favoritar
-Noção: 
+Noção:
 [channel](#1-channel)s e mensagens starradas ficam marcadas para um usuário no campo "Starred Items" para [post](#14-post)erior visualização.
 
-Impacto: 
+Impacto:
 Marcar mensagens ou [channel](#1-channel)s como importante pessoalmente, além da possibilidade de marcar em um canal.  
 
-
+# T
 
 ## 21. Threads
 Noção:
@@ -254,6 +268,7 @@ Grupo no Slack formado de [channel](#1-channel)s, membros do [time](#22-time) e 
 Impacto:
 Utilizar o Slack.
 
+# W
 ## 23. Workspace
 Noção: área de trabalho que agrupa vários [channel](#1-channel)s de uma equipe.
 
