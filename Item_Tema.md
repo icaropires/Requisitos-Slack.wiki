@@ -1,6 +1,6 @@
 # Tema: item
 
-## Épico - [EP1] Interagir com itens
+## Épico - [EP3] Interagir com itens
 
 <p align='justify'>
 Como usuário, eu gostaria de interagir com itens.
@@ -12,9 +12,10 @@ Como usuário, eu gostaria de interagir com itens.
 
 * [US02] Como usuário, eu gostaria de iniciar uma thread para que então eu e outros membros possamos responder a itens sem interromper o fluxo do channel.
 
-* [US03] Como usuário, eu gostaria de favoritar um item para que então eu possa acessá-lo facilmente posteriormente.
+* [US03] Como usuário, eu gostaria de adicionar reações a itens para que então outros usuários saibam minha opinião sobre aquele item.
 
-* [US04] Como usuário, eu gostaria de adicionar reações a itens para que então outros usuários saibam minha opinião sobre aquele item.
+* [US04] Como usuário, eu gostaria de favoritar um item para que então eu possa acessá-lo facilmente posteriormente.
+
 
 ### Tarefa
 
@@ -34,16 +35,17 @@ Como usuário, eu gostaria de interagir com itens.
 
 #### US03
 
+* Colocar botão de adicionar reação nas opções de um item enviado.
+
+* Mostrar janela com emojis disponíveis para reagir a um item.
+
+* Remover reação a mensagem ao clicar no emoji.
+
+#### US04
+
 * Colocar botão de favoritar item nas opções de um item enviado.
 
 * Visualizar todos os itens favoritados em um página.
 
 * Colocar botão de desfavoritar item nas opções de um item favoritado.
 
-#### US04
-
-* Colocar botão de adicionar reação nas opções de um item enviado.
-
-* Mostrar janela com emojis disponíveis para reagir a um item.
-
-* Remover reação a mensagem ao clicar no emoji.

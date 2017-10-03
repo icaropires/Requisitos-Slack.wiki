@@ -1,0 +1,49 @@
+# Tema: Time
+
+## Épico - [EP5] Gerenciar um time
+
+<p align='justify'>
+Como um usuário eu gostaria de organizar um time
+</p>
+
+### Histórias de usuário
+
+* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para sugerir mudanças caso um problema seja detectado.
+
+* [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
+
+### Tarefa
+
+#### US13
+
+* Coletar as estatísticas do time.
+
+* Criar página web para que o usuário possa visualizar as estatísticas.
+
+* Criar aba para "overview".
+
+* Exibir informações sobre "All-Time Usage".
+
+* Exibir informações sobre "active-users", visualização por semana ou por dia dentro de "Overview".
+
+* Exibir informações sobre os "public and private", ou seja, em conversas diretas e channels. Mostrar informações sobre leitura e envio de mensagens.
+
+* Exibir informações sobre "messages-and-files", com visualização de mensagens e arquivos enviados.
+
+* Criar aba para "Channels" que mostrará informações gerais.
+
+* Criar aba para "Members", com informações sobre os membros.
+
+* Adicionar nas diferentes plataformas opções para acessar esse recurso.
+
+* Adicionar configurações de privacidade a qual irá deixar usuários escolherem se querem essas estatísticas ou não.
+
+### US14
+
+* Criar formulário para criação de um time
+
+* Adicionar configurações de permissões para usuários específicos.
+
+* Criar o channel quando o o formulário for preenchido corretamente.
+
+* Adicionar opções para criação de times nas diferentes plataformas do slack.
