@@ -12,7 +12,7 @@ Como um usuário eu gostaria de organizar um time
 
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
 
-### Tarefa
+### Tarefas
 
 #### US13
 
