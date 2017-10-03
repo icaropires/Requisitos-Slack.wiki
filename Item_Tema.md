@@ -17,7 +17,7 @@ Como usuário, eu gostaria de interagir com itens.
 * [US04] Como usuário, eu gostaria de favoritar um item para que então eu possa acessá-lo facilmente posteriormente.
 
 
-### Tarefa
+### Tarefas
 
 #### US01
 
