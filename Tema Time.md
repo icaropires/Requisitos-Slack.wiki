@@ -3,14 +3,31 @@
 ## Épico - [EP5] Gerenciar um time
 
 <p align='justify'>
-Como um usuário eu gostaria de organizar um time
+  Como um usuário eu gostaria de organizar um time
 </p>
 
 ### Histórias de usuário
 
+#### Feature: Visualizar estatísticas
 * [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para sugerir mudanças caso um problema seja detectado.
 
+#### Feature: Criar channels
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
+
+### Testes de Aceitação
+
+#### US13
+* O usuário tem que ser capaz de visualizar as estatísticas do do grupo.
+* O usuario tem que ser capaz de visualizar as estatísticas individuais.
+* O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
+* O usuário deve ser capaz de visualizar as estatísticas dos channels.
+* A autorização de acesso a essas estatísticas deve poder ser personalizada.
+
+#### US14
+* O usuário deve ser capaz de criar um novo channel.
+* O channel deve poder ser achado por outros usuários.
+* Deve ser possível adicionar novos usuários a um channel.
+* Adicionar um channel e adicionar usuários ao channel deve ser limitado pelas permissões do usuário.
 
 ### Tarefas
 
@@ -44,6 +61,6 @@ Como um usuário eu gostaria de organizar um time
 
 * Adicionar configurações de permissões para usuários específicos.
 
-* Criar o channel quando o o formulário for preenchido corretamente.
+* Criar o channel quando o formulário for preenchido corretamente.
 
 * Adicionar opções para criação de times nas diferentes plataformas do slack.
