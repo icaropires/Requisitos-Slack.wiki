@@ -1,6 +1,6 @@
 # Tema: item
 
-## Épico - [EP3] Interagir com itens
+## Épico - [EP3] Interagir com item
 
 <p align='justify'>
 Como usuário, eu gostaria de interagir com itens.
@@ -8,14 +8,43 @@ Como usuário, eu gostaria de interagir com itens.
 
 ### Histórias de usuário
 
+#### Feature: Pinar item
 * [US01] Como usuário, eu gostaria de pinar itens para que então eu e outros membros consigamos encontrá-los mais facilmente quando necessário.
 
+#### Feature: Iniciar uma thread
 * [US02] Como usuário, eu gostaria de iniciar uma thread para que então eu e outros membros possamos responder a itens sem interromper o fluxo do channel.
 
+#### Feature: Reagir a item
 * [US03] Como usuário, eu gostaria de adicionar reações a itens para que então outros usuários saibam minha opinião sobre aquele item.
 
+#### Feature: Favoritar item
 * [US04] Como usuário, eu gostaria de favoritar um item para que então eu possa acessá-lo facilmente posteriormente.
 
+### Testes de Aceitação
+
+#### US01
+
+* O usuário tem que ser capaz de pinar itens de um channel/conversa direta.
+* O usuário tem que ser capaz de de despinar itens de um channel/conversa direta.
+* O usuário tem que ser capaz de visualizar itens pinados de um channel/conversa direta.
+
+#### US02
+
+* O usuário tem que ser capaz de iniciar uma thread em um channel/conversa direta a partir de um item enviado.
+* O usuário tem que ser capaz de enviar replies na thread iniciada.
+* O usuário tem que ser capaz de visualizar replies da thread iniciada.
+
+#### US03
+
+* O usuário tem que ser capaz de reagir a algum item de um channel/conversa direta.
+* O usuário tem que ser capaz de remover suas reações a itens enviados em channel/conversa direta.
+* O usuário tem que ser capaz de visualizar reações de algum item.
+
+#### US04
+
+* O usuário tem que ser capaz de favoritar um item de um channel/conversa direta.
+* O usuário tem que ser capaz de desfavoritar um item favoritado por ele em um channel/conversa direta.
+* O usuário tem que ser capaz de visualizar itens favoritados por ele em um channel/conversa direta.
 
 ### Tarefas
 
@@ -48,4 +77,3 @@ Como usuário, eu gostaria de interagir com itens.
 * Visualizar todos os itens favoritados em um página.
 
 * Colocar botão de desfavoritar item nas opções de um item favoritado.
-
