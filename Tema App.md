@@ -8,13 +8,30 @@ Como usuário, eu gostaria de integrar apps.
 
 ### Histórias de usuário
 
-* [US01] Como usuário, eu gostaria de criar um app personalizado para que então eu customize meu workspace no Slack.
+#### Feature: Cria App personalizado
+* [US05] Como usuário, eu gostaria de criar um app personalizado para que então eu customize meu workspace no Slack.
 
-* [US02] Como usuário, eu gostaria de integrar apps para que então possa tornar a gerência e a realização de atividades mais rápida.
+#### Feature: Integrar apps de terceiros
+* [US06] Como usuário, eu gostaria de integrar apps para que então possa tornar a gerência e a realização de atividades mais rápida.
+
+### Testes de Aceitação
+
+#### US05
+
+* O usuário tem que ser capaz de criar app para algum workspace.
+* O usuário tem que ser capaz de fornecer o nome do app que deseja criar no workspace.
+* O usuário tem que ser capaz de selecionar qual workspace no qual ele faz parte ele deseja criar o app.
+* O usuário tem que ser capaz de de possuir acesso a API do Slack para criar app personalizado.
+
+#### US06
+
+* O usuário tem que ser capaz de pesquisar apps de terceiros através de categorias/nomes para integrar ao workspace.
+* O usuário tem que ser capaz de adicionar configurações a apps integrados ao workspace.
+* O usuário tem que ser capaz de visualizar todos os apps integrados ao workspace.
 
 ### Tarefa
 
-#### US01
+#### US05
 
 * Colocar campo para nome do app e time/times no qual o app é referente.
 
@@ -24,6 +41,6 @@ Como usuário, eu gostaria de integrar apps.
 
 * Gerenciar distribuição do app.
 
-#### US02
+#### US06
 
 * O usuário deve ser capaz de buscar apps para integrar ao workspace.
