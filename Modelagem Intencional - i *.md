@@ -1,10 +1,10 @@
-# i * - Strategic Dependency Model
+# i * - Strategic Dependency Model - SD
 
 <p align='justify'>
 Foram elaborados alguns modelos conceituais para representar algumas das funcionalidades do Slack.
 </p>
 
-## Main SD
+## SD Principal
 
 <p align='justify'>
 Neste primeiro modelo, está representado um modelo estratégico de dependência que apresenta as principais funcionalidades do Slack.
@@ -12,20 +12,20 @@ Neste primeiro modelo, está representado um modelo estratégico de dependência
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/istar.png" width=800></img>
 
-# i * - Strategic Rationale Model -
+# i * - Strategic Rationale Model - SR
 
 <p align='justify'>
 Além da modelagem estratégica de dependência, foram elaborados mais três modelos que representam os atores e suas áreas de fronteiras, que limitam o escopo da atuação de cada um dos atores, sendo a representação de seus Rationales.  
 </p>
 
-## User SR
+## SR do Usuário
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/usuario.png" width=800></img>
 
-## Candidate SR
+## SR do Candidato a Usuário
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/candidato.png" width=800></img>
 
-## Manager SR
+## SR do Gerente
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/gerente.png" width=800></img>
