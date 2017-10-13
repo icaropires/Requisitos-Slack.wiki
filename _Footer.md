@@ -1,1 +1,1 @@
-http://gama.ead.unb.br/theme/standard_gama/gama_header.png
+![logo unb](http://gama.ead.unb.br/theme/standard_gama/gama_header.png)
