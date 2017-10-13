@@ -2,6 +2,8 @@
 
 [Slack](https://slack.com/)
 
+![slack-logo](http://blog.bravi.com.br/wp-content/uploads/2015/11/slack-logo_large.png)
+
 <p align="justify">Levantamento dos requisitos do software Slack, desenvolvido para a disciplina de Requisitos de Software. 
 
 # Integrantes
