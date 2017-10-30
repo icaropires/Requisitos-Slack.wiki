@@ -39,9 +39,12 @@ Ao revisar o documento e tendo em vista os tópicos apresentados no tópico ante
 
 #### Features - Depois
 
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/n_features.png" width=800></img>
 
 #### Features - Antes
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/testes.png" width=800></img>
 
 #### Features - Depois
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/n_testes.png" width=800></img>
