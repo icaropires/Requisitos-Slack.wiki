@@ -4,7 +4,7 @@
 ## Inspeção
 
 <p align='justify'>
-&nbsp;&nbsp;&nbsp;&nbsp;Através das regras de notação do i*, a seguinte checklist foi montada para avaliar se o artefato respeita tais regras:
+&nbsp;&nbsp;&nbsp;&nbsp;Através das regras de notação do i*, a seguinte checklist foi montada para avaliar se o artefato respeita tais regras. Os itens que não estiverem com a checkbox marcada indica um defeito que será corrigido no tópico "Correções".
  </p>
 
 - [x] (I1) Associação entre os Actors é consistente e respeita a notação;
