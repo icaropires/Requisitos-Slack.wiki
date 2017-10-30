@@ -58,3 +58,26 @@ Elaborada e refinada uma lista de discrepância.
 - Melhorias sugeridas pelo entrevistado não estão documentadas.
 
 #### Discriminação de defeitos
+Presente no item apresentação.
+
+- [x] Introspecção
+#### Detecção de defeitos
+Elaborada e refinada uma lista de discrepância
+
+#### Coleção de defeitos
+- Ausencia de detalhamento sobre as funcionalidades já conhecidas pelos membros do grupo
+- Possível detalhamento sobre essas ferramentas a fim de conseguir levantar requisitos com base nas funcionalidades conhecidas
+- Discussão e argumentação das ideias
+
+#### Discriminação de defeitos:
+Presente no item de apresentação.
+
+- [x] Observação Participativa
+#### Detecção de defeitos
+Elaborada e refina uma lista de discrepância
+
+#### Coleção de defeitos
+- Ausência de capturas de tela que representem a interação do grupo utilizando o Slack, demonstrando funcionalidades e sua eficácia.
+
+#### Discriminação de defeitos
+Presente no item de apresentação
