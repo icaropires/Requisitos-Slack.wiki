@@ -1,5 +1,6 @@
 # Verificação da especificação dos casos de uso
 
+A especificação dos casos de uso será verificada seguindo o modelo de Fagan, que se baseia em inspeções, um método recomendado ao ser verificar a documentação de um software. Nesse contexto, o objetivo é identificar se o modelo criado utiliza a notação correta. Os pontos analisados são exibidos no tópico da apresentação.
 
 ### Planejamento
 
@@ -8,15 +9,25 @@ Slack. Na próxima etapa, os tópicos a serem revisados serão listados.
 
 ### Apresentação
 
-- [x] Padronização
-- [x] Descrição
-- [x] Atores
-- [x] Condições
-- [x] Fluxos
+Os casos de uso se dividem em quatro tópicos principais a serem analisados posteriormente:
+
+* Descrição dos casos de uso
+* Atores
+* Condições
+* Fluxos
+
+Além desses pontos, o documento deve seguir um padrão visual (fonte, estilo, parágrafos, etc.). 
+
 
 ### Preparação
 
-O documento em questão foi relido e em cada tópico a necessidade ou não de modificação foi verificada.
+O documento em questão foi relido e em cada tópico a necessidade ou não de modificação foi verificada. Os tópicos a serem corrigidos são mostrados a seguir:
+
+- [x] Descrição dos casos de uso
+- [x] Atores
+- [ ] Condições
+- [ ] Fluxos
+- [x] Padronização no documento
 
 ### Reunião
 

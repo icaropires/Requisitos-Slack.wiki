@@ -3,13 +3,13 @@
 ## Épico - [EP5] Gerenciar um time
 
 <p align='justify'>
-  Como um usuário eu gostaria de organizar um time
+Como um usuário eu gostaria de organizar um time.
 </p>
 
 ### Histórias de usuário
 
 #### Feature: Visualizar estatísticas
-* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para sugerir mudanças caso um problema seja detectado.
+* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
 
 #### Feature: Criar channels
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
@@ -17,7 +17,7 @@
 ### Testes de Aceitação
 
 #### US13
-* O usuário tem que ser capaz de visualizar as estatísticas do do grupo.
+* O usuário tem que ser capaz de visualizar as estatísticas do grupo.
 * O usuario tem que ser capaz de visualizar as estatísticas individuais.
 * O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
 * O usuário deve ser capaz de visualizar as estatísticas dos channels.
@@ -57,7 +57,7 @@
 
 ### US14
 
-* Criar formulário para criação de um time
+* Criar formulário para criação de um time.
 
 * Adicionar configurações de permissões para usuários específicos.
 
