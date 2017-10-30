@@ -55,7 +55,7 @@
 #### Depois
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/usuario_inspecaoI3_depois.png" width=800></img>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/ccandidato_inspecaoI10_depois.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/candidato_inspecaoI10_depois.png" width=800></img>
 ### Inspeção I8
 
 - [x] (I8) Todos os SD e SR possuem pelo menos um Soft Goal e Hard Goal.
