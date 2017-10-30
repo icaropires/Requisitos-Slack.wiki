@@ -24,12 +24,12 @@ Outro ponto importante são os testes de aceitação de uma feature, que são cr
 
 Ao revisar o documento e tendo em vista os tópicos apresentados no tópico anterior, a checklist de verificação se dá nos seguintes tópicos:
 
-[ ] Tasks
-[x] Features
-[ ] Histórias de usuário
-[ ] Épicos
-[ ] Temas
-[x] Testes de aceitação
+- [ ] Tasks
+- [x] Features
+- [ ] Histórias de usuário
+- [ ] Épicos
+- [ ] Temas
+- [x] Testes de aceitação
 
 ### Retrabalho
 
