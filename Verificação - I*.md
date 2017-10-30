@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Através das regras de notação do i*, a seguinte checklist foi montada para avaliar se o artefato respeita tais regras:
  </p>
 
-- [x] (I1) Associação entre os atores é consistente e respeita a notação;
+- [x] (I1) Associação entre os Actors é consistente e respeita a notação;
 
 - [ ] (I2) Hard Goals do artefato seguem o seguinte formato: sujeito + verbo 'ser' no presente + verbo principal;
 
@@ -21,7 +21,11 @@
 
 - [x] (I7) Hard Goals possuem outra Hard Goal e/ou Task como meio para atingi-lá;
 
-- [ ] (I8) Todos os SD e SR possuem pelo menos um Soft Goal e Hard Goal.
+- [ ] (I8) Todos os SD e SR possuem pelo menos um Soft Goal e Hard Goal;
+
+- [x] (I9) Dependência das Goals são sempre entre Actors e Goals.
+
+- [ ] (I10) Não há objetos redundantes no artefato;
 
 ## Correções
 
@@ -61,3 +65,16 @@
 #### Depois
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/gerente_inspecaoI8_depois.png" width=800></img>
+
+### Inspeção I10
+
+- [x] (I10) Não há objetos redundantes no artefato;
+
+#### Antes
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/candidato_inspecaoI10_antes.png" width=800></img>
+
+#### Depois
+
+<img
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/candidato_inspecaoI10_depois.png" width=800></img>
