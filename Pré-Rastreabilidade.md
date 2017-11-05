@@ -174,6 +174,7 @@
 </a>
 
 <a name="rp6">
+
 #### RP6 - Rich Picture Individual - João Robson
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_joao.jpg" width=800></img>
@@ -181,6 +182,7 @@
 </a>
 
 <a name="rp7">
+
 #### RP7 - Rich Picture Individual - Letícia de Souza
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_leticia.jpeg" width=800></img>
@@ -188,6 +190,7 @@
 </a>
 
 <a name="rp8">
+
 #### RP8 - Rich Picture Individual - Vinicius Ferreira
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_vinicius.jpg" width=800></img>
