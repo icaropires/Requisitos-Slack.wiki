@@ -33,37 +33,48 @@
 
 [MA5]: https://github.com/icaropires/Requisitos-Slack/wiki/Pr%C3%A9-Rastreabilidade#ma5
 
+[E]: https://github.com/icaropires/Requisitos-Slack/wiki/Entrevista-com-Membro-da-Empresa-Jr.-Orc'estra
+
+[I]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#op#i
+
+[Q]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#q
+
+[OP]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#op
+
+
+
+
 
 | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
 | :-------: | :----------: | :----------: | :---------------------: |
-| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | OP, I |
-| Administrar Permissões | [RP4], [RP8] | [MA4] | OP,I |
-| Ajustar Notificações | [RP2], [RP4] | - | OP, I |  
-| Criar App Desktop | - | - | OP, I |
-| Criar App Mobile | - | - | OP, I |
-| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | Q, OP |
-| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | OP, I |
-| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | OP |
-| Criar App Personalizado | - | [MA4] | OP |
-| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | OP |
-| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | Q, OP, I |
-| Favoritar Item | [RP5] | - | Q, OP |
-| Iniciar Conversa Direta | [RP6] | - | OP, I |
-| Iniciar Thread | [RP6] | - |  Q, OP  |  
-| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | Q, OP, I |
-| Interagir com Slackbot | [RP7] | [MA1], [MA2] | OP |
-| Logar no Sistema | [RP4], [RP6] | - | OP, I |
-| Pinar Item  | [RP5] | - | Q, OP |
-| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | Q, OP |  
-| Acessibilidade | - | - | OP, I |
-| Acesso Rápido a Itens Importantes | [RP5] | - | OP, I |
-| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | OP, I |
-| Eficiência na Comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | OP, I |
-| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | OP |  
-| Ocultação dos times a externos  | - | - | OP |
-| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | OP |
-| Solicitação de Formulário Simples | - | - | OP |
-| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | Q, OP |  |
+| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] |
+| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
+| Ajustar Notificações | [RP2], [RP4] | - | [OP], [I] |  
+| Criar App Desktop | - | - | [OP], [I] |
+| Criar App Mobile | - | - | [OP], [I] |
+| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
+| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
+| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+| Criar App Personalizado | - | [MA4] | [OP] |
+| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+| Enviar [I]tem | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
+| Favoritar Item | [RP5] | - | [Q], [OP] |
+| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
+| Iniciar Thread | [RP6] | - |  [Q], [OP]  |  
+| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I] |
+| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP] |
+| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
+| Pinar Item  | [RP5] | - | [Q], [OP] |
+| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |  
+| Acessibilidade | - | - | [OP], [I] |
+| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
+| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
+| Eficiência na Comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I] |
+| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |  
+| Ocultação dos times a externos  | - | - | [OP] |
+| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
+| Solicitação de Formulário Simples | - | - | [OP] |
+| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
 
 ### Frontward-from
 

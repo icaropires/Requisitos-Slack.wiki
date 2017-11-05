@@ -45,13 +45,18 @@ A abordagem do questionário será necessária para que possamos levantar quest�
 A introspecção pode ser útil para esta fase de elicitação dos requisitos do Slack pois, como os membros do grupo fazem parte de uma área de atuação na qual o slack começou a ser difundido, torna-se mais fácil a reflexão das experiências reais dos interessados.
 </p>
 
+<a name="op" >
 #### Observação Participativa
 
 <p align='justify'>
-Optamos por utilizar o Slack na organização do nosso projeto, aprendendo o máximo de seus recursos e integrando o máximo de ferramentas aplicáveis ao nosso projeto.
+Optamos por utilizar o Slack na organização do nosso projeto, aprendendo o máximo de seus recursos e integrando o máximo de ferramentas aplicáveis ao nosso projeto.  
 </p>
 
+</a>
+
 ## Aplicação da estratégia
+
+<a name="q">
 
 ### Perfil das pessoas que usam o Slack
 
@@ -109,6 +114,10 @@ Como resultado, se obtêm a tabela abaixo:
 * No caso de empate entre níveis de importância, foi decidido que o grau mais alto seria preponderante.
 </p>
 
+</a>
+
+<a name="i">
+
 ### MoSCoW segundo os problemas
 
 #### Problemas de comunicação de equipes
@@ -147,3 +156,4 @@ Dessa forma, de acordo com o mapeamento mostrado acima e as principais reclamaç
 |Estatística geral|||X||
 |Compartilhamento de arquivos|||X||
 |Integração de outras ferramentas|||X|||
+</a>
