@@ -67,24 +67,38 @@
 
 ### Frontward-from
 
-| Requisito | Cenário / Léxico | Casos de Uso | Especificação Suplementar | Histórias de Usuário | i* | NRF |
-| :-------: | :--------------: | :----------: | :-----------------------: | :------------------: |:--:|:---:|
-| Adicionar Membro ao Time | | | | | | |
-| Administrar Permissões | | | | | | |
-| Criar Channel | | || | | |
-| Criar Conta | | || | ||
-| Criar Time | | || | | |
-| Criar App Personalizado ||||| | |
-| Entrar em um Time |||| | |
-| Enviar Item | ||| | |
-| Favoritar Item | ||| | |
-| Iniciar Thread |||| | |
-| Integrar App | ||| | |
-| Integrar Ferramentas || | |||
-| Interagir com Slackbot |||| | |
-| Logar no Sistema |||| | |
-| Pinar Item  | | |  | | |
-| Visualizar Estatística Geral | | | || | |
+| Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NRF |
+| :-----------------------: | :------------------: |:--:|:---:|
+| Adicionar Membro ao Time | - |  |  |  |  | |
+| Adicionar reação aos itens | C02 | - | US03 | - | X | |
+| Administrar Permissões | - | - | X | - |  |  |
+| Ajustar Notificações | - | - | - | - |  |  |
+| Atualizar Status | C04 | - | US11 | - |  |  |
+| Criar App Desktop | - | - | - | - |  |  |
+| Criar App Mobile | - | - | - | - | - |  |
+| Criar Channel | C07 | UC02 | US14 | - |  |  |
+| Criar Conta | - |  |  | X |  |  |
+| Criar Time | - |  |  |  |  |  |
+| Criar App Personalizado | C06 | UC07 | US08 |  |  |  |
+| Entrar em um Time | C08 | UC04 | US10 |  |  |  |
+| Enviar Item | C03, C05 | US05, US06, US07 |  | X |  |  |
+| Favoritar Item | C01 | US04 |  |  |  | X |
+| Iniciar Conversa Direta |  |  |  |  |  |  |
+| Iniciar Thread | C09 | UC01 | US02 |  |  |  |
+| Integrar Ferramentas | C10 | UC09 | US09 |  |   |  |
+| Interagir com Slackbot | C11 | UC06 | US15 |  |  |  |
+| Logar no Sistema | C14 | UC05 | US12 |  |  |  |
+| Pinar Item  | C13 | UC03 |  | US01 |  |  |
+| Visualizar Estatística Geral | C15 | UC08 | US13 |  |||
+| Acessibilidade | - |  |  |  |||
+| Acesso Rápido a Itens Importantes | - |  |  |  |||
+| Customização do Workspace | - | US16 |  |  |||
+| Eficiência na Comunicação | - |  |  |  |||
+| Monitorar Time | - |  |  |  |||
+| Ocultação dos times a externos || | - |  |  |  |
+| Organização do time | - |  |  |  |||
+| Solicitação de Formulário Simples | - |  |  |  |||
+| Suporte a assuntos privados | C12 |  |  |  ||||
 
 ### 2. Descrição dos elementos da matriz
 
