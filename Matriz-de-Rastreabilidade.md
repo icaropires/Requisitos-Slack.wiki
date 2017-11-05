@@ -1,6 +1,6 @@
 # Matriz de Rastreabilidade de Requisitos
 
-* [1. Matriz de Rastreabilidade ](#1-matriz de Rastreabilidade)
+[1. Matriz de Rastreabilidade ](#1-matriz de Rastreabilidade)
 
 ## Projeto Slack - Matriz de Rastreabilidade
 
@@ -27,14 +27,14 @@
 
 ### Frontward-from
 
-| Cenário / Léxico | Casos de Uso | Especificação Suplementar | Histórias de Usuário | i* | NRF |
-| :--------------: | :----------: | :-----------------------: | :------------------: |:--:|:---:|
-| Adicionar Membro ao Time | | | | | |
-| Administrar Permissões | | | | | |
-| Criar Channel | | || | |
-| Criar Conta | | || | |
-| Criar Time | | || | |
-| Criar App Personalizado |||| | |
+| Requisito | Cenário / Léxico | Casos de Uso | Especificação Suplementar | Histórias de Usuário | i* | NRF |
+| :-------: | :--------------: | :----------: | :-----------------------: | :------------------: |:--:|:---:|
+| Adicionar Membro ao Time | | | | | | |
+| Administrar Permissões | | | | | | |
+| Criar Channel | | || | | |
+| Criar Conta | | || | ||
+| Criar Time | | || | | |
+| Criar App Personalizado ||||| | |
 | Entrar em um Time |||| | |
 | Enviar Item | ||| | |
 | Favoritar Item | ||| | |
