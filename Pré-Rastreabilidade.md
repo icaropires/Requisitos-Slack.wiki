@@ -68,13 +68,22 @@
 
 #### Primeira versão dos primeiros artefatos
 
+<a name="rp1" >
+
 ##### RP1 - Rich Picture com foco na compania
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich picture.png" width=800></img>
 
+</a>
+
+<a name="rp2" >
+
 ##### RP2 - Rich Picture com foco no funcionário
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich picture 2.png" width=800></img>
 
+</a>
+
+<a name="ma1" >
 ##### MA1 - Modelo de argumentação
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao.png" width=800></img>
 
@@ -89,23 +98,35 @@
 * i(f4): “Na verdade, a nova ferramenta irá nos atrasar pois seu uso é complicado.”
 
 * i(f5): “E não será fornecido nenhum treinamento sobre ela.”
+</a>
 
+<a name="ma2" >
 ##### MA2 - Modelo de argumentação - Ícaro Pires
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_icaro.png" width=800></img>
 
+</a>
+
+<a name="ma3">
 ##### MA3 - Modelo de argumentação - João Robson
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_joao.png" width=800></img>
 
+</a>
+
+<a name="ma4">
 ##### MA4 - Modelo de argumentação - Letícia de Souza
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_leticia.jpg" width=800></img>
 
+</a>
+
+<a name="ma5">
 ##### MA5 - Modelo de argumentação - Vinicius Ferreira
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_vinicius.png" width=800></img>
 
+</a>
 
 ### Segunda Reunião - 22/08/2017
 
@@ -128,26 +149,47 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Após analisar algumas opções levantadas sobre como melhorar o rich picture, foi decidido a implantação do slack no rich picture através do mapeamento de suas funcionalidades, ligando os problemas do contexto empresarial descritos anteriormente.
 </p>
 
+<a name="rp3" >
+
 #### RP3 - RP1 melhorado
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_compania_v2.png" width=800></img>
+
+</a>
+
+<a name="rp4" >
 
 #### RP4 - RP2 melhorado
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2.png" width=800></img>
 
+</a>
+
+<a name="rp5" >
+
 #### RP5 - Rich Picture Individual - Ícaro Pires
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_icaro.png" width=800></img>
 
+</a>
+
+<a name="rp6">
 #### RP6 - Rich Picture Individual - João Robson
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_joao.jpg" width=800></img>
 
+</a>
+
+<a name="rp7">
 #### RP7 - Rich Picture Individual - Letícia de Souza
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_leticia.jpeg" width=800></img>
 
+</a>
+
+<a name="rp8">
 #### RP8 - Rich Picture Individual - Vinicius Ferreira
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_vinicius.jpg" width=800></img>
+
+</a>
