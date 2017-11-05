@@ -9,34 +9,34 @@
 
 | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
 | :-------: | :----------: | :----------: | :---------------------: |
-| Adicionar Membro ao Time | RP1, RP5, RP6, RP7, RP8 | - | x |
-| Administrar Permissões | RP4, RP8 | MA4 |  |
-| Ajustar Notificações | RP2, RP4 | - |  |  
-| Criar App Desktop | - | - |  |
-| Criar App Mobile | - | - |  |
-| Criar Channel | RP1, RP3, RP6, RP7, RP8 | - | |
-| Criar Conta | RP1, RP3, RP6, RP7, RP8 | - | |
-| Criar Time | RP1, RP3, RP6, RP7, RP8 | - | |
-| Criar App Personalizado | - | MA4 | |
-| Entrar em um Time | RP1, RP3, RP6, RP7, RP8 | - | |
-| Enviar Item | RP1, RP3, RP6, RP7, RP8 | - | |
-| Favoritar Item | RP5 | - |  |
-| Iniciar Conversa Direta | RP6 | - |  |
-| Iniciar Thread | RP6 | - |    |  
-| Integrar Ferramentas | RP1, RP3, RP7 | MA4 | |
-| Interagir com Slackbot | RP7 | MA1, MA2 |  |
-| Logar no Sistema | RP4, RP6 | - |  |
-| Pinar Item  | RP5 | - |  |
-| Visualizar Estatística Geral | RP3, RP6, RP7 | MA3, MA4 |  |  
-| Acessibilidade | - | - |  |
-| Acesso Rápido a Itens Importantes | RP5 | - |  |
-| Customização do Workspace | RP1, RP3, RP7 | MA4, MA5 |  |
-| Eficiência na Comunicação | RP1, RP3, RP6, RP7, RP8 | MA1 |  |
-| Monitorar Time | RP4, RP8 | MA3, MA4 |  |  
-| Ocultação dos times a externos  | - | - |  |
-| Organização do time | RP1, RP3, RP6, RP7, RP8 | MA1 |  |
-| Solicitação de Formulário Simples | - | - |  |
-| Suporte a assuntos privados | RP2, RP4, RP6 | - |  |  |
+| Adicionar Membro ao Time | RP1, RP5, RP6, RP7, RP8 | - | OP, I |
+| Administrar Permissões | RP4, RP8 | MA4 | OP,I |
+| Ajustar Notificações | RP2, RP4 | - | OP, I |  
+| Criar App Desktop | - | - | OP, I |
+| Criar App Mobile | - | - | OP, I |
+| Criar Channel | RP1, RP3, RP6, RP7, RP8 | - | Q, OP |
+| Criar Conta | RP1, RP3, RP6, RP7, RP8 | - | OP, I |
+| Criar Time | RP1, RP3, RP6, RP7, RP8 | - | OP |
+| Criar App Personalizado | - | MA4 | OP |
+| Entrar em um Time | RP1, RP3, RP6, RP7, RP8 | - | OP |
+| Enviar Item | RP1, RP3, RP6, RP7, RP8 | - | Q, OP, I |
+| Favoritar Item | RP5 | - | Q, OP |
+| Iniciar Conversa Direta | RP6 | - | OP, I |
+| Iniciar Thread | RP6 | - |  Q, OP  |  
+| Integrar Ferramentas | RP1, RP3, RP7 | MA4 | Q, OP, I |
+| Interagir com Slackbot | RP7 | MA1, MA2 | OP |
+| Logar no Sistema | RP4, RP6 | - | OP, I |
+| Pinar Item  | RP5 | - | Q, OP |
+| Visualizar Estatística Geral | RP3, RP6, RP7 | MA3, MA4 | Q, OP |  
+| Acessibilidade | - | - | OP, I |
+| Acesso Rápido a Itens Importantes | RP5 | - | OP, I |
+| Customização do Workspace | RP1, RP3, RP7 | MA4, MA5 | OP, I |
+| Eficiência na Comunicação | RP1, RP3, RP6, RP7, RP8 | MA1 | OP, I |
+| Monitorar Time | RP4, RP8 | MA3, MA4 | OP |  
+| Ocultação dos times a externos  | - | - | OP |
+| Organização do time | RP1, RP3, RP6, RP7, RP8 | MA1 | OP |
+| Solicitação de Formulário Simples | - | - | OP |
+| Suporte a assuntos privados | RP2, RP4, RP6 | - | Q, OP |  |
 
 
 ### Frontward-from
