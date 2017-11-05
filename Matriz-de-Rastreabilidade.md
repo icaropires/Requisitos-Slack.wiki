@@ -7,7 +7,7 @@
 ### Backward-from
 
 | Requisito | Rich Picture | Documento de Elicitação |
-| :-------------------------------------: |
+| :-------: | :----------: | :---------------------: |
 | Adicionar Membro ao Time | | |
 | Administrar Permissões | | |
 | Criar Channel | | |
@@ -28,7 +28,7 @@
 ### Frontward-from
 
 | Cenário / Léxico | Casos de Uso | Especificação Suplementar | Histórias de Usuário | i* | NRF |
-| :-------------------------------------: |
+| :--------------: | :----------: | :-----------------------: | :------------------: |:--:|:---:|
 | Adicionar Membro ao Time | | | | | |
 | Administrar Permissões | | | | | |
 | Criar Channel | | || | |
