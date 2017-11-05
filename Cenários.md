@@ -131,11 +131,13 @@ impacto:
 
 # H
 
+<div id="mylink" /> 
+
 ## 7. Highlight
 
 Noção:
 Os [highlight](#7-highlight)s são uma forma de atualizar um usuário de maneira mais rápida sobre assuntos importantes de mensagens que ele ainda não visualizou. Eles se baseiam na atividade individual de cada usuário (na interação com apps, outras pessoas e [channel](#1-channel)s que ocorrem regularmente e nas mensagens starradas) ou na atividade não acompanhada de um [channel](#1-channel), ou seja, quando um usuário não visualiza um [channel](#1-channel) há um tempo razoável e as mensagens importantes enviadas são [highlight](#7-highlight)adas para agilizar a atualização da pessoa acerca dos assuntos já abordados. Individualmente, são mostradas na seção “all unreads” e no contexto de um [channel](#1-channel) no próprio local onde as mensagens são exibidas.
-
+</div>
 Impactos:
 Facilitar acompanhamento de decisões passadas.
 
