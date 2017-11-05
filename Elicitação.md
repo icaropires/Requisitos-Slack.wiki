@@ -46,6 +46,7 @@ A introspecção pode ser útil para esta fase de elicitação dos requisitos do
 </p>
 
 <a name="op" >
+
 #### Observação Participativa
 
 <p align='justify'>
