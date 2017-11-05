@@ -79,7 +79,7 @@
 ### Frontward-from
 
 | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NRF |
-| :-----------------------: | :------------------: |:--:|:---:|
+| :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
 | Adicionar Membro ao Time | - |  |  |  |  | |
 | Adicionar reação aos itens | C02 | - | US03 | - | X | |
 | Administrar Permissões | - | - | X | - |  |  |
