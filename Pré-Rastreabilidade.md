@@ -84,6 +84,7 @@
 </a>
 
 <a name="ma1" >
+
 ##### MA1 - Modelo de argumentação
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao.png" width=800></img>
 
@@ -101,6 +102,7 @@
 </a>
 
 <a name="ma2" >
+
 ##### MA2 - Modelo de argumentação - Ícaro Pires
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_icaro.png" width=800></img>
@@ -108,6 +110,7 @@
 </a>
 
 <a name="ma3">
+
 ##### MA3 - Modelo de argumentação - João Robson
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_joao.png" width=800></img>
@@ -115,6 +118,7 @@
 </a>
 
 <a name="ma4">
+
 ##### MA4 - Modelo de argumentação - Letícia de Souza
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_leticia.jpg" width=800></img>
@@ -122,6 +126,7 @@
 </a>
 
 <a name="ma5">
+
 ##### MA5 - Modelo de argumentação - Vinicius Ferreira
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_vinicius.png" width=800></img>
