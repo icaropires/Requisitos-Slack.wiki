@@ -90,7 +90,21 @@
 
 * i(f5): “E não será fornecido nenhum treinamento sobre ela.”
 
+##### Modelo de argumentação - Ícaro Pires
 
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_icaro.png" width=800></img>
+
+##### Modelo de argumentação - João Robson
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_joao.png" width=800></img>
+
+##### Modelo de argumentação - Letícia de Souza
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_leticia.jpg" width=800></img>
+
+##### Modelo de argumentação - Vinicius Ferreira
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_vinicius.png" width=800></img>
 
 
 ### Segunda Reunião - 22/08/2017
@@ -121,3 +135,19 @@
 #### Rich Picture 2.1
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2.png" width=800></img>
+
+#### Rich Picture Individual - Ícaro Pires
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_icaro.png" width=800></img>
+
+#### Rich Picture Individual - João Robson
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_joao.jpg" width=800></img>
+
+#### Rich Picture Individual - Letícia de Souza
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_leticia.jpeg" width=800></img>
+
+#### Rich Picture Individual - Vinicius Ferreira
+
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_vinicius.jpg" width=800></img>
