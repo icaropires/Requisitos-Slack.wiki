@@ -39,7 +39,7 @@
 
 ### Frontward-from
 
-| Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NRF |
+| Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
 | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
 | Adicionar Membro ao Time | - | - | - | - | X |X |
 | Adicionar reação aos itens | C02 | - | US03 | X | - | -|
