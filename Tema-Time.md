@@ -24,7 +24,6 @@ Como um usuário eu gostaria de organizar um time.
 
 ### Testes de Aceitação
 
-#### US13
 * O usuário tem que ser capaz de visualizar as estatísticas do grupo.
 * O usuario tem que ser capaz de visualizar as estatísticas individuais.
 * O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
