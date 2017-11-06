@@ -8,11 +8,19 @@ Como um usuário eu gostaria de organizar um time.
 
 ### Histórias de usuário
 
+<a name="us13">
+
 #### Feature: Visualizar estatísticas
 * [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
 
+</a>
+
+<a name="us14">
+
 #### Feature: Criar channels
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
+
+</a>
 
 ### Testes de Aceitação
 

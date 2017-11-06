@@ -8,17 +8,33 @@ Como usuário, eu gostaria de interagir com itens.
 
 ### Histórias de usuário
 
+<a name="us01">
+
 #### Feature: Pinar item
 * [US01] Como usuário, eu gostaria de pinar itens para que então eu e outros membros consigamos encontrá-los mais facilmente quando necessário.
+
+</a>
+
+<a name="us02">
 
 #### Feature: Iniciar uma thread
 * [US02] Como usuário, eu gostaria de iniciar uma thread para que então eu e outros membros possamos responder a itens sem interromper o fluxo do channel.
 
+</a>
+
+<a name="us03">
+
 #### Feature: Reagir a item
 * [US03] Como usuário, eu gostaria de adicionar reações a itens para que então outros usuários saibam minha opinião sobre aquele item.
 
+</a>
+
+<a name="us04">
+
 #### Feature: Favoritar item
 * [US04] Como usuário, eu gostaria de favoritar um item para que então eu possa acessá-lo facilmente posteriormente.
+
+</a>
 
 ### Testes de Aceitação
 

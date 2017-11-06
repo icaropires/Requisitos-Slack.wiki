@@ -7,17 +7,25 @@ Como usuário, eu gostaria de customizar o workspace de um time.
 
 ### Histórias de usuário
 
+<a name="us15">
+
 #### Feature: Interagir com o Slackbot
 
 
 <ul>
 <li><p align='justify'>[US15] Como usuário, eu gostaria de interagir com o Slackbot para que eu possa enviar messagens automáticas a membros e/ou channels de um time.</p></li></ul>
 
+</a>
+
+<a name="us16">
 
 #### Feature: Criar messagens  personalizadas para a página de carregamento inicial
 
 <ul>
 <li><p align='justify'>[US16] Como usuário, eu gostaria de criar messagens  personalizadas para a página de carregamento inicial para que se possa motivar e animar um time.</p></li></ul>
+
+</a>
+
 
 ### Testes de Aceitação
 

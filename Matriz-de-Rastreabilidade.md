@@ -42,29 +42,29 @@
 | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
 | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
 | Adicionar Membro ao Time | - | - | - | - | X |X |
-| Adicionar reação aos itens | C02 | - | US03 | X | - | -|
+| Adicionar reação aos itens | C02 | - | [US03] | X | - | -|
 | Administrar Permissões | - | - | - | - | X  | X |
 | Ajustar Notificações | - | - | - | - | - | X |
 | Atualizar Status | C04 | - | US11 | - | - | - |
 | Criar App Desktop | - | - | - | X | - | X |
 | Criar App Mobile | - | - | - | X | - | X |
-| Criar Channel | C07 | UC02 | US14 | - | X | X |
+| Criar Channel | C07 | UC02 | [US14] | - | X | X |
 | Criar Conta | - | - | - | - | X | - |
 | Criar Time | - | - | - | - | X | - |
-| Criar App Personalizado | C06 | UC07 | US08 | - | - | - |
+| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |
 | Entrar em um Time | C08 | UC04 | US10 | - | - | - |
 | Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
-| Favoritar Item | C01 | - | US04 | - | X | X |
+| Favoritar Item | C01 | - | [US04] | - | X | X |
 | Iniciar Conversa Direta | - | - | - | - | - | X |
-| Iniciar Thread | C09 | UC01 | US02 | - | - | - |
-| Integrar Ferramentas | C10 | UC09 | US09 | - | X | X |
-| Interagir com Slackbot | C11 | UC06 | US15 | - | - | - |
+| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |
+| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |
+| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |
 | Logar no Sistema | C14 | UC05 | US12 | - | - | - |
-| Pinar Item  | C13 | UC03 | US01 | - | - | X |
-| Visualizar Estatística Geral | C15 | UC08 | US13 | X |-|X|
+| Pinar Item  | C13 | UC03 | [US01] | - | - | X |
+| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|
 | Acessibilidade | - | - | - | X | - |X|
 | Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
-| Customização do Workspace | - | - | US16 | - | X |X|
+| Customização do Workspace | - | - | [US16] | - | X |X|
 | Eficiência na Comunicação | - | - | - | - | X | - |
 | Monitorar Time | - |- | - | - | X |X|
 | Ocultação dos times a externos |-| -| - | - | - | X |
@@ -105,3 +105,23 @@
 [Q]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#q
 
 [OP]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#op
+
+[US01]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item#us01
+
+[US02]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item#us02
+
+[US03]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item#us03
+
+[US04]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item#us04
+
+[US08]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-App#us08
+
+[US09]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-App#us09
+
+[US13]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Time#us13
+
+[US14]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Time#us14
+
+[US15]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us15
+
+[US16]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us16

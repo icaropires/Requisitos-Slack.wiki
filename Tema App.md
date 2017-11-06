@@ -8,11 +8,19 @@ Como usuário, eu gostaria de integrar apps.
 
 ### Histórias de usuário
 
+<a name="us08">
+
 #### Feature: Cria App personalizado
-* [US05] Como usuário, eu gostaria de criar um app personalizado para que então eu customize meu workspace no Slack.
+* [US08] Como usuário, eu gostaria de criar um app personalizado para que então eu customize meu workspace no Slack.
+
+</a>
+
+<a name="us09">
 
 #### Feature: Integrar apps de terceiros
-* [US06] Como usuário, eu gostaria de integrar apps para que então possa tornar a gerência e a realização de atividades mais rápida.
+* [US09] Como usuário, eu gostaria de integrar apps para que então possa tornar a gerência e a realização de atividades mais rápida.
+
+</a>
 
 ### Testes de Aceitação
 
