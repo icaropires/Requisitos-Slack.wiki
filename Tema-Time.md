@@ -69,7 +69,7 @@ Como um usuário eu gostaria de organizar um time.
 
 * Adicionar configurações de privacidade a qual irá deixar usuários escolherem se querem essas estatísticas ou não.
 
-### US-14
+#### US-14
 
 * Criar formulário para criação de um time.
 
