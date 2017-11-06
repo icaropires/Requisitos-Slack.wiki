@@ -29,7 +29,7 @@ Como usuário, eu gostaria de customizar o workspace de um time.
 
 ### Testes de Aceitação
 
-#### US15
+#### US-15
 
 * O usuário tem que ser capaz de adicionar uma ou mais respostas personalizadas para cada frase correspondente.
 * O usuário tem que ser capaz de editar as respostas adicionadas.
@@ -41,7 +41,7 @@ Como usuário, eu gostaria de customizar o workspace de um time.
 
 
 
-#### US16
+#### US-16
 
 * O usuário tem que ser capaz de adicionar mensagens personalizadas que aparecerão na página de carregamento.
 * O usuário tem que ser capaz de editar as mensagens personalizadas adicionadas.
@@ -53,13 +53,13 @@ Como usuário, eu gostaria de customizar o workspace de um time.
 
 ### Tarefa
 
-#### US15
+#### US-15
 
 * Exibir repostas e frases já cadastradas.
 * Colocar campo para adicionar frase que ativa resposta(s) padrão.
 * Colocar campo para adicionar respostas padrão correspondentes.
 
-#### US16
+#### US-16
 
 * Colocar campo para adicionar novas mensagens.
 * Colocar botão para desativar exibição de messagens padrão.

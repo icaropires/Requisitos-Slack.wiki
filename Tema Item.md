@@ -38,25 +38,25 @@ Como usuário, eu gostaria de interagir com itens.
 
 ### Testes de Aceitação
 
-#### US01
+#### US-01
 
 * O usuário tem que ser capaz de pinar itens de um channel/conversa direta.
 * O usuário tem que ser capaz de de despinar itens de um channel/conversa direta.
 * O usuário tem que ser capaz de visualizar itens pinados de um channel/conversa direta.
 
-#### US02
+#### US-02
 
 * O usuário tem que ser capaz de iniciar uma thread em um channel/conversa direta a partir de um item enviado.
 * O usuário tem que ser capaz de enviar replies na thread iniciada.
 * O usuário tem que ser capaz de visualizar replies da thread iniciada.
 
-#### US03
+#### US-03
 
 * O usuário tem que ser capaz de reagir a algum item de um channel/conversa direta.
 * O usuário tem que ser capaz de remover suas reações a itens enviados em channel/conversa direta.
 * O usuário tem que ser capaz de visualizar reações de algum item.
 
-#### US04
+#### US-04
 
 * O usuário tem que ser capaz de favoritar um item de um channel/conversa direta.
 * O usuário tem que ser capaz de desfavoritar um item favoritado por ele em um channel/conversa direta.
@@ -64,21 +64,21 @@ Como usuário, eu gostaria de interagir com itens.
 
 ### Tarefas
 
-#### US01
+#### US-01
 
 * Colocar botão de pinar item nas opções de um item enviado.
 
 * Mostrar todos os itens pinados do channel/conversa direta.
 * Adicionar botão de despinar item nas opções de um item pinado.
 
-#### US02
+#### US-02
 
 * Colocar botão de iniciar uma thread nas opções de um item enviado.
 
 * Mostrar todas as threads do channel/conversa direta.
 * Colocar botão de visualizar thread do channel/conversa direta.
 
-#### US03
+#### US-03
 
 * Colocar botão de adicionar reação nas opções de um item enviado.
 
@@ -86,7 +86,7 @@ Como usuário, eu gostaria de interagir com itens.
 
 * Remover reação a mensagem ao clicar no emoji.
 
-#### US04
+#### US-04
 
 * Colocar botão de favoritar item nas opções de um item enviado.
 

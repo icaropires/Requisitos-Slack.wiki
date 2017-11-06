@@ -17,6 +17,10 @@ Como um usuário eu gostaria de organizar um time.
 
 <a name="us14">
 
+</a>
+
+<a name="us14">
+
 #### Feature: Criar channels
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
 
@@ -24,13 +28,15 @@ Como um usuário eu gostaria de organizar um time.
 
 ### Testes de Aceitação
 
+#### US-13
+>>>>>>> Add user stories links:Tema Time.md
 * O usuário tem que ser capaz de visualizar as estatísticas do grupo.
 * O usuario tem que ser capaz de visualizar as estatísticas individuais.
 * O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
 * O usuário deve ser capaz de visualizar as estatísticas dos channels.
 * A autorização de acesso a essas estatísticas deve poder ser personalizada.
 
-#### US14
+#### US-14
 * O usuário deve ser capaz de criar um novo channel.
 * O channel deve poder ser achado por outros usuários.
 * Deve ser possível adicionar novos usuários a um channel.
@@ -38,7 +44,7 @@ Como um usuário eu gostaria de organizar um time.
 
 ### Tarefas
 
-#### US13
+#### US-13
 
 * Coletar as estatísticas do time.
 
@@ -62,7 +68,7 @@ Como um usuário eu gostaria de organizar um time.
 
 * Adicionar configurações de privacidade a qual irá deixar usuários escolherem se querem essas estatísticas ou não.
 
-### US14
+### US-14
 
 * Criar formulário para criação de um time.
 

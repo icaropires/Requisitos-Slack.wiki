@@ -24,14 +24,14 @@ Como usuário, eu gostaria de integrar apps.
 
 ### Testes de Aceitação
 
-#### US05
+#### US-08
 
 * O usuário tem que ser capaz de criar app para algum workspace.
 * O usuário tem que ser capaz de fornecer o nome do app que deseja criar no workspace.
 * O usuário tem que ser capaz de selecionar qual workspace no qual ele faz parte ele deseja criar o app.
 * O usuário tem que ser capaz de de possuir acesso a API do Slack para criar app personalizado.
 
-#### US06
+#### US-09
 
 * O usuário tem que ser capaz de pesquisar apps de terceiros através de categorias/nomes para integrar ao workspace.
 * O usuário tem que ser capaz de adicionar configurações a apps integrados ao workspace.
@@ -39,7 +39,7 @@ Como usuário, eu gostaria de integrar apps.
 
 ### Tarefa
 
-#### US05
+#### US-08
 
 * Colocar campo para nome do app e time/times no qual o app é referente.
 
@@ -49,6 +49,6 @@ Como usuário, eu gostaria de integrar apps.
 
 * Gerenciar distribuição do app.
 
-#### US06
+#### US-09
 
 * O usuário deve ser capaz de buscar apps para integrar ao workspace.
