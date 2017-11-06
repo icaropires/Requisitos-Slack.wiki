@@ -37,7 +37,7 @@
 | Solicitação de Formulário Simples | - | - | [OP] |
 | Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
 
-### Frontward-from
+### Forward-from
 
 | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
 | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
