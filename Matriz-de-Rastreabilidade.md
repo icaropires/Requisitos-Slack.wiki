@@ -80,36 +80,36 @@
 
 | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NRF |
 | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
-| Adicionar Membro ao Time | - |  |  |  |  | |
-| Adicionar reação aos itens | C02 | - | US03 | - | X | |
-| Administrar Permissões | - | - | X | - |  |  |
-| Ajustar Notificações | - | - | - | - |  |  |
-| Atualizar Status | C04 | - | US11 | - |  |  |
-| Criar App Desktop | - | - | - | - |  |  |
-| Criar App Mobile | - | - | - | - | - |  |
-| Criar Channel | C07 | UC02 | US14 | - |  |  |
-| Criar Conta | - |  |  | X |  |  |
-| Criar Time | - |  |  |  |  |  |
-| Criar App Personalizado | C06 | UC07 | US08 |  |  |  |
-| Entrar em um Time | C08 | UC04 | US10 |  |  |  |
-| Enviar Item | C03, C05 | US05, US06, US07 |  | X |  |  |
-| Favoritar Item | C01 | US04 |  |  |  | X |
-| Iniciar Conversa Direta |  |  |  |  |  |  |
-| Iniciar Thread | C09 | UC01 | US02 |  |  |  |
-| Integrar Ferramentas | C10 | UC09 | US09 |  |   |  |
-| Interagir com Slackbot | C11 | UC06 | US15 |  |  |  |
-| Logar no Sistema | C14 | UC05 | US12 |  |  |  |
-| Pinar Item  | C13 | UC03 |  | US01 |  |  |
-| Visualizar Estatística Geral | C15 | UC08 | US13 |  |||
-| Acessibilidade | - |  |  |  |||
-| Acesso Rápido a Itens Importantes | - |  |  |  |||
-| Customização do Workspace | - | US16 |  |  |||
-| Eficiência na Comunicação | - |  |  |  |||
-| Monitorar Time | - |  |  |  |||
-| Ocultação dos times a externos || | - |  |  |  |
-| Organização do time | - |  |  |  |||
-| Solicitação de Formulário Simples | - |  |  |  |||
-| Suporte a assuntos privados | C12 |  |  |  ||||
+| Adicionar Membro ao Time | - | - | - | - | X |X |
+| Adicionar reação aos itens | C02 | - | US03 | - | - | -|
+| Administrar Permissões | - | - | - | - | X  | X |
+| Ajustar Notificações | - | - | - | - | - | X |
+| Atualizar Status | C04 | - | US11 | - | - | - |
+| Criar App Desktop | - | - | - | - | - | X |
+| Criar App Mobile | - | - | - | - | - | X |
+| Criar Channel | C07 | UC02 | US14 | - | X | X |
+| Criar Conta | - | - | - | - | X | - |
+| Criar Time | - | - | - | - | X | - |
+| Criar App Personalizado | C06 | UC07 | US08 | - | - | - |
+| Entrar em um Time | C08 | UC04 | US10 | - | - | - |
+| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
+| Favoritar Item | C01 | - | US04 | - | X | X |
+| Iniciar Conversa Direta | - | - | - | - | - | X |
+| Iniciar Thread | C09 | UC01 | US02 | - | - | - |
+| Integrar Ferramentas | C10 | UC09 | US09 | - | X | X |
+| Interagir com Slackbot | C11 | UC06 | US15 | - | - | - |
+| Logar no Sistema | C14 | UC05 | US12 | - | - | - |
+| Pinar Item  | C13 | UC03 | US01 | - | - | X |
+| Visualizar Estatística Geral | C15 | UC08 | US13 | - |-|X|
+| Acessibilidade | - | - | - | - | - |X|
+| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
+| Customização do Workspace | - | - | US16 | - | X |X|
+| Eficiência na Comunicação | - | - | - | - | X | - |
+| Monitorar Time | - |- | - | - | X |X|
+| Ocultação dos times a externos |-| -| - | - | - | X |
+| Organização do time | - | - | - | - | X |-|
+| Solicitação de Formulário Simples | - | - | - | - | X |X|
+| Suporte a assuntos privados | C12 | - | - | - |-|X|
 
 ### 2. Descrição dos elementos da matriz
 
