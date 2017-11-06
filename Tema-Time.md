@@ -29,7 +29,7 @@ Como um usuário eu gostaria de organizar um time.
 ### Testes de Aceitação
 
 #### US-13
->>>>>>> Add user stories links:Tema Time.md
+
 * O usuário tem que ser capaz de visualizar as estatísticas do grupo.
 * O usuario tem que ser capaz de visualizar as estatísticas individuais.
 * O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
@@ -37,6 +37,7 @@ Como um usuário eu gostaria de organizar um time.
 * A autorização de acesso a essas estatísticas deve poder ser personalizada.
 
 #### US-14
+
 * O usuário deve ser capaz de criar um novo channel.
 * O channel deve poder ser achado por outros usuários.
 * Deve ser possível adicionar novos usuários a um channel.
