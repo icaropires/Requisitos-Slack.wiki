@@ -11,7 +11,7 @@ Como um usuário eu gostaria de organizar um time.
 <a name="us13">
 
 #### Feature: Visualizar estatísticas
-* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
+* US13 Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
 
 </a>
 
