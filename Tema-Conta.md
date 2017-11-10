@@ -23,6 +23,13 @@ sobre assuntos do time.
 
 </a>
 
+<a name="us012">
+
+#### Feature: Logar no sistema
+* [US12] Como usuário, gostaria de logar no sistema para que eu consiga ter acesso aos times no qual eu faço parte.
+
+</a>
+
 ### Testes de Aceitação
 
 #### US-10
@@ -37,6 +44,10 @@ sobre assuntos do time.
 * O usuário deve ser capaz de setar um status sugerido pelo Slack ou inserir um próprio.
 * O usuário deve ser capaz de limpar seu status quando desejar.
 * O usuário deve ser capaz de editar seu status quando desejar.
+
+#### US-12
+* O usuário deve ser capaz de logar no sistema.
+* O usuário deve ser capaz de selecionar entre os times que ele tem acesso.
 
 ### Tarefas
 
@@ -54,3 +65,7 @@ sobre assuntos do time.
 * Limpar status.
 * Editar status.
 * Remover status.
+
+#### US-12
+* Inserir email;
+* Inserir senha.
