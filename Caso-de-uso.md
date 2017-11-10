@@ -33,7 +33,7 @@
   Para que AT01 possa logar no sistema, ele deve ter ou um navegador para acessar a página do slack ou o slack instalado em seu dispositivo, seja mobile ou desktop.
 
 ### 4. Pós-condições
-4.1 O sistema deve iniciar a thread e salvar os replies
+4.1 O sistema deve iniciar a thread e salvar os replies.
 Ao término do procedimento a thread da mensagem no qual  foi iniciada deve ter registrado os replies do AT01.
 
 ### 5. Fluxo Principal
