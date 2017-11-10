@@ -1,5 +1,3 @@
-# Caso de Uso
-
 ## Diagrama de caso de uso - Versão 1
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/Use_Case_Diagram.png" width=800></img>
@@ -34,6 +32,7 @@
 
 ### 4. Pós-condições
 #### 4.1 O sistema deve iniciar a thread e salvar os replies
+
 Ao término do procedimento a thread da mensagem no qual  foi iniciada deve ter registrado os replies do AT01.
 
 ### 5. Fluxo Principal
