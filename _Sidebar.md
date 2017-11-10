@@ -21,7 +21,7 @@
 * [Cenário e Léxico](https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios)
 
 #### Modelagem Tradicional
-* [Caso de Uso]()
+* [Caso de Uso](https://github.com/icaropires/Requisitos-Slack/wiki/Caso-de-uso)
 
 * [Especificação Suplementar]()
 
