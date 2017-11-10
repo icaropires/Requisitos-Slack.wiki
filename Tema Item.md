@@ -36,6 +36,14 @@ Como usuário, eu gostaria de interagir com itens.
 
 </a>
 
+## Épico - [EP1] Enviar item
+
+<p align='justify'>
+Como usuário, eu gostaria de enviar itens.
+</p>
+
+### Histórias de usuário
+
 <a name="us05">
 
 #### Feature: Adicionar trecho de código
