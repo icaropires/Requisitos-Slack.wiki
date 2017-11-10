@@ -36,6 +36,27 @@ Como usuário, eu gostaria de interagir com itens.
 
 </a>
 
+<a name="us05">
+
+#### Feature: Adicionar trecho de código
+* [US05] Como usuário, eu gostaria de adicionar trechos de código para que então eu possa tirar dúvidas de código com outros membros do time.
+
+</a>
+
+<a name="us06">
+
+#### Feature: Compartilhar arquivos
+* [US06] Como usuário, eu gostaria de compartilhar arquivos para que então outros membros possam ter acesso a um arquivo em específico
+
+</a>
+
+<a name="us07">
+
+#### Feature: Enviar mensagens diretas
+* [US07] Como usuário, eu gostaria de enviar mensagens diretas para que então eu comunique com um membro de forma privada
+
+</a>
+
 ### Testes de Aceitação
 
 #### US-01
@@ -61,6 +82,24 @@ Como usuário, eu gostaria de interagir com itens.
 * O usuário tem que ser capaz de favoritar um item de um channel/conversa direta.
 * O usuário tem que ser capaz de desfavoritar um item favoritado por ele em um channel/conversa direta.
 * O usuário tem que ser capaz de visualizar itens favoritados por ele em um channel/conversa direta.
+
+#### US-05
+
+* O usuário tem que ser capaz de escrever trechos de código em um channel/conversa direta.
+* O usuário tem que ser capaz de escolher a linguagem do código.
+* O usuário tem que ser capaz de selecionar opção de quebrar linha do código.
+* O usuário tem que ser capaz de adicionar um título para o trecho do código.
+* O usuário tem que ser capaz de adicionar um comentário para o trecho do código.
+
+#### US-06
+
+* O usuário tem que ser capaz de compartilhar arquivos em um channel/conversa direta.
+* O usuário tem que ser capaz de adicionar um comentário para o arquivo.
+* O usuário tem que ser capaz de adicionar um título para o arquivo.
+
+#### US-07
+
+* O usuário tem que ser capaz de enviar itens para um membro de maneira privada.
 
 ### Tarefas
 
@@ -93,3 +132,23 @@ Como usuário, eu gostaria de interagir com itens.
 * Visualizar todos os itens favoritados em um página.
 
 * Colocar botão de desfavoritar item nas opções de um item favoritado.
+
+#### US-05
+
+* Colocar botão de adicionar trecho de código.
+
+* Mostrar formulário para adicionar o código e suas informações.
+
+#### US-06
+
+* Colocar botão de adicionar arquivo para ser compartilhado.
+
+* Exibir tela para selecionar o arquivo a ser compartilhado.
+
+* Mostrar formulário para adicionar informações do arquivo.
+
+#### US-07
+
+* Colocar botão no workspace referente aos membros do time.
+
+* Exibir mensagens da conversa entre o usuário e o membro do time.
