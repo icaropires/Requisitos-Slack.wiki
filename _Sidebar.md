@@ -35,6 +35,8 @@
 
 * [Tema Time](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Time)
 
+* [Tema Conta](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Conta)
+
 #### Modelagem orientada a meta
 
 * [I*](https://github.com/icaropires/Requisitos-Slack/wiki/Modelagem-Intencional---i-*)
