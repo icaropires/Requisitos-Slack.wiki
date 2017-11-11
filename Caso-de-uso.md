@@ -15,3 +15,4 @@
 + [UC08 - Visualizar Estatística Geral](https://github.com/icaropires/Requisitos-Slack/wiki/UC08)
 + [UC09 - Integrar ferramentas](https://github.com/icaropires/Requisitos-Slack/wiki/UC09)
 + [UC10 - Adicionar membro ao Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC10)
++ [UC15 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)
