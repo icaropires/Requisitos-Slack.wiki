@@ -2,6 +2,7 @@
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/Use_Case_Diagram.png" width=800></img>
 
+[UC01](#UC02---Criar-Channel)
 
 ## UC01 - Iniciar uma thread
 
