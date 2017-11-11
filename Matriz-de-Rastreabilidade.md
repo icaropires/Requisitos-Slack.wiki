@@ -7,7 +7,7 @@
 
 
 | RF/RNF | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
-| :-----: || :-------: | :----------: | :----------: | :---------------------: |
+| :----: | :-------: | :----------: | :----------: | :---------------------: |
 |RF01| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] ||
 |RF02| Adicionar Reação aos itens |  |  |  |
 |RF03| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
