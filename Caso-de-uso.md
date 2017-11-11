@@ -2,7 +2,7 @@
 
 <img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/Use_Case_Diagram.png" width=800></img>
 
-[UC01](#UC02---Criar-Channel)
+[UC01](#uc02)
 
 ## UC01 - Iniciar uma thread
 
@@ -63,7 +63,7 @@ Ao término do procedimento a thread da mensagem no qual  foi iniciada deve ter 
 |:-----------:|:-------------:|
 |1. Usuário exclui a mensagem no qual AT01 iniciou uma thread.|2. Sistema deleta a mensagem mas os replies registrados na thread iniciada pelo AT01 não são excluídos.|
 
-
+<a name="uc02"></a>
 ## UC02 - Criar channel
 
 ### 1. Breve descrição
