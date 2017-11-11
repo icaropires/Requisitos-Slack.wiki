@@ -155,69 +155,68 @@ src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateaGoogleDo
 ### Planilha Google
 
 <img
-src="https
-://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateS.png" width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateS.png" width=800></img>
 
 ### Apresentações Google
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateaGooglePresentation.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateaGooglePresentation.png" width=800></img>
 
 ### Documentos Google
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateaGoogleDocument.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/CreateaGoogleDocument.png" width=800></img>
 
 ## Favoritar Item  
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/favoritar_item.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/favoritar_item.png" width=800></img>
 
 
 ## Iniciar Conversa Direta
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/conversa_direta.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/conversa_direta.png" width=800></img>
 
 ## Iniciar Thread
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/iniciar_thread.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/iniciar_thread.png" width=800></img>
 
 ## Integrar Ferramentas
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/integrar_ferramenta_1.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/integrar_ferramenta_1.png" width=800></img>
 
 ## Interagir com Slackbot
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_1.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_1.png" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_2.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_2.png" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_3.png"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/interagir_com_slackbot_3.png" width=800></img>
 
 ## Logar no Sistema
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/logar_no_sistema_1"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/logar_no_sistema_" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/logar_no_sistema_2"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/logar_no_sistema_2" width=800></img>
 
 ## Pinar Item
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pinar_item_1"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pinar_item_1" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pinar_item_2"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pinar_item_2" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/visualizar_estatistica_geral_1"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/visualizar_estatistica_geral_1" width=800></img>
 
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/visualizar_estatistica_geral_2"width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/visualizar_estatistica_geral_2" width=800></img>
