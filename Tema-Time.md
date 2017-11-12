@@ -11,11 +11,7 @@ Como um usuário eu gostaria de organizar um time.
 <a name="us13">
 
 #### Feature: Visualizar estatísticas
-* US13 Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
-
-</a>
-
-<a name="us14">
+* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
 
 </a>
 
@@ -23,6 +19,27 @@ Como um usuário eu gostaria de organizar um time.
 
 #### Feature: Criar channels
 * [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
+
+</a>
+
+<a name="us15">
+
+#### Feature: Adicionar membro
+* [US15] Como usuário, eu quero adicionar membro para que eu consiga integrar mais pessoas a minha equipe.
+
+</a>
+
+<a name="us16">
+
+#### Feature: Administrar permissões
+* [US16] Como gerente, eu quero administrar permissões para que eu controle quem pode realizar algumas ações no time.
+
+</a>
+
+<a name="us17">
+
+#### Feature: Criar Time
+* [US17] Como membro externo, eu quero criar time para que eu tenha um local de comunicação com a minha equipe.
 
 </a>
 
@@ -42,6 +59,31 @@ Como um usuário eu gostaria de organizar um time.
 * O channel deve poder ser achado por outros usuários.
 * Deve ser possível adicionar novos usuários a um channel.
 * Adicionar um channel e adicionar usuários ao channel deve ser limitado pelas permissões do usuário.
+
+#### US-15
+
+* O usuário deve ser capaz de convidar outros membros enviando convite no email do convidado.
+* O usuário deve ser capaz de enviar a URL do time para algum convidado.
+
+#### US-16
+
+* O gerente deve ser capaz de escolher quais usuários podem convidar membros externos para entrar no time.
+* O gerente deve ser capaz de escolher quais usuários podem enviar itens no channel #general.
+* O gerente deve ser capaz de escolher quais usuários podem editar itens enviados.
+* O gerente deve ser capaz de escolher quais usuários podem excluir itens enviados.
+* O gerente deve ser capaz de escolher quais usuários podem criar outros channels.
+* O gerente deve ser capaz de escolher quais usuários podem arquivar channels.
+* O gerente deve ser capaz de escolher quais usuários podem remover membros de algum channel.
+* O gerente deve ser capaz de escolher quais usuários podem ter acesso a estatística do time.
+
+#### US-17
+
+* O membro externo deve ser capaz de criar um time.
+* O membro externo deve ser capaz de fornecer seu email para criar o time.
+* O membro externo deve ser capaz de fornecer seu nome para criar o time.
+* O membro externo deve ser capaz de fornecer o nome do time.
+* O membro externo deve ser capaz de fornecer o objetivo do time.
+* O membro externo deve ser capaz de fornecer o número mínimo e máximo de membros do time.
 
 ### Tarefas
 
@@ -78,3 +120,19 @@ Como um usuário eu gostaria de organizar um time.
 * Criar o channel quando o formulário for preenchido corretamente.
 
 * Adicionar opções para criação de times nas diferentes plataformas do slack.
+
+#### US-15
+
+* Criar formulário com endereço de email e nome completo do convidado.
+
+* Criar URL com tempo de expiração para ser usada por um convidado que deseja entrar no time.
+
+#### US-16
+
+* Criar formulário com seleção dos usuários que podem ter acesso a certas funcionalidades do sistema.
+
+#### US-17
+
+* Criar formulário para membro externo fornecer email e nome completo.
+
+* Criar formulário para membro externo fornecer nome, objetivo e número mínimo e máximo do time.
