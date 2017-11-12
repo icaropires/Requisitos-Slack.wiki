@@ -16,3 +16,5 @@
 + [UC09 - Integrar ferramentas](https://github.com/icaropires/Requisitos-Slack/wiki/UC09)
 + [UC10 - Adicionar membro ao Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC10)
 + [UC15 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)
++ [UC19 - Adicionar trecho de código](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)+ [UC15 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC19)
++ [UC20 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)+ [UC15 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC20)
