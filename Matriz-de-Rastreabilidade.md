@@ -74,6 +74,195 @@
 |RNF20| Solicitação de Formulário Simples | - | - | - | - | X |X|
 |RNF21| Suporte a assuntos privados | C12 | - | - | - |-|X|
 
+## Telas - Desktop/Web
+
+### TL01 - Adicionar Membro ao Time 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_1.png" width=800></img>
+
+### TL02 - Administrar Permissoes 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_1.png" width=800></img>
+
+### TL03 - Administrar Permissoes 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_2.png" width=800></img>
+
+### TL04 - Administrar Permissoes 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_3.png" width=800></img>
+
+### TL05 - Administrar Permissoes 4
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_4.png" width=800></img>
+
+### TL06 - Administrar Permissoes 5
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_5.png" width=800></img>
+
+### TL07 - Ajustar Notificacoes 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_1.png" width=800></img>
+
+### TL08 - Ajustar Notificacoes 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_2.png" width=800></img>
+
+### TL09 - Ajustar Notificacoes 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_3.png" width=800></img>
+
+### TL10 - Criar Channel 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_1.png" width=800></img>
+
+### TL11 - Criar Conta 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_conta_1.png" width=800></img>
+
+### TL12 - Criar Slack App 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_1.png" width=800></img>
+
+### TL13 - Criar Slack App 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_2.png" width=800></img>
+
+### TL14 - Criar Slack App 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_3.png" width=800></img>
+
+### TL15 - Criar Slack App 4
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_4.png" width=800></img>
+
+### TL16 - Criar Slack App Lateral
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_lateral.png" width=800></img>
+
+### TL17 - Criar Time 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_1.png" width=800></img>
+
+### TL18 - Enviar Item (Geral)
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_geral.png" width=800></img>
+
+### TL19 - Enviar Item (Google Document)
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_document.png" width=800></img>
+
+### TL20 - Enviar Item (Google Presentation)
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_presentation.png" width=800></img>
+
+### TL21 - Enviar Item (Google Spreadsheet)
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_spreadsheet.png" width=800></img>
+
+### TL22 - Enviar Item (Post) 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_post_1.png" width=800></img>
+
+### TL23 - Enviar Item (Post) 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_post_2.png" width=800></img>
+
+### TL24 - Enviar Item (Trecho Codigo Texto)
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_trecho_codigo_texto.png" width=800></img>
+
+### TL25 - Favoritar Item
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item.png" width=800></img>
+
+### TL26 - Iniciar Conversa Direta
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta.png" width=800></img>
+
+### TL27 - Integrar Ferramenta 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/integrar_ferramenta_1.png" width=800></img>
+
+### TL28 - Interagir com Slackbot 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_1.png" width=800></img>
+
+### TL29 - Logar no Sistema 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_1.png" width=800></img>
+
+### TL30 - Logar no Sistema 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_2.png" width=800></img>
+
+### TL31 - Manage Apps
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/manage_apps.png" width=800></img>
+
+### TL32 - Pinar Item 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_1.png" width=800></img>
+
+### TL33 - Pinar Item 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_2.png" width=800></img>
+
+### TL34 - Visualizar Estatistica Geral 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/visualizar_estatistica_geral_1.png" width=800></img>
+
+### TL35 - Visualizar Estatistica Geral 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/visualizar_estatistica_geral_2.png" width=800></img>
+
+
+## Telas - Mobile
+
+### TLM01 - Adicionar Membro ao Time 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_1_mobile.png" width=400></img>
+
+### TLM02 - Adicionar Membro ao Time 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_2_mobile.png" width=400></img>
+
+### TLM03 - Adicionar Membro ao Time 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_3_mobile.png" width=400></img>
+
+### TLM04 - Ajustar Notificacoes 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_1.png" width=400></img>
+
+### TLM05 - Ajustar Notificacoes 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_2.png" width=400></img>
+
+### TLM06 - Ajustar Notificacoes 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_3.png" width=400></img>
+
+### TLM07 - Criar App
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_app_mobile.png" width=400></img>
+
+### TLM08 - Criar Channel 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_1_mobile.png" width=400></img>
+
+### TLM09 - Criar Channel 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_2_mobile.png" width=400></img>
+
+### TLM10 - Criar Conta 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_conta_1_mobile.png" width=400></img>
+
+### TLM11 - Criar Time 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_1_mobile.png" width=400></img>
+
+### TLM12 - Criar Time 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_2_mobile.png" width=400></img>
+
+### TLM13 - Entrar em um Time
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/entrar_em_um_time_mobile.png" width=400></img>
+
+### TLM14 - Enviar Item
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_mobile.png" width=400></img>
+
+### TLM15 - Favoritar Item 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_1_mobile.png" width=400></img>
+
+### TLM16 - Favoritar Item 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_2_mobile.png" width=400></img>
+
+### TLM17 - Favoritar Item 3
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_3_mobile.png" width=400></img>
+
+### TLM18 - Iniciar Conversa Direta 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta_1_mobile.png" width=400></img>
+
+### TLM19 - Iniciar Conversa Direta 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta_2_mobile.png" width=400></img>
+
+### TLM20 - Iniciar Thread 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_thread_1_mobile.png" width=400></img>
+
+### TLM21 - Iniciar Thread 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_thread_2_mobile.png" width=400></img>
+
+### TLM22 - Interagir com Slackbot 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_1_mobile.png" width=400></img>
+
+### TLM23 - Interagir com Slackbot 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_2_mobile.png" width=400></img>
+
+### TLM24 - Logar no Sistema
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_mobile.png" width=400></img>
+
+### TLM25 - Pinar Item 1
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_1_mobile.png" width=400></img>
+
+### TLM26 - Pinar Item 2
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_2_mobile.png" width=400></img>
+
+
 [RP1]: https://github.com/icaropires/Requisitos-Slack/wiki/Pr%C3%A9-Rastreabilidade#rp1
 
 [RP2]: https://github.com/icaropires/Requisitos-Slack/wiki/Pr%C3%A9-Rastreabilidade#rp2
@@ -100,6 +289,7 @@
 
 [MA5]: https://github.com/icaropires/Requisitos-Slack/wiki/Pr%C3%A9-Rastreabilidade#ma5
 
+
 [E]: https://github.com/icaropires/Requisitos-Slack/wiki/Entrevista-com-Membro-da-Empresa-Jr.-Orc'estra
 
 [I]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#i
@@ -107,6 +297,7 @@
 [Q]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#q
 
 [OP]: https://github.com/icaropires/Requisitos-Slack/wiki/Elicita%C3%A7%C3%A3o#op
+
 
 [US01]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item#us01
 
@@ -127,194 +318,3 @@
 [US15]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us15
 
 [US16]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us16
-
-## Telas - Desktop/Web
-
-### TL01 - Enviar Item
-<Img Src="Https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item.pngg" width=800></img>
-
-### TL02 - Adicionar Membro ao Time 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_1.png" width=800></img>
-
-### TL03 - Administrar Permissoes 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_1.png" width=800></img>
-
-### TL04 - Administrar Permissoes 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_2.png" width=800></img>
-
-### TL05 - Administrar Permissoes 3
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_3.png" width=800></img>
-
-### TL06 - Administrar Permissoes 4
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_4.png" width=800></img>
-
-### TL07 - Administrar Permissoes 5
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/administrar_permissoes_5.png" width=800></img>
-
-### TL010 - Ajustar Notificacoes 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_1.png" width=800></img>
-
-### TL011 - Ajustar Notificacoes 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_2.png" width=800></img>
-
-### TL012 - Ajustar Notificacoes 3
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_3.png" width=800></img>
-
-### TL013 - Criar Channel 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_1.png" width=800></img>
-
-### TL014 - Criar Conta 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_conta_1.png" width=800></img>
-
-### TL015 - Criar Slack App 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_1.png" width=800></img>
-
-### TL016 - Criar Slack App 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_2.png" width=800></img>
-
-### TL017 - Criar Slack App 3
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_3.png" width=800></img>
-
-### TL020 - Criar Slack App 4
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_4.png" width=800></img>
-
-### TL021 - Criar Slack App Lateral
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_slack_app_lateral.png" width=800></img>
-
-### TL022 - Criar Time 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_1.png" width=800></img>
-
-### TL023 - Enviar Item (Geral)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_geral.png" width=800></img>
-
-### TL024 - Enviar Item (Google Document)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_document.png" width=800></img>
-
-### TL025 - Enviar Item (Google Presentation)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_presentation.png" width=800></img>
-
-### TL026 - Enviar Item (Google Spreadsheet)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_google_spreadsheet.png" width=800></img>
-
-### TL027 - Enviar Item (Post 1)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_post_1.png" width=800></img>
-
-### TL030 - Enviar Item (Post 2)
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_post_2.png" width=800></img>
-
-### TL031 - Enviar Item (Trecho Codigo Texto)
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_trecho_codigo_texto.png" width=800></img>
-
-### TL032 - Favoritar Item
-<Img Src="Https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item.png" width=800></img>
-
-### TL033 - Iniciar Conversa Direta
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta.png" width=800></img>
-
-### TL034 - Iniciar Thread
-<Img Src="Https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_thread.png" width=800></img>
-
-### TL035 - Integrar Ferramenta 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/integrar_ferramenta_1.png" width=800></img>
-
-### TL036 - Interagir Com Slackbot 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_1.png" width=800></img>
-
-### TL037 - Logar No Sistema 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_1.png" width=800></img>
-
-### TL040 - Logar No Sistema 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_2.png" width=800></img>
-
-### TL041 - Manage Apps
-<Img Src="Https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/manage_apps.png" width=800></img>
-
-### TL042 - Pinar Item 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_1.png" width=800></img>
-
-### TL043 - Pinar Item 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_2.png" width=800></img>
-
-### TL044 - Pinar Item 3
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_3.png" width=800></img>
-
-### TL045 - Visualizar Estatistica Geral 1
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/visualizar_estatistica_geral_1.png" width=800></img>
-
-### TL046 - Visualizar Estatistica Geral 2
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/visualizar_estatistica_geral_2.png" width=800></img>
-
-
-## Telas - Mobile
-
-### TLM01 - Adicionar Membro ao Time 1
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_1_mobile.png" width=800></img>
-
-### TLM02 - Adicionar Membro ao Time 2
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_2_mobile.png" width=800></img>
-
-### TLM03 - Adicionar Membro ao Time 3
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/adicionar_membro_ao_time_3_mobile.png" width=800></img>
-
-### TLM04 - Ajustar notificacoes 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_1.png" width=800></img>
-
-### TLM05 - Ajustar notificacoes 2
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_2.png" width=800></img>
-
-### TLM06 - Ajustar notificacoes 3
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/ajustar_notificacoes_mobile_3.png" width=800></img>
-
-### TLM07 - Criar App
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_app_mobile.png" width=800></img>
-
-### TLM010 - Criar Channel 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_1_mobile.png" width=800></img>
-
-### TLM011 - Criar Channel 2
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_channel_2_mobile.png" width=800></img>
-
-### TLM012 - Criar Conta 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_conta_1_mobile.png" width=800></img>
-
-### TLM013 - Criar Time 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_1_mobile.png" width=800></img>
-
-### TLM014 - Criar Time 2
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/criar_time_2_mobile.png" width=800></img>
-
-### TLM015 - Entrar Em Um Time
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/entrar_em_um_time_mobile.png" width=800></img>
-
-### TLM016 - Enviar Item
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/enviar_item_mobile.png" width=800></img>
-
-### TLM017 - Favoritar Item 1
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_1_mobile.png" width=800></img>
-
-### TLM020 - Favoritar Item 2
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_2_mobile.png" width=800></img>
-
-### TLM021 - Favoritar Item 3
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/favoritar_item_3_mobile.png" width=800></img>
-
-### TLM022 - Iniciar Conversa Direta 1
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta_1_mobile.png" width=800></img>
-
-### TLM023 - Iniciar Conversa Direta 2
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_conversa_direta_2_mobile.png" width=800></img>
-
-### TLM024 - Iniciar Thread
-<Img Src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/iniciar_thread_mobile.png" width=800></img>
-
-### TLM025 - Interagir com Slackbot 1
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_1_mobile.png" width=800></img>
-
-### TLM026 - Interagir com Slackbot 2
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/interagir_com_slackbot_2_mobile.png" width=800></img>
-
-### TLM027 - Logar no Sistema
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/logar_no_sistema_mobile.png" width=800></img>
-
-### TLM030 - Pinar Item
-<Img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/matriz_rastreabilidade/pinar_item_mobile.png" width=800></img>
