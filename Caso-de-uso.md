@@ -18,3 +18,4 @@
 + [UC15 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)
 + [UC19 - Adicionar trecho de código](https://github.com/icaropires/Requisitos-Slack/wiki/UC19)
 + [UC20 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC20)
++ [UC21 - Enviar mensagem](https://github.com/icaropires/Requisitos-Slack/wiki/UC21)
