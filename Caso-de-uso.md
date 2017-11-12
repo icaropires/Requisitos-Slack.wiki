@@ -1,6 +1,6 @@
 ## Diagrama de caso de uso - Versão 1
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/modelagem/Use_Case_Diagram.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/modelagem/diagrama_de_caso_de_uso.png" width=800></img>
 
 
 ## Especificação dos Casos de Uso
