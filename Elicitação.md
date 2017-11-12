@@ -127,7 +127,7 @@ Como resultado, se obtêm a tabela abaixo:
 Através do questionário, foi possível analizar os problemas comuns de comunicação que ocorrem entre membros de equipe. Os dados permitem inferir que esses problemas não dependem do tamanho da equipe e se utilizam ou não o Slack.
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/problemas.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/problemas.png" width=800></img>
 
 <p align="justify">
 Baseado nos principais problemas de comunicação mapeados de acordo com o resultado do questionário fizemos uma relação entre esses problemas e a priorização das funcionalidades. São elas:

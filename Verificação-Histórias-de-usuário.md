@@ -35,16 +35,16 @@ Ao revisar o documento e tendo em vista os tópicos apresentados no tópico ante
 
 #### Features - Antes
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/features.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/features.png" width=800></img>
 
 #### Features - Depois
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/n_feature.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/n_feature.png" width=800></img>
 
 #### Features - Antes
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/testes.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/testes.png" width=800></img>
 
 #### Features - Depois
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/n_testes.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/n_testes.png" width=800></img>

@@ -10,7 +10,7 @@ Foram elaborados alguns modelos conceituais para representar algumas das funcion
 Neste primeiro modelo, está representado um modelo estratégico de dependência que apresenta as principais funcionalidades do Slack.
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/istar.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/istar.png" width=800></img>
 
 # i * - Strategic Rationale Model - SR
 
@@ -20,12 +20,12 @@ Além da modelagem estratégica de dependência, foram elaborados mais três mod
 
 ## SR do Usuário
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/usuario.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/usuario.png" width=800></img>
 
 ## SR do Candidato a Usuário
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/candidato.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/candidato.png" width=800></img>
 
 ## SR do Gerente
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/gerente.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/gerente.png" width=800></img>

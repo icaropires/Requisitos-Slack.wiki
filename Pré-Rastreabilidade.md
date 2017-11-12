@@ -72,21 +72,21 @@
 
 ##### RP1 - Rich Picture com foco na compania
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich picture.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich picture.png" width=800></img>
 
 </a>
 
 <a name="rp2" >
 
 ##### RP2 - Rich Picture com foco no funcionário
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich picture 2.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich picture 2.png" width=800></img>
 
 </a>
 
 <a name="ma1" >
 
 ##### MA1 - Modelo de argumentação
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/argumentacao.png" width=800></img>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Uma nova ferramenta de comunicação será implantada numa empresa hipotética. Alguns funcionários discutem sobre essa decisão:
 
@@ -105,7 +105,7 @@
 
 ##### MA2 - Modelo de argumentação - Ícaro Pires
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_icaro.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/argumentacao_individual_icaro.png" width=800></img>
 
 </a>
 
@@ -113,7 +113,7 @@
 
 ##### MA3 - Modelo de argumentação - João Robson
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_joao.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/argumentacao_individual_joao.png" width=800></img>
 
 </a>
 
@@ -121,7 +121,7 @@
 
 ##### MA4 - Modelo de argumentação - Letícia de Souza
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_leticia.jpg" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/argumentacao_individual_leticia.jpg" width=800></img>
 
 </a>
 
@@ -129,7 +129,7 @@
 
 ##### MA5 - Modelo de argumentação - Vinicius Ferreira
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_individual_vinicius.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/argumentacao_individual_vinicius.png" width=800></img>
 
 </a>
 
@@ -158,7 +158,7 @@
 
 #### RP3 - RP1 melhorado
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_compania_v2.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_compania_v2.png" width=800></img>
 
 </a>
 
@@ -166,7 +166,7 @@
 
 #### RP4 - RP2 melhorado
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_funcionario_v2.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_funcionario_v2.png" width=800></img>
 
 </a>
 
@@ -174,7 +174,7 @@
 
 #### RP5 - Rich Picture Individual - Ícaro Pires
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_icaro.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_individual_icaro.png" width=800></img>
 
 </a>
 
@@ -182,7 +182,7 @@
 
 #### RP6 - Rich Picture Individual - João Robson
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_joao.jpg" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_individual_joao.jpg" width=800></img>
 
 </a>
 
@@ -190,7 +190,7 @@
 
 #### RP7 - Rich Picture Individual - Letícia de Souza
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_leticia.jpeg" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_individual_leticia.jpeg" width=800></img>
 
 </a>
 
@@ -198,6 +198,6 @@
 
 #### RP8 - Rich Picture Individual - Vinicius Ferreira
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/rich_picture_individual_vinicius.jpg" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/pre_rastreabilidade/rich_picture_individual_vinicius.jpg" width=800></img>
 
 </a>
