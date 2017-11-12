@@ -67,14 +67,14 @@ Como um usuário eu gostaria de organizar um time.
 
 #### US-16
 
-* O gerente deve ser capaz de escolher quais usuários podem convidar membros externos para entrar no time.
-* O gerente deve ser capaz de escolher quais usuários podem enviar itens no channel #general.
-* O gerente deve ser capaz de escolher quais usuários podem editar itens enviados.
-* O gerente deve ser capaz de escolher quais usuários podem excluir itens enviados.
-* O gerente deve ser capaz de escolher quais usuários podem criar outros channels.
-* O gerente deve ser capaz de escolher quais usuários podem arquivar channels.
-* O gerente deve ser capaz de escolher quais usuários podem remover membros de algum channel.
-* O gerente deve ser capaz de escolher quais usuários podem ter acesso a estatística do time.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode convidar membros externos para entrar no time.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode enviar itens no channel #general.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode editar itens enviados.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode excluir itens enviados.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode criar outros channels.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode arquivar channels.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode remover membros de algum channel.
+* O gerente deve ser capaz de escolher qual grupo de usuários pode ter acesso a estatística do time.
 
 #### US-17
 
@@ -129,7 +129,7 @@ Como um usuário eu gostaria de organizar um time.
 
 #### US-16
 
-* Criar formulário com seleção dos usuários que podem ter acesso a certas funcionalidades do sistema.
+* Criar formulário com seleção do grupo de usuários que pode ter acesso a certas funcionalidades do sistema.
 
 #### US-17
 
