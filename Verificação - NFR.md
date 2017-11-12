@@ -18,12 +18,12 @@
 
 ## Antigo
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/antigo_marcado_NFR.jpg" width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/antigo_marcado_NFR.jpg" width=800></img>
 
 ## Novo sem marcações
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/desmarcado_NFR.jpg" width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/desmarcado_NFR.jpg" width=800></img>
 
 ## Novo com marcações
 <img
-src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/marcado_NFR.jpg" width=800></img>
+src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/verificacao/marcado_NFR.jpg" width=800></img>
