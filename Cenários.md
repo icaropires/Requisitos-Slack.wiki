@@ -244,6 +244,10 @@ Objeto
 ### Impacto(s)
 Prover informações relevantes aos membros/gerentes de um grupo de trabalho.
 
+### Sinônimo(s)
+ estatística, estatísticas, analytic
+
+## Arquivo
 
 ## Arquivo
 ### Noção
@@ -272,7 +276,7 @@ Objeto
 Dividir grupos em subgrupos com objetivos mais específicos.
 
 ### Sinônimo(s)
-canal
+canal, canais, channels
 
 
 ## Collapse
@@ -286,7 +290,7 @@ Verbo
 Arquivos que antes poderiam estar expandidos podem ser estreitados na tela de um canal atual.
 
 ### Sinônimo(s)
-estreitar, diminuir
+estreitar, estreitado, estreitados, diminuir, colapsar, colapsado, colapsados
 
 
 ## Comentado
@@ -344,8 +348,7 @@ Verbo
 Modificar mensagem enviada.
 
 ### Sinônimo(s)
-editar mensagem
-
+ editar mensagem, editar mensagens, edit messages
 
 ## Emojis
 ### Noção
@@ -358,7 +361,7 @@ Objeto
 Membros de um time podem expressar ideias, reações, palavras ou frases através de imagens (símbolo).
 
 ### Sinônimo(s)
-ícone, imagem, caractere
+ emoji, carinhas, emojisar
 
 
 ## Expand
@@ -372,7 +375,7 @@ Verbo
 Arquivos que estavam estreitos podem ser expandidos na tela de um canal atual.
 
 ### Sinônimo
-expandir
+expandir, expandido, irá expandir, expandirá
 
 # F
 

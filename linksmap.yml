@@ -1,51 +1,51 @@
 - word: analytics
-  synonymous:
-  link:
+  synonymous: estatística, estatísticas, analytic
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#analytics
   alias: yes
 
 - word: arquivo
   synonymous: file, arquivos, files
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#arquivo
   alias: yes
 
 - word: channel
-  synonymous:
-  link:
+  synonymous: canal, canais, channels
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#channel
   alias: yes
 
 - word: collapse
-  synonymous: estreitar, diminuir
-  link:
+  synonymous: estreitar, estreitado, estreitados, diminuir, colapsar, colapsado, colapsados
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
   alias: yes
 
 - word: comentado
-  synonymous:
-  link:
+  synonymous: commented, comentados
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#comentado
   alias: yes
 
 - word: comentário
   synonymous: comment, comments, comentários
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#coment%C3%A1rio
   alias: yes
 
 - word: conversa direta
   synonymous: conversas diretas, direct messages, direct message
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#conversa-direta
   alias: yes
 
 - word: edit message
-  synonymous:
-  link:
+  synonymous: editar mensagem, editar mensagens, edit messages
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#edit-message
   alias: yes
 
 - word: emojis
-  synonymous:
-  link:
+  synonymous: emoji, carinhas, emojisar
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#emojis
   alias: yes
 
 - word: expand
-  synonymous: expandir
-  link:
+  synonymous: expandir, expandido, irá expandir, expandirá
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
   alias: yes
 
 - word: feed
