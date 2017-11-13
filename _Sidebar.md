@@ -4,7 +4,7 @@
 
 * [Rich Picture e Argumentação](https://github.com/icaropires/Requisitos-Slack/wiki/Pr%C3%A9-Rastreabilidade)
 
-* [Argumentação - Channel Decisions](https://github.com/icaropires/Requisitos-Slack/wiki/Argumentação-Channel-Decisions)
+* [Argumentação - Channel Decisions](https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions)
 
 
 ---
