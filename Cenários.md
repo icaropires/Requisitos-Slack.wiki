@@ -95,7 +95,7 @@
 |**Objetivo**| 	usuário deseja integrar algum time |
 |**Contexto**| 	usuário recebe o convite o de algum time. |
 | **Atores** | Novo membro de um time |
-|**Recursos**| <ul><li>Sinal de internet;</li><li>url do time no qual o usuário irá integrar;</li><li> |
+|**Recursos**| <ul><li>Sinal de internet;</li><li>url do time no qual o usuário irá integrar;</li><ul> |
 |**Exceção**| usuário não ter recebido convite de um time |
 |**Episódios**| <ul><li>usuário digita url do time referente;</li><li>usuário fornece seu email e sua senha.</li></ul> |
 
@@ -231,8 +231,6 @@
 |**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
 |**Episódios**| <ul><li>usuário seleciona o usuário que ele deseja enviar item;</li><li>usuário escreve um item e pressiona o botão de enviar.</li></ul> |
 
-
-
 # A
 
 ## Analytics
@@ -269,7 +267,7 @@ file, arquivos, files
 ## Channel
 ### Noção
 
-[channels](#1-channel) são canais de comunicação de um [time](#22-time) do Slack no qual cada [time](#22-time) pode ter vários [channels](#1-channel) podendo esses serem privados para alguns usuários ou não.
+Channels são canais de comunicação de um time do Slack no qual cada time pode ter vários channels podendo esses serem privados para alguns usuários ou não.
 
 ### Classificação
 Objeto
@@ -292,7 +290,7 @@ Verbo
 
 ### Impacto(s)
 
-Arquivos que antes poderiam estar [expand](#5-expand)idos podem ser estreitados na tela de um canal atual.
+Arquivos que antes poderiam estar expandidos podem ser estreitados na tela de um canal atual.
 
 ### Sinônimo(s)
 estreitar, diminuir
@@ -348,17 +346,17 @@ conversas diretas, direct messages, direct message
 
 ### Noção
 
-Membros de um [time](#22-time) podem [edit](#3-edit)ar mensagens enviadas por ele anteriormente.
+Membros de um time podem editar mensagens enviadas por ele anteriormente.
 
 ### Classificação
  Verbo
 
 ### Impacto(s)
 
-Modificar [mensagem](#11-mensagem) enviada.
+Modificar mensagem enviada.
 
 ### Sinônimo(s)
- [edit](#3-edit)ar [mensagem](#11-mensagem)
+ editar mensagem
 
 ## Emojis
 ### Noção
@@ -370,7 +368,7 @@ Símbolos que transmitem uma ideia, palavra ou frase.
 
 ### Impacto(s)
 
-Membros de um [time](#22-time) podem expressar ideias, reações, palavras ou frases através de imagens (símbolo).
+Membros de um time podem expressar ideias, reações, palavras ou frases através de imagens (símbolo).
 
 ### Sinônimo(s)
  ícone, imagem, caractere
@@ -379,14 +377,14 @@ Membros de um [time](#22-time) podem expressar ideias, reações, palavras ou fr
 ## Expand
 ### Noção
 
-Possibilidade de [expand](#5-expand)ir todos os arquivos de um canal atual.
+Possibilidade de expandir todos os arquivos de um canal atual.
 
 ### Classificação
  Verbo
 
 ### Impacto(s)
 
-Arquivos que estavam estreitos podem ser [expand](#5-expand)idos na tela de um canal atual.
+Arquivos que estavam estreitos podem ser expandidos na tela de um canal atual.
 
 ### Sinônimo
 expandir
@@ -396,7 +394,7 @@ expandir
 ## 6. Feed
 ### Noção
 
-Adicionar um [feed](#6-feed) do diretório de aplicativos
+Adicionar um feed do diretório de aplicativos
 
 
 ### Classificação
@@ -415,7 +413,7 @@ feeds
 
 ### Noção
 
-Os [highlight](#7-highlight)s são uma forma de atualizar um usuário de maneira mais rápida sobre assuntos importantes de mensagens que ele ainda não visualizou. Eles se baseiam na atividade individual de cada usuário (na interação com apps, outras pessoas e [channel](#1-channel)s que ocorrem regularmente e nas mensagens starradas) ou na atividade não acompanhada de um [channel](#1-channel), ou seja, quando um usuário não visualiza um [channel](#1-channel) há um tempo razoável e as mensagens importantes enviadas são [highlight](#7-highlight)adas para agilizar a atualização da pessoa acerca dos assuntos já abordados. Individualmente, são mostradas na seção “all unreads” e no contexto de um [channel](#1-channel) no próprio local onde as mensagens são exibidas.
+Os highlights são uma forma de atualizar um usuário de maneira mais rápida sobre assuntos importantes de mensagens que ele ainda não visualizou. Eles se baseiam na atividade individual de cada usuário (na interação com apps, outras pessoas e channels que ocorrem regularmente e nas mensagens starradas) ou na atividade não acompanhada de um channel, ou seja, quando um usuário não visualiza um channel há um tempo razoável e as mensagens importantes enviadas são highlightadas para agilizar a atualização da pessoa acerca dos assuntos já abordados. Individualmente, são mostradas na seção “all unreads” e no contexto de um channel no próprio local onde as mensagens são exibidas.
 
 ### Classificação
  Verbo
@@ -492,7 +490,7 @@ Sujeito
 
 ### Impacto(s)
 
-  Pode utilizar todos os recursos do slack compatíveis com sua hierarquia em pricing.
+Pode utilizar todos os recursos do slack compatíveis com sua hierarquia em pricing.
 
 ### Sinônimo(s)
 
@@ -503,7 +501,7 @@ logged
 ## Make Calls
 ### Noção
 
-Membros de um [time](#22-time) realizam chamadas de voz ou vídeo com qualquer membro do seu [time](#22-time), seja dentro de canais ou através de mensagens diretas.
+Membros de um time realizam chamadas de voz ou vídeo com qualquer membro do seu time, seja dentro de canais ou através de mensagens diretas.
 
 ### Classificação
 
@@ -521,7 +519,7 @@ ligar
 
 ### Noção
 
-Texto enviado por um membro em um [channel](#1-channel) que transmite uma ideia ou opinião.
+Texto enviado por um membro em um channel que transmite uma ideia ou opinião.
 
 ### Classificação
 
@@ -529,9 +527,9 @@ Objeto
 
 ### Impacto(s)
 
-Comunicar membro(s) de um [channel](#1-channel).
-Debater temas que não possuem um consenso.
-Decidir datas/horários para encontros.
++ Comunicar membro(s) de um channel.
++ Debater temas que não possuem um consenso.
++ Decidir datas/horários para encontros.
 
 ### Sinônimo(s)
 message, messages
@@ -539,7 +537,7 @@ message, messages
 ## Mention
 ### Noção
 
-Membros de um [time](#22-time) podem mencionar outros usuários, [channel](#1-channel)s ou todos do [time](#22-time) fazendo menção a eles através do caractere '@'.
+Membros de um time podem mencionar outros usuários, channels ou todos do time fazendo menção a eles através do caractere '@'.
 
 ### Classificação
 
@@ -548,7 +546,7 @@ Verbo
 ### Impacto(s)
 
 Notificar membros de forma especializada e chamativa.
-Registrar menções a algum usuário para [post](#14-post)erior consulta.
+Registrar menções a algum usuário para posterior consulta.
 
 ### Sinônimo(s)
 menção
@@ -578,7 +576,7 @@ browser
 ## Pinar mensagens
 ### Noção
 
-Mensagens pinadas ficam salvas na área "pined items" do respectivo [channel](#1-channel) no qual ela foi pinada por algum usuário.
+Mensagens pinadas ficam salvas na área "pined items" do respectivo channel no qual ela foi pinada por algum usuário.
 
 ### Classificação
 
@@ -595,7 +593,7 @@ pin
 
 ## Post
 ### Noção
- Um [post](#14-post) é uma maneira de criar e compartilhar conteúdos (como planos de projeto, por exemplo) diretamente no Slack. Nele, existem as opções de permitir que outras pessoas colaborem e criar um link público que pode ser visualizado em um navegador.
+Um post é uma maneira de criar e compartilhar conteúdos (como planos de projeto, por exemplo) diretamente no Slack. Nele, existem as opções de permitir que outras pessoas colaborem e criar um link público que pode ser visualizado em um navegador.
 
 ### Classificação
 
@@ -686,7 +684,7 @@ realçadas, highlitada, highlatadas
 ## Reminder
 ### Noção
 
-Um usuário utiliza o [slackbot](#17-slackbot) para ele lembrar ele mesmo ou outro usuário de algo importante.
+Um usuário utiliza o slackbot para ele lembrar ele mesmo ou outro usuário de algo importante.
 
 ### Classificação
 
@@ -712,7 +710,7 @@ Verbo
 
 ### Impacto(s)
 
-Usuário faz um [search](#16-search) em mensagens/arquivos/contatos enviados.
+Usuário faz um search em mensagens/arquivos/contatos enviados.
 
 ### Sinônimo(s)
 
@@ -746,7 +744,7 @@ Objeto
 
 ### Impacto(s)
 
-Usuário envia um [snippet](#18-snippet) com trecho de código ou texto.
+Usuário envia um snippet com trecho de código ou texto.
 
 ## Slack
 
@@ -784,7 +782,7 @@ Aumentar interação dos usuários com o aplicativo.
 ## Snoozar
 ### Noção
 
-Membros de um [time](#22-time) podem ativar o modo cochilar no Slack, para quando precisarem de um tempo de inatividade.
+Membros de um time podem ativar o modo cochilar no Slack, para quando precisarem de um tempo de inatividade.
 
 ### Classificação
 
@@ -800,14 +798,14 @@ cochilar, sonecar (https://www.conjugacao.com.br/verbo-sonecar/)
 ## Starrar
 ### Noção
 
-[channel](#1-channel)s e mensagens starradas ficam marcadas para um usuário no campo "Starred Items" para [post](#14-post)erior visualização.
+Channels e mensagens starradas ficam marcadas para um usuário no campo "Starred Items" para posterior visualização.
 
 ### Classificação
 Verbo
 
 ### Impacto(s)
 
-Marcar mensagens ou [channel](#1-channel)s como importante pessoalmente, além da possibilidade de marcar em um canal.  
+Marcar mensagens ou channels como importante pessoalmente, além da possibilidade de marcar em um canal.  
 
 ### Sinônimo(s)
 favoritar
@@ -817,7 +815,7 @@ favoritar
 ## Threads
 ### Noção
 
-[threads](#21-threads) são assuntos em paralelo dentro de um [channel](#1-channel) que podem ser iniciadas a partir de alguma [mensagem](#11-mensagem) enviada.
+Threads são assuntos em paralelo dentro de um channel que podem ser iniciadas a partir de alguma mensagem enviada.
 
 ### Classificação
 
@@ -831,7 +829,7 @@ Organizar conversas específicas em assuntos separados.
 ## Time
 ### Noção
 
-Grupo no Slack formado de [channel](#1-channel)s, membros do [time](#22-time) e administradores.
+Grupo no Slack formado de channels, membros do time e administradores.
 
 ### Classificação
 
@@ -892,13 +890,13 @@ user, users, usuários
 ## Workspace
 
 ### Noção  
-Àrea de trabalho que agrupa vários [channel](#1-channel)s de uma equipe.
+Àrea de trabalho que agrupa vários channels de uma equipe.
 
 ### Classificação
  Objeto
 
 ### Impacto(s)
- Organizar [channel](#1-channel)s e espaço das mensagens na interface do Slack.
+ Organizar channels e espaço das mensagens na interface do Slack.
 
 ### Sinônimo(s)
 área de trabalho
