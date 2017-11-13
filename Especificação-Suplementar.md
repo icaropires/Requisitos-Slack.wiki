@@ -1,5 +1,3 @@
-# Especificação Suplementar
-
 ## Introdução
 <p align='justify'>A seguir, serão apresentados os atributos de qualidade do sistema, como requisitos de usabilidade, desempenho, suportabilidade, compatibilidade e restrições de design.
 </p>
@@ -19,9 +17,11 @@
 
 ### Referências
 <p align='justify'>
-
 http://blog.onedaytesting.com.br/acessibilidade-apps/
-
+https://slack.com/security
+http://www.simplecloud.info/
+https://developers.onelogin.com/saml
+https://get.slack.help/hc/en-us
 </p>
 
 ### Visão Geral
@@ -29,8 +29,23 @@ http://blog.onedaytesting.com.br/acessibilidade-apps/
 </p>
 
 ## Funcionalidade
-<p align='justify'>
-</p>
+
++ [UC01 - Iniciar uma Thread](https://github.com/icaropires/Requisitos-Slack/wiki/UC01)
++ [UC02 - Criar Channel](https://github.com/icaropires/Requisitos-Slack/wiki/UC02)
++ [UC03 - Pinar Item](https://github.com/icaropires/Requisitos-Slack/wiki/UC03)
++ [UC04 - Entrar em um Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC04)
++ [UC05 - Logar no sistema](https://github.com/icaropires/Requisitos-Slack/wiki/UC05)
++ [UC06 - Interagir com o Slackbot](https://github.com/icaropires/Requisitos-Slack/wiki/UC06)
++ [UC07 - Criar App personalizado](https://github.com/icaropires/Requisitos-Slack/wiki/UC07)
++ [UC08 - Visualizar Estatística Geral](https://github.com/icaropires/Requisitos-Slack/wiki/UC08)
++ [UC09 - Integrar ferramentas](https://github.com/icaropires/Requisitos-Slack/wiki/UC09)
++ [UC10 - Adicionar membro ao Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC10)
++ [UC13 - Ajustar notificações](https://github.com/icaropires/Requisitos-Slack/wiki/UC13)
++ [UC14 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC14)
++ [UC18 - Criar Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC18)
++ [UC19 - Adicionar trecho de código](https://github.com/icaropires/Requisitos-Slack/wiki/UC19)
++ [UC20 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC20)
++ [UC21 - Enviar mensagem](https://github.com/icaropires/Requisitos-Slack/wiki/UC21)
 
 # Usabilidade
 ## Acessibilidade
@@ -62,8 +77,43 @@ http://blog.onedaytesting.com.br/acessibilidade-apps/
 
 * O sistema deve permitir com que o usuário tenha uma centralização da comunicação, proporcionando a criação de times, interação remota entre equipes.
 
-# Desempenho
 
+# Confiabilidade
+## Privacidade e Segurança
+
+### Ocultação do Time a Externos
+
+* O sistema deve ocultar times a pessoas externas para garantir uma maior privacidade dos assuntos discutidos, proporcionando suporte a assuntos privados por meio de canais privados e conversas diretas.
+
+### Ciência do Perfil Completo do usuário
+
+* O sistema deve proporcionar segurança às informações que o usuário deposita, tendo ciência do perfil completo do usuário, mas solicitando apenas informações necessárias ao usuário.
+
+### Criptografia de Dados
+
+* O sistema deve proporcionar a criptografia de dados em trânsito e em repouso.
+
+### SAML-based
+
+* O sistema deve proporcionar segurança e privacidade de dados através da utilização da linguagem de marcação de asserção de segurança (SAML), para que o registro dos usuários sejam feitos com base em suas sessões em outro contexto.
+
+### SSO
+
+* O sistema deve apresentar um padrão de logon de logon único (SSO), fazendo com que o usuário não precise digitar as credenciais.
+
+### Simplicidade no Gerenciamento de Usuários na Nuvem
+
+* O sistema deve utilizar o padrão SCIM (Sistema para gerenciamento de identidade entre domínios) para proporcionar a simplicidade no gerenciamento de usuários na nuvem, definindo um esquema para representar usuários e grupos, além de uma API REST para todas as operações CRUD necessárias.
+
+### Integração de Apps de Monitoramento e Segurança
+
+* O sistema deve permitir com que o usuário, através da integração de ferramentas, possa conectar ferramentas de monitoramento e segurança ao Slack, assegurando que o conteúdo compartilhado no Slack seja copiado, arquivado e seguro em todos os momentos usando algumas conformidades disponíveis em formas de apps para equipes do Slack.  
+
+## Compartilhamento de Dados
+
+### Compartilhamento de Diversos tipos de Arquivos
+
+* O sistema deve permitir com que o usuário compartilhe dados como arquivos e trechos de código, proporcionando um limite vasto de armazenamento e uma boa infraestrutura de rede.
 
 # Suportabilidade
 
@@ -79,40 +129,27 @@ http://blog.onedaytesting.com.br/acessibilidade-apps/
 
 * Criação de app mobile para Android e IOS.
 
+# Restrições de Design
 
-# Confiabilidade
-## Privacidade e Segurança
+### Customização do Workspace
 
-### Ocultação do Time a Externos
+* O sistema deverá disponibilizar a customização do workspace para que o usuário possa ajustar o modo de apresentação do sistema que mais o agrade.
 
-* O sistema deve ocultar times a pessoas externas para garantir uma maior privacidade dos assuntos discutidos, proporcionando suporte a assuntos privados por meio de canais privados e conversas diretas.
+### Uniformidade Entre o Design das Multiplataformas
 
-### Ciência do Perfil Completo do usuário
+* O sistema deverá manter a uniformidade em cada uma de suas plataformas
 
-* O sistema deve proporcionar segurança às informações que o usuário deposita, tendo ciência do perfil completo do usuário, mas solicitando apenas informações necessárias ao usuário.
+# Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
-### Criptografia de Dados
+### Central de ajuda
 
-* O sistema proporciona a criptografia de dados em trânsito e em repouso.
+* O sistema deve disponibilizar uma página de ajuda ao usuário que apresente informações sobre a aplicação, apresentando tutoriais e barra de pesquisa de possíveis dúvidas.
 
-### SAML-based
 
-* O sistema proporciona segurança e privacidade de dados através da utilização da linguagem de marcação de asserção de segurança (SAML), para que o registro dos usuários sejam feitos com base em suas sessões em outro contexto.
+### Contatar a Equipe do Slack
 
-### SSO
+* O sistema deverá permitir com que o usuário entre em contato com a equipe da aplicação para possíveis perguntas, relatórios de erros, queixas, elogios, solicitações de recursos e melhorias, em geral.
 
-* O sistema apresenta um padrão de logon de logon único (SSO), fazendo com que o usuário não precise digitar as credenciais.
+### Informações Sobre Ícones
 
-### Simplicidade no Gerenciamento de Usuários na Nuvem
-
-* O sistema utiliza o padrão SCIM (Sistema para gerenciamento de identidade entre domínios) para proporcionar a simplicidade no gerenciamento de usuários na nuvem, definindo um esquema para representar usuários e grupos, além de uma API REST para todas as operações CRUD necessárias.
-
-### Integração de Apps de Monitoramento e Segurança
-
-* O sistema deve permitir com que o usuário, através da integração de ferramentas, possa conectar ferramentas de monitoramento e segurança ao Slack, assegurando que o conteúdo compartilhado no Slack seja copiado, arquivado e seguro em todos os momentos usando algumas conformidades disponíveis em formas de apps para equipes do Slack.  
-
-## Compartilhamento de Dados
-
-### Compartilhamento de Diversos tipos de Arquivos
-
-* O sistema deve permitir com que o usuário compartilhe dados como arquivos e trechos de código, proporcionando um limite vasto de armazenamento e uma boa infraestrutura de rede.
+* O sistema deverá apresentar mensagens de informação ao usuário sobre os ícones que representam funcionalidades presentes nas páginas de navegação.
