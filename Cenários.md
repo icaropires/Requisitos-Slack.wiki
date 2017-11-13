@@ -308,7 +308,7 @@ O campo responsável pela análise e interpretação de dados.
  Pessoas trabalhando num projeto geralmente precisam enviar entre si [arquivos] para facilitar a dinâmica de trabalho.
 
 ### Sinônimo(s)
-: file, arquivos, files
+file, arquivos, files
 
 
 
@@ -333,7 +333,7 @@ Dividir grupos em subgrupos com objetivos mais específicos.
 Arquivos que antes poderiam estar [expand](#5-expand)idos podem ser estreitados na tela de um canal atual.
 
 ### Sinônimo(s)
-: estreitar, diminuir
+estreitar, diminuir
 
 
 ## Comentado
@@ -348,7 +348,8 @@ Arquivos que antes poderiam estar [expand](#5-expand)idos podem ser estreitados 
  textos relacionados a mensagem/post/arquivo ficam relacionados a ele na conversa direta/channel
 
 ### Sinônimo(s)
-: commented, comentados
+
+commented, comentados
 
 ## Comentário
 
@@ -395,7 +396,7 @@ Membros de um [time](#22-time) podem [edit](#3-edit)ar mensagens enviadas por el
 Modificar [mensagem](#11-mensagem) enviada.
 
 ### Sinônimo(s)
-: [edit](#3-edit)ar [mensagem](#11-mensagem)
+ [edit](#3-edit)ar [mensagem](#11-mensagem)
 
 ## Emojis
 ### Noção
@@ -410,7 +411,7 @@ Símbolos que transmitem uma ideia, palavra ou frase.
 Membros de um [time](#22-time) podem expressar ideias, reações, palavras ou frases através de imagens (símbolo).
 
 ### Sinônimo(s)
-: ícone, imagem, caractere
+ ícone, imagem, caractere
 
 
 ## Expand
@@ -425,7 +426,8 @@ Possibilidade de [expand](#5-expand)ir todos os arquivos de um canal atual.
 
 Arquivos que estavam estreitos podem ser [expand](#5-expand)idos na tela de um canal atual.
 
-Sinônimo: expandir
+### Sinônimo
+expandir
 
 # F
 
@@ -442,7 +444,7 @@ Adicionar um [feed](#6-feed) do diretório de aplicativos
  Manter membros informados sobre assuntos relacionados ao time.
 
 ### Sinônimo(s)
-: feeds
+feeds
 
 # H
 
@@ -460,21 +462,24 @@ Os [highlight](#7-highlight)s são uma forma de atualizar um usuário de maneira
 
 Facilitar acompanhamento de decisões passadas.
 
-
 ### Sinônimo(s)
-: realçar
+realçar
 
 ## Highlatada
-Sinônimo: Destacada
 
 ### Noção
 
 Adjetivo usado para descrever mensagens que foram marcadas pois não foram lidas por algum usuário.
 
+### Classificação
+Estado
+
 ### Impacto(s)
 
 Atualizar usuário sobre assuntos passados não lidos.
 
+### Sinônimo
+destacada
 
 # I
 
@@ -499,15 +504,21 @@ installed
 # J
 
 ## Jump to date
-Sinônimo: pular para data
+
 ### Noção
 
 Ir para uma data específica na linha do tempo do slack.
+
+### Classificação
+
+Verbo
 
 ### Impacto(s)
 
 Usuário vê mensagens do dia para o qual realizou o jump.
 
+### Sinônimo
+pular para data
 # L
 ## Logado
 
@@ -515,12 +526,11 @@ Usuário vê mensagens do dia para o qual realizou o jump.
 Alguém que realizou o login
 
 ### Classificação
-
-sujeito
+Sujeito
 
 ### Impacto(s)
 
-Pode utilizar todos os recursos do slack compatíveis com sua hierarquia em pricing.
+  Pode utilizar todos os recursos do slack compatíveis com sua hierarquia em pricing.
 
 ### Sinônimo(s)
 
@@ -535,7 +545,7 @@ Membros de um [time](#22-time) realizam chamadas de voz ou vídeo com qualquer m
 
 ### Classificação
 
-verbo
+Verbo
 
 ### Impacto(s)
 
