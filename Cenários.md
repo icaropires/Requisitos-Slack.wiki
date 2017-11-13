@@ -391,7 +391,7 @@ expandir
 
 # F
 
-## 6. Feed
+## Feed
 ### Noção
 
 Adicionar um feed do diretório de aplicativos
@@ -409,7 +409,7 @@ feeds
 # H
 
 
-## 7. Highlight
+## Highlight
 
 ### Noção
 
