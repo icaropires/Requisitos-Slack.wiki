@@ -35,6 +35,69 @@
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li> Usuário não possui permissão para visualizar este tipo de informação.</li><li>Usuário não estar logado</li></ul>|
 |**Episódios**|  <ul><li>Usuário entra no Slack;</li><li>Usuário clica em "estatísticas" ("Analytics");</li><li>Usuário é redirecionado para a página com as estatísticas.</li></ul>|
 
+| Título | Adicionar Membro ao Time |
+|:------:|:------------------------|
+|** Objetivo **| Integrar membro ao time do slack |
+|** Contexto **| Usuário deseja adicionar um membro no time do slack |
+| **Atores** | Usuário e convidado |
+|** Recursos **| Dispositivo desktop ou mobile com acesso a internet |
+|** Exceção **| <ul><li>Email do convidado ser inválido;</li><li>Convidado não receber convite pelo email.</li></ul> |
+|** Episódios **| <ul><li>Usuário seleciona a opção de adicionar novo membro através de convite pelo email;</li><li>Usuário fornece email do convidado;</li><li>Usuário fornece nome do convidado.</li></ul> |
+
+---
+| Título | Administrar permissões |
+|:------:|:------------------------|
+|** Objetivo **| Controlar o acesso a certas funcionalidades do time |
+|** Contexto **| O gerente deseja selecionar o grupo de usuários que pode ter acesso a certas funcionalidades do time |
+|** Atores **| Gerente |
+|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Conta com controle de administrar permissões.</li><ul>|
+|** Exceção **|<ul><li>Conexão com a internet ser perdida</li><ul>|
+|** Episódios **|<ul><li>Gerente seleciona qual funcionalidade ele deseja gerir as permissões;</li><li>Gerente seleciona o grupo de usuários que pode realizar tal funcionalidade</li></ul>|
+
+---
+| Título | Ajustar Notificações |
+|:------:|:------------------------|
+|** Objetivo **| Personalizar notificações de itens recebidos |
+|** Contexto **| Usuário deseja personalizar o formato e o horário de recebimento de notificações |
+|** Atores **| Usuário |
+|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
+|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
+|** Episódios **| <ul><li>Usuário seleciona o formato da notificação no qual ele deseja receber;</li><li>Usuário informa o período no qual ele não quer receber notificações.</li></ul> |
+
+---
+
+| Título | Criar conta |
+|:------:|:------------------------|
+|** Objetivo **| Criar conta no slack |
+|** Contexto **| Membro externo deseja fazer parte de um time do slack |
+|** Atores **| Membro externo |
+|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
+|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
+|** Episódios **| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta.</li></ul> |
+
+---
+
+| Título | Criar time |
+|:------:|:------------------------|
+|** Objetivo **| Criar time no slack |
+|** Contexto **| Membro externo deseja criar um time do slack |
+|** Atores **| Membro externo |
+|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
+|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
+|** Episódios **| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta;</li><li>Membro externo insere as informações do time.</li></ul> |
+
+---
+
+| Título | Iniciar Conversa Direta |
+|:------:|:------------------------|
+|** Objetivo **| Mandar itens privados |
+|** Contexto **| Usuário deseja mandar itens para outros usuários de maneira privada |
+|** Atores **| Usuário |
+|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
+|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
+|** Episódios **| <ul><li>Usuário seleciona o usuário que ele deseja enviar item;</li><li>Usuário escreve um item e pressiona o botão de enviar.</li></ul> |
+
+
 [1. channel](#1-channel)</br>
 
 [2. collapse](#2-collapse)</br>
