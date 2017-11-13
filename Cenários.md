@@ -559,7 +559,7 @@ Verbo
 Permite trabalho cooperativo em um projeto maior do que uma mensagem, oferecendo alguns tipos de marcação similares ao markdown.
 
 ### Sinônimo(s)
-posts
+posts, postar
 
 
 ## Pricing
@@ -571,6 +571,9 @@ Sujeito
 
 ### Impacto(s)
 De acordo com o pricing do usuário, ele pode ter acesso a mais ou menos recursos
+
+### Sinônimo(s)
+preço, precificação
 
 # Q
 
@@ -586,7 +589,7 @@ Verbo
 Melhor visualização do texto/código
 
 ### Sinônimo(s)
-wrap
+wrap, line break
 
 # R
 
@@ -601,6 +604,8 @@ Verbo
 ### Impacto(s)
 Poder expressar sentimentos relacionados a mensagem através de emojis.
 
+### Sinônimo(s)
+reações à mensagem, reagir
 
 ## Realçada
 ### Noção
@@ -613,7 +618,7 @@ Estado
 Atualizar usuário sobre assuntos passados não lidos.
 
 ### Sinônimo(s)
-realçadas, highlitada, highlatadas
+realçadas, highlitada, highlatadas, destacada, destacadas, marcada, marcadas
 
 
 ## Reminder
@@ -624,11 +629,11 @@ Um usuário utiliza o slackbot para ele lembrar ele mesmo ou outro usuário de a
 Objeto
 
 ### Impacto(s)
-Lembrar membro(s) de alguma atividade ou tarefa a ser realizada.
-Lembrar membro(s) de alguma informação importante.
++ Lembrar membro(s) de alguma atividade ou tarefa a ser realizada.
++ Lembrar membro(s) de alguma informação importante.
 
 ### Sinônimo(s)
-lembrete
+lembrete, lembretes
 
 # S
 
@@ -644,7 +649,7 @@ Verbo
 Usuário faz um search em mensagens/arquivos/contatos enviados.
 
 ### Sinônimo(s)
-busca
+busca, pesquisa
 
 
 ## Shared
@@ -658,18 +663,23 @@ Estado
 Outros usuários podem visualizar e baixar o conteúdo que está shared.
 
 ### Sinônimo(s)
-compartilhado
+compartilhado, compartilhados
 
 
 ## Snippet
+
 ### Noção
 Mensagens com suporte para sintaxe de códigos e formatação de texto.
 
 ### Classificação
+
 Objeto
 
 ### Impacto(s)
 Usuário envia um snippet com trecho de código ou texto.
+
+### Sinônimo(s)
+trecho de código
 
 
 ## Slack
@@ -739,7 +749,7 @@ Objeto
 thread
 
 ### Impacto(s)
-krganizar conversas específicas em assuntos separados.
+Organizar conversas específicas em assuntos separados.
 
 
 ## Time

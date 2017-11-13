@@ -99,53 +99,53 @@
   alias: yes
 
 - word: pinar mensagens
-  synonymous:
-  link:
+  synonymous: pin 
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pin
   alias: yes
 
 - word: post
-  synonymous:
-  link:
+  synonymous: posts, postar
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#post
   alias: yes
 
 - word: pricing
-  synonymous:
-  link:
+  synonymous: preço, precificação
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pricing
   alias: yes
 
 - word: quebra automática de linha
-  synonymous:
-  link:
+  synonymous: wrap, line break
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#quebra-automática-de-linha
   alias: yes
 
 - word: reação à mensagem
-  synonymous:
-  link:
+  synonymous: reações à mensagem, reagir 
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reação-à-mensagem
   alias: yes
 
 - word: realçada
-  synonymous:
-  link:
+  synonymous: realçadas, highlitada, highlatadas, destacada, destacadas, marcada, marcadas
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
   alias: yes
 
 - word: reminder
-  synonymous: lembrete
-  link:
+  synonymous: lembrete, lembretes
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reminder
   alias: yes
 
 - word: search
-  synonymous:
-  link:
+  synonymous: busca, pesquisa
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#search
   alias: yes
 
 - word: shared
-  synonymous:
-  link:
+  synonymous: compartilhado, compartilhados
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#shared
   alias: yes
 
 - word: snippet
-  synonymous:
-  link:
+  synonymous: trecho de código
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
   alias: yes
 
 - word: slack
