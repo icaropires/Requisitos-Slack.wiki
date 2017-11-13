@@ -23,7 +23,7 @@
 #### Modelagem Tradicional
 * [Caso de Uso](https://github.com/icaropires/Requisitos-Slack/wiki/Caso-de-uso)
 
-* [Especificação Suplementar]()
+* [Especificação Suplementar](https://github.com/icaropires/Requisitos-Slack/wiki/Especificação-Suplementar)
 
 #### Modelagem Ágil
 
