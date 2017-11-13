@@ -1,164 +1,164 @@
-- word: Analytics
+- word: analytics
   synonymous:
   link:
   alias: yes
 
-- word: Arquivo
+- word: arquivo
   synonymous: file, arquivos, files
   link:
   alias: yes
 
-- word: Channel
+- word: channel
   synonymous:
   link:
   alias: yes
 
-- word: Collapse
+- word: collapse
   synonymous: estreitar, diminuir
   link:
   alias: yes
 
-- word: Comentado
+- word: comentado
   synonymous:
   link:
   alias: yes
 
-- word: Comentário
+- word: comentário
   synonymous: comment, comments, comentários
   link:
   alias: yes
 
-- word: Conversa direta
+- word: conversa direta
   synonymous: conversas diretas, direct messages, direct message
   link:
   alias: yes
 
-- word: Edit message
+- word: edit message
   synonymous:
   link:
   alias: yes
 
-- word: Emojis
+- word: emojis
   synonymous:
   link:
   alias: yes
 
-- word: Expand
+- word: expand
   synonymous: expandir
   link:
   alias: yes
 
-- word: Feed
+- word: feed
   synonymous: feeds
   link:
   alias: yes
 
-- word: Highlight
+- word: highlight
   synonymous: realçar
   link:
   alias: yes
 
-- word: Highlatada
+- word: highlatada
   synonymous: destacada
   link:
   alias: yes
 
-- word: Instalado
+- word: instalado
   synonymous:
   link:
   alias: yes
 
-- word: Jump to date
+- word: jump to date
   synonymous: pular para data
   link:
   alias: yes
 
-- word: Logado
+- word: logado
   synonymous:
   link:
   alias: yes
 
-- word: Make Calls
+- word: make calls
   synonymous:
   link:
   alias: yes
 
-- word: Mensagem
+- word: mensagem
   synonymous: message, messages
   link:
   alias: yes
 
-- word: Mention
+- word: mention
   synonymous: menção
   link:
   alias: yes
 
-- word: Navegador
+- word: navegador
   synonymous:
   link:
   alias: yes
 
-- word: Pinar mensagens
+- word: pinar mensagens
   synonymous:
   link:
   alias: yes
 
-- word: Post
+- word: post
   synonymous:
   link:
   alias: yes
 
-- word: Pricing
+- word: pricing
   synonymous:
   link:
   alias: yes
 
-- word: Quebra Automática de linha
+- word: quebra automática de linha
   synonymous:
   link:
   alias: yes
 
-- word: Reação à mensagem
+- word: reação à mensagem
   synonymous:
   link:
   alias: yes
 
-- word: Realçada
+- word: realçada
   synonymous:
   link:
   alias: yes
 
-- word: Reminder
+- word: reminder
   synonymous: lembrete
   link:
   alias: yes
 
-- word: Search
+- word: search
   synonymous:
   link:
   alias: yes
 
-- word: Shared
+- word: shared
   synonymous:
   link:
   alias: yes
 
-- word: Snippet
+- word: snippet
   synonymous:
   link:
   alias: yes
 
-- word: Slack
+- word: slack
   synonymous:
   link:
   alias: yes
 
-- word: Slackbot
+- word: slackbot
   synonymous:
   link:
   alias: yes
 
-- word: Snoozar
+- word: snoozar
   synonymous:
   link:
   alias: yes
@@ -167,37 +167,37 @@
   link:
   alias: yes
 
-- word: Starrar
+- word: starrar
   synonymous: favoritar
   link:
   alias: yes
 
-- word: Threads
+- word: threads
   synonymous:
   link:
   alias: yes
 
-- word: Time
+- word: time
   synonymous:
   link:
   alias: yes
 
-- word: Título
+- word: título
   synonymous: title
   link:
   alias: yes
 
-- word: Trecho de código
+- word: trecho de código
   synonymous: code snippet
   link:
   alias: yes
 
-- word: Usuário
+- word: usuário
   synonymous: user, users, usuários
   link:
   alias: yes
 
-- word: Workspace
-  synonymous: área de trabalho
+- word: workspace
+  synonymous: área de trabalho, área de trabalho, workspaces
   link:
   alias: yes
