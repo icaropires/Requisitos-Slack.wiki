@@ -319,14 +319,24 @@ file, arquivos, files
 
 [channels](#1-channel) são canais de comunicação de um [time](#22-time) do Slack no qual cada [time](#22-time) pode ter vários [channels](#1-channel) podendo esses serem privados para alguns usuários ou não.
 
+### Classificação
+Objeto
+
 ### Impacto(s)
 
 Dividir grupos em subgrupos com objetivos mais específicos.
+
+### Sinônimo(s)
+
+canal
 
 ## Collapse
 
 ### Noção
  Possibilidade de estreitar todos os arquivos de um canal atual.
+
+### Classificação
+Verbo
 
 ### Impacto(s)
 
@@ -339,13 +349,13 @@ estreitar, diminuir
 ## Comentado
 
 ### Noção
- mensagem/post/arquivo que recebeu um comentário.
+Mensagem/post/arquivo que recebeu um comentário.
 
 ### Classificação
- estado
+Estado
 
 ### Impacto(s)
- textos relacionados a mensagem/post/arquivo ficam relacionados a ele na conversa direta/channel
+ Textos relacionados a mensagem/post/arquivo ficam relacionados a ele na conversa direta/channel
 
 ### Sinônimo(s)
 
@@ -363,7 +373,7 @@ commented, comentados
  Organização de texto relacionado a um objeto específico (mensagem/arquivo/post)
 
 ### Sinônimo(s)
-: 	comment, comments, comentários
+comment, comments, comentários
 
 ## Conversa direta
 
@@ -377,7 +387,7 @@ commented, comentados
  Poder conversar diretamente com outro usuário que esteja no mesmo time que o seu.
 
 ### Sinônimo(s)
-: conversas diretas, direct messages, direct message
+conversas diretas, direct messages, direct message
 
 
 # E
@@ -664,9 +674,6 @@ Sujeito
 De acordo com o pricing do usuário, ele pode ter acesso a mais ou menos recursos
 
 
-
-### Impacto(s)
-
 # Q
 
 ## Quebra Automática de linha
@@ -782,6 +789,9 @@ compartilhado
 
 Mensagens com suporte para sintaxe de códigos e formatação de texto.
 
+### Classificação
+Objeto
+
 ### Impacto(s)
 
 Usuário envia um [snippet](#18-snippet) com trecho de código ou texto.
@@ -840,18 +850,27 @@ cochilar, sonecar (https://www.conjugacao.com.br/verbo-sonecar/)
 
 [channel](#1-channel)s e mensagens starradas ficam marcadas para um usuário no campo "Starred Items" para [post](#14-post)erior visualização.
 
+### Classificação
+Verbo
+
 ### Impacto(s)
 
 Marcar mensagens ou [channel](#1-channel)s como importante pessoalmente, além da possibilidade de marcar em um canal.  
 
 ### Sinônimo(s)
 favoritar
+
 # T
 
 ## Threads
 ### Noção
 
 [threads](#21-threads) são assuntos em paralelo dentro de um [channel](#1-channel) que podem ser iniciadas a partir de alguma [mensagem](#11-mensagem) enviada.
+
+### Classificação
+
+Objeto
+
 
 ### Impacto(s)
 
