@@ -5,29 +5,29 @@
 | Título|Adicionar mensagens aos favoritos|
 |:-----:|-----|
 |**Objetivo**| Favoritar mensagens importantes do Slack para o usuário|
-|**Contexto**| usuário deseja marcar determinada [mensagem](#11-mensagem) para fácil localização|
+|**Contexto**| usuário deseja marcar determinada mensagem para fácil localização|
 |**Atores**| Membros de um grupo|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li><li>Mensagens enviadas. </li></ul>|
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li>usuário não estar logado.</li></ul>|
-|**Episódios**|  <ul><li>usuário entra no Slack;</li><li>usuário clica no botão em formato de estrela ao lado da [mensagem](#11-mensagem) que deseja favoritar.</li></ul>|
+|**Episódios**|  <ul><li>usuário entra no Slack;</li><li>usuário clica no botão em formato de estrela ao lado da mensagem que deseja favoritar.</li></ul>|
 
 ## Cenário 2 - C02
 
 | Título|Adicionar reações as mensagens|
 |:-----:|-----|
-|**Objetivo**|Reagir à mensagens através de [emojis](#4-emojis)|
-|**Contexto**| usuário deseja adicionar uma reação através de [emojis](#4-emojis) a uma determinada [mensagem](#11-mensagem).|
+|**Objetivo**|Reagir à mensagens através de emojis|
+|**Contexto**| usuário deseja adicionar uma reação através de emojis a uma determinada mensagem.|
 |**Atores**|Membros de uma equipe|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li><li>Mensagens enviadas. </li></ul>|
-|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>[mensagem](#11-mensagem) ser apagada antes de o usuário conseguir reagir.</li></ul>|
-|**Episódios**|  <ul><li>usuário clica no símbolo do emoji;</li><li>usuário seleciona um emoji entre as opções disponíveis;</li><li>usuário envia o emoji como res[post](#14-post)a.</li></ul>|
+|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>mensagem ser apagada antes de o usuário conseguir reagir.</li></ul>|
+|**Episódios**|  <ul><li>usuário clica no símbolo do emoji;</li><li>usuário seleciona um emoji entre as opções disponíveis;</li><li>usuário envia o emoji como resposta.</li></ul>|
 
 ## Cenário 3 - C03
 
 | Título|Compartilhamento de arquivos|
 |:-----:|-----|
 |**Objetivo**|	Compartilhar arquivos|
-|**Contexto**| usuário deseja compartilhar arquivos com os membros de um [time](#22-time).|
+|**Contexto**| usuário deseja compartilhar arquivos com os membros de um time.|
 |**Atores**|Membros de uma equipe|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li></ul>|
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li> Limite de 5GB para armazenamento.</li></ul>|
