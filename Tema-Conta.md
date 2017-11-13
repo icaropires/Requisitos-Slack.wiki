@@ -30,6 +30,13 @@ sobre assuntos do time.
 
 </a>
 
+<a name="us013">
+
+#### Feature: Criar conta
+* [US13] Como um membro externo, gostaria de criar uma conta para que eu pertença a um time.
+
+</a>
+
 ### Testes de Aceitação
 
 #### US-10
@@ -48,6 +55,12 @@ sobre assuntos do time.
 #### US-12
 * O usuário deve ser capaz de logar no sistema.
 * O usuário deve ser capaz de selecionar entre os times que ele tem acesso.
+
+#### US-13
+* O membro externo deve ser capaz de criar uma conta.
+* O membro externo deve ser capaz de fornecer o endereço de email para criação da conta.
+* O membro externo deve ser capaz de fornecer o nome completo.
+* O membro externo deve ser capaz de fornecer seu nome de exibição para outros usuários.
 
 ### Tarefas
 
@@ -69,3 +82,8 @@ sobre assuntos do time.
 #### US-12
 * Inserir email;
 * Inserir senha.
+
+#### US-13
+* Criar formulário requisitando endereço de email do membro externo.
+* Enviar código de confirmação de email para o email do membro externo.
+* Criar formulário requisitando nome completo e nome de exibição do membro externo.
