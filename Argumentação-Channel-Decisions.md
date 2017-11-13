@@ -1,4 +1,4 @@
-# Channel Decision
+# Justificativa
 
 <p align='justify'>
 &nbsp;&nbsp;&nbsp;&nbsp; Em meio à observação participativa, o grupo encontrou diversas funcionalidades que poderiam auxiliar na disciplina de Requisitos. Dentre essas funcionalidades, foi encontrado um App chamado Polly, que foi um aspecto facilitador para manter rastros sobre as decisões tomadas pelo grupo de maneira otimizada.
