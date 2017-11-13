@@ -1,30 +1,39 @@
+# Cenários e Léxicos
+
+## Cenário 1 - C01
 
 | Título|Adicionar mensagens aos favoritos|
 |:-----:|-----|
 |**Objetivo**| Favoritar mensagens importantes do Slack para o usuário|
-|**Contexto**| Usuário deseja marcar determinada [mensagem](#11-mensagem) para fácil localização|
+|**Contexto**| usuário deseja marcar determinada [mensagem](#11-mensagem) para fácil localização|
 |**Atores**| Membros de um grupo|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li><li>Mensagens enviadas. </li></ul>|
-|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>Usuário não estar logado.</li></ul>|
-|**Episódios**|  <ul><li>Usuário entra no Slack;</li><li>Usuário clica no botão em formato de estrela ao lado da [mensagem](#11-mensagem) que deseja favoritar.</li></ul>|
+|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>usuário não estar logado.</li></ul>|
+|**Episódios**|  <ul><li>usuário entra no Slack;</li><li>usuário clica no botão em formato de estrela ao lado da [mensagem](#11-mensagem) que deseja favoritar.</li></ul>|
+
+## Cenário 2 - C02
 
 | Título|Adicionar reações as mensagens|
 |:-----:|-----|
 |**Objetivo**|Reagir à mensagens através de [emojis](#4-emojis)|
-|**Contexto**| Usuário deseja adicionar uma reação através de [emojis](#4-emojis) a uma determinada [mensagem](#11-mensagem).|
+|**Contexto**| usuário deseja adicionar uma reação através de [emojis](#4-emojis) a uma determinada [mensagem](#11-mensagem).|
 |**Atores**|Membros de uma equipe|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li><li>Mensagens enviadas. </li></ul>|
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li>[mensagem](#11-mensagem) ser apagada antes de o usuário conseguir reagir.</li></ul>|
-|**Episódios**|  <ul><li>Usuário clica no símbolo do emoji;</li><li>Usuário seleciona um emoji entre as opções disponíveis;</li><li>Usuário envia o emoji como res[post](#14-post)a.</li></ul>|
+|**Episódios**|  <ul><li>usuário clica no símbolo do emoji;</li><li>usuário seleciona um emoji entre as opções disponíveis;</li><li>usuário envia o emoji como res[post](#14-post)a.</li></ul>|
+
+## Cenário 3 - C03
 
 | Título|Compartilhamento de arquivos|
 |:-----:|-----|
 |**Objetivo**|	Compartilhar arquivos|
-|**Contexto**| Usuário deseja compartilhar arquivos com os membros de um [time](#22-time).|
+|**Contexto**| usuário deseja compartilhar arquivos com os membros de um [time](#22-time).|
 |**Atores**|Membros de uma equipe|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li></ul>|
 |**Exceção**| <ul><li>Internet parar de funcionar;</li><li> Limite de 5GB para armazenamento.</li></ul>|
-|**Episódios**|  <ul><li>Usuário clica em adicionar arquivo;</li><li>Usuário seleciona a origem do arquivo;</li><li>Usuário envia o arquivo.</li></ul>|
+|**Episódios**|  <ul><li>usuário clica em adicionar arquivo;</li><li>usuário seleciona a origem do arquivo;</li><li>usuário envia o arquivo.</li></ul>|
+
+## Cenário 4 - C04
 
 | Título|Acompanhamento das estatísticas sobre a atividade dos membros|
 |:-----:|-----|
@@ -32,70 +41,195 @@
 |**Contexto**| 	Monitorar atividades das pessoas em um determinado canal.|
 |**Atores**|Membros de uma equipe|
 |**Recursos**| <ul><li> Estar conectado à internet; </li><li>Possuir uma conta no Slack; </li>li>Possuir um navegador; </li></ul>|
-|**Exceção**| <ul><li>Internet parar de funcionar;</li><li> Usuário não possui permissão para visualizar este tipo de informação.</li><li>Usuário não estar logado</li></ul>|
-|**Episódios**|  <ul><li>Usuário entra no Slack;</li><li>Usuário clica em "estatísticas" ("Analytics");</li><li>Usuário é redirecionado para a página com as estatísticas.</li></ul>|
+|**Exceção**| <ul><li>Internet parar de funcionar;</li><li> usuário não possui permissão para visualizar este tipo de informação.</li><li>usuário não estar logado</li></ul>|
+|**Episódios**|  <ul><li>usuário entra no Slack;</li><li>usuário clica em "estatísticas" ("Analytics");</li><li>usuário é redirecionado para a página com as estatísticas.</li></ul>|
+
+## Cenário 5 - C05
+
+| Título|Adicionar trecho de código|
+|:-----:|-----|
+|**Objetivo**|O usuário deseja adicionar um trecho de código a um channel/conversa direta.|
+|**Contexto**|Pré-condições:<ul><li>o usuário deve estar logado em um dispositivo que possua navegador ou slack instalado;</li><li>o dispositivo deve possuir acesso a internet no momento em que está adicionando o trecho;</li><li>o usuário deve estar logado no slack;</li><li>A versão em execução não pode ser o app mobile.</li></ul>O usuário deseja adicionar um certo trecho de código em uma certa linguagem a um channel/conversa direta.|
+|**Atores**|usuário|
+|**Recursos**| <ul><li>Dispositivo com capacidade de se conectar a internet e slack instalado ou dispositivo com capacidade de se conectar a internet e navegador.</li></ul>|
+|**Exceção**| <ul><li>O slack não oferece suporte a linguagem de programação do código</li></ul>|
+|**Episódios**|  <ul><li>usuário seleciona opção de adicionar novo elemento ao channel/conversa direta;</li><li>usuário seleciona "Code or text snippet";</li><li>usuário define um título (opcional);</li><li>usuário seleciona a linguagem de programação cujo código foi escrito;</li><li>usuário escolhe se quer quebra automática de linha;</li><li>usuário seleciona se quer criar um arquivo compartilhado ou não;</li><li>usuário seleciona em que conversa direta/channel o arquivo será enviado;</li><li>usuário insere comentário sobre o código;</li>usuário envia o código na conversa direta/channel</li></ul>|
+
+## Cenário 6 - C06
+
+| Título | Atualizar status |
+|:------:|:------------------------|
+|**Objetivo**| usuário deseja atualizar seu status do perfil.  |
+|**Contexto**| usuário informa a outros membros da equipe seu status atual.<br>Pré requisitos:<ul><li>usuário deve fazer parte de um time do slack;</li><li>usuário deve ter acesso a internet.</li> |
+| **Atores** | usuário. |
+|**Recursos**| Dispositivo com acesso a internet e a um navegador web (Desktop) ou o aplicativo do slack instalado (mobile) |
+|**Exceção**| Conexão com a internet é perdida.  |
+|**Episódios**| <ul><li>usuário visualiza seu perfil;</li><li>usuário seleciona um novo status.</li></ul> |
+
+## Cenário 7 - C07
+
+| Título | Criar app personalizado |
+|:------:|:------------------------|
+|**Objetivo**| Um usuário deseja criar um app personalizado. |
+|**Contexto**| <ul><li>usuário deve possuir um time no slack;</li><li>usuário deve estar conectado à internet;</li><li>usuário deve possui um navegador em seu dispositivo.</li></ul>usuário acredita que um app personalizado irá atender melhor as necessidades de seu time. |
+| **Atores** | usuário |
+|**Recursos**| Dispositivo com capacidade de acessar a internet e navegador |
+|**Exceção**| usuário possui apenas o plano free e já tem 10 apps customizados ou de terceiros no time que desejava instalar o novo app. |
+|**Episódios**| <ul><li>usuário entra na página da API do slack no navegador;</li><li>usuário seleciona a opção “start building”;</li><li>usuário seleciona opção “Create an App”;</li><li>usuário insere um nome para o app;</li><li>usuário seleciona o workspace;</li><li>usuário seleciona opção “Create an App”;</li><li>usuário seleciona as features e funcionalidades;</li><li>usuário instala o app no workspace; </li></ul> |
+
+## Cenário 8 - C08
+
+| Título | Dividir time em channels |
+|:------:|:------------------------|
+|**Objetivo**| Melhorar a organização entre possíveis grupos existentes em subgrupos. |
+|**Contexto**| Organizando o time. |
+| **Atores** | Membros de uma equipe. |
+|**Recursos**| <ul><li>Estar conectado à internet;</li><li>Possuir o slack instalado;</li> |
+|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>Não possuir privilégios para criação de channel;</li><li>usuário não estar logado</li></ul> |
+|**Episódios**| <ul><li>usuário entra no slack;</li><li>usuário clica no botão para criar um novo canal;</li><li>usuário seleciona uma opção entre público ou privado para o canal;</li><li>usuário atribui um nome para o canal;</li><li>usuário possui a opção de adicionar ou não uma descrição para o canal;</li><li>usuário possui a opção de enviar convites para outros usuários;</li><li>usuário clica no botão de criar canal</li></ul> |
+
+## Cenário 9 - C09
+
+| Título | Entrar em um time |
+|:------:|:------------------------|
+|**Objetivo**| 	usuário deseja integrar algum time |
+|**Contexto**| 	usuário recebe o convite o de algum time. |
+| **Atores** | Novo membro de um time |
+|**Recursos**| <ul><li>Sinal de internet;</li><li>url do time no qual o usuário irá integrar;</li><li> |
+|**Exceção**| usuário não ter recebido convite de um time |
+|**Episódios**| <ul><li>usuário digita url do time referente;</li><li>usuário fornece seu email e sua senha.</li></ul> |
+
+## Cenário 10 - C10
+
+| Título | 	Iniciar uma thread  |
+|:------:|:------------------------|
+|**Objetivo**| Manter assuntos paralelos de forma organizada dentro de um mesmo time. |
+|**Contexto**| usuário deseja responder a alguma mensagem já enviada enquanto outras conversas ocorrem. |
+| **Atores** | Membro de uma equipe. |
+|**Recursos**| <ul><li>Estar conectado à internet;</li><li>Possuir o slack instalado;</li><li>mensagem enviada.</li></ul> |
+|**Exceção**| <ul><li>usuário não estar logado;</li><li>Internet parar de funcionar;</li><li>mensagem ser apagada antes de finalizar a criação da thread.</li></ul> |
+|**Episódios**| <ul><li>usuário entra no slack;</li><li>usuário clica na opção de iniciar uma nova thread.</li></ul> |
+
+## Cenário 11 - C11
+
+| Título | Integração de outras ferramentas  |
+|:------:|:------------------------|
+|**Objetivo**| Promover a integração de demais ferramentas possivelmente utilizadas pela equipe para auxiliá-la |
+|**Contexto**| 	usuário deseja integrar uma ou mais ferramentas utilizadas pela equipe a fim de facilitar a comunicação e o andamento de um determinado projeto  |
+| **Atores** | Membros de uma equipe |
+|**Recursos**| <ul><li>Estar conectado à internet;</li><li>Possuir acesso ao navegador;</li><li>Possuir conta para ter acesso às ferramentas integradas.</li></ul> |
+|**Exceção**| <ul><li>Internet parar de funcionar;</li><li>Não possuir conta nas ferramentas integradas;</li><li>Limitação do número de ferramentas para integração.</li></ul> |
+|**Episódios**| <ul><li>usuário clica na opção browse apps;</li><li>usuário seleciona um app;</li><li>usuário clica em install;</li><li>usuário é direcionado para o browser para confirmar instalação;</li><li>usuário configura o app.</li></ul> |
+
+## Cenário 12 - C12
+
+| Título | 	Interagir com o slackbot  |
+|:------:|:------------------------|
+|**Objetivo**| Tirar dúvidas sobre os recursos do slack |
+|**Contexto**| Pré requisitos:<ul><li>usuário deve possuir um time no slack;</li><li>usuário deve estar conectado à internet;</li><li>usuário deve possui um navegador em seu dispositivo ou slack instalado no dispositivo.</li></ul><br>usuário precisa de auxílio sobre dúvidas relacionadas aos recursos do slack. |
+| **Atores** | usuário e slackbot |
+|**Recursos**| Dispositivo com capacidade de acessar a internet e navegador ou com slack instalado |
+|**Exceção**| slackbot não sabe a resposta para a dúvida  |
+|**Episódios**| <ul><li>usuário seleciona conversa com o slackbot nas conversas diretas;</li><li>usuário digita dúvida e envia;</li><li>slackbot responde a dúvida.</li></ul> |
+
+## Cenário 13 - C13
+
+| Título | 	mensagens diretas privadas  |
+|:------:|:------------------------|
+|**Objetivo**| Tratar de assuntos diretos com outra pessoa |
+|**Contexto**| usuário deseja conversar em particular com outra pessoa |
+| **Atores** | 	Membro de uma equipe |
+|**Recursos**| <ul><li>Estar conectado à internet;</li><li>Possuir o slack instalado;</li><li>Ter pelo menos algum outro usuário no time.</li></ul> |
+|**Exceção**| <ul><li>usuário não estar logado;</li><li>Internet parar de funcionar;</li></ul> |
+|**Episódios**| <ul><li>usuário entra no slack;</li><li>usuário procura a pessoa para quem deseja enviar a mensagem privada;</li><li>usuário seleciona a pessoa;</li><li>usuário envia uma mensagem privada.</li></ul> |
+
+## Cenário 14 - C14
+
+| Título | Pinar item  |
+|:------:|:------------------------|
+|**Objetivo**| Manter seleção de itens mais importantes para fácil acesso. |
+|**Contexto**| usuário deseja marcar seus itens importantes de modo que seja fácil acessá-los posteriormente. |
+| **Atores** | Membro de equipe. |
+|**Recursos**| <ul><li>Estar conectado à internet;</li><li>Possuir o slack instalado;</li><li>Item enviado.</li><ul> |
+|**Exceção**| <ul><li>usuário não estar logado;</li><li>Internet parar de funcionar;</li><li>Item ser apagado antes de o usuário conseguir marcá-lo.</li></ul> |
+|**Episódios**| <ul><li>usuário entra no slack;</li><li>usuário clica na opção de marcar um item.</li></ul> |
+
+## Cenário 15 - C15
+
+| Título | usuário loga no sistema |
+|:------:|:------------------------|
+|**Objetivo**| Ter acesso ao time, aos channels de uma equipe e aos recursos do slack.  |
+|**Contexto**| Pré-condições:<ul><li>usuário deve estar conectado à internet;</li><li>usuário deve possui um navegador em seu dispositivo ou o slack instalado;</li><li>usuário deve ter sido convidade ao time.</li></ul> |
+| **Atores** | usuário |
+|**Recursos**| Dispositivo com acesso a internet e navegador o slack instalado. |
+|**Exceção**| usuário foi removido do time |
+|**Episódios**| <ul><li>usuário acessa o slack;</li><li>usuário fornece email cadastrado;</li><li>usuário fornece senha.</li></ul> |
+
+## Cenário 16 - C16
 
 | Título | Adicionar Membro ao Time |
 |:------:|:------------------------|
-|** Objetivo **| Integrar membro ao time do slack |
-|** Contexto **| Usuário deseja adicionar um membro no time do slack |
-| **Atores** | Usuário e convidado |
-|** Recursos **| Dispositivo desktop ou mobile com acesso a internet |
-|** Exceção **| <ul><li>Email do convidado ser inválido;</li><li>Convidado não receber convite pelo email.</li></ul> |
-|** Episódios **| <ul><li>Usuário seleciona a opção de adicionar novo membro através de convite pelo email;</li><li>Usuário fornece email do convidado;</li><li>Usuário fornece nome do convidado.</li></ul> |
+|**Objetivo**| Integrar membro ao time do slack |
+|**Contexto**| usuário deseja adicionar um membro no time do slack |
+| **Atores** | usuário e convidado |
+|**Recursos**| Dispositivo desktop ou mobile com acesso a internet |
+|**Exceção**| <ul><li>Email do convidado ser inválido;</li><li>Convidado não receber convite pelo email.</li></ul> |
+|**Episódios**| <ul><li>usuário seleciona a opção de adicionar novo membro através de convite pelo email;</li><li>usuário fornece email do convidado;</li><li>usuário fornece nome do convidado.</li></ul> |
 
----
+## Cenário 17 - C17
+
 | Título | Administrar permissões |
 |:------:|:------------------------|
-|** Objetivo **| Controlar o acesso a certas funcionalidades do time |
-|** Contexto **| O gerente deseja selecionar o grupo de usuários que pode ter acesso a certas funcionalidades do time |
-|** Atores **| Gerente |
-|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Conta com controle de administrar permissões.</li><ul>|
-|** Exceção **|<ul><li>Conexão com a internet ser perdida</li><ul>|
-|** Episódios **|<ul><li>Gerente seleciona qual funcionalidade ele deseja gerir as permissões;</li><li>Gerente seleciona o grupo de usuários que pode realizar tal funcionalidade</li></ul>|
+|**Objetivo**| Controlar o acesso a certas funcionalidades do time |
+|**Contexto**| O gerente deseja selecionar o grupo de usuários que pode ter acesso a certas funcionalidades do time |
+|**Atores**| Gerente |
+|**Recursos**| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Conta com controle de administrar permissões.</li><ul>|
+|**Exceção**|<ul><li>Conexão com a internet ser perdida</li><ul>|
+|**Episódios**|<ul><li>Gerente seleciona qual funcionalidade ele deseja gerir as permissões;</li><li>Gerente seleciona o grupo de usuários que pode realizar tal funcionalidade</li></ul>|
 
----
+## Cenário 18 - C18
+
 | Título | Ajustar Notificações |
 |:------:|:------------------------|
-|** Objetivo **| Personalizar notificações de itens recebidos |
-|** Contexto **| Usuário deseja personalizar o formato e o horário de recebimento de notificações |
-|** Atores **| Usuário |
-|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
-|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
-|** Episódios **| <ul><li>Usuário seleciona o formato da notificação no qual ele deseja receber;</li><li>Usuário informa o período no qual ele não quer receber notificações.</li></ul> |
+|**Objetivo**| Personalizar notificações de itens recebidos |
+|**Contexto**| usuário deseja personalizar o formato e o horário de recebimento de notificações |
+|**Atores**| usuário |
+|**Recursos**| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
+|**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
+|**Episódios**| <ul><li>usuário seleciona o formato da notificação no qual ele deseja receber;</li><li>usuário informa o período no qual ele não quer receber notificações.</li></ul> |
 
----
+## Cenário 19 - C19
 
 | Título | Criar conta |
 |:------:|:------------------------|
-|** Objetivo **| Criar conta no slack |
-|** Contexto **| Membro externo deseja fazer parte de um time do slack |
-|** Atores **| Membro externo |
-|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
-|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
-|** Episódios **| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta.</li></ul> |
+|**Objetivo**| Criar conta no slack |
+|**Contexto**| Membro externo deseja fazer parte de um time do slack |
+|**Atores**| Membro externo |
+|**Recursos**| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
+|**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
+|**Episódios**| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta.</li></ul> |
 
----
+## Cenário 20 - C20
 
 | Título | Criar time |
 |:------:|:------------------------|
-|** Objetivo **| Criar time no slack |
-|** Contexto **| Membro externo deseja criar um time do slack |
-|** Atores **| Membro externo |
-|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
-|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
-|** Episódios **| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta;</li><li>Membro externo insere as informações do time.</li></ul> |
+|**Objetivo**| Criar time no slack |
+|**Contexto**| Membro externo deseja criar um time do slack |
+|**Atores**| Membro externo |
+|**Recursos**| <ul><li>Dispositivo desktop ou mobile com acesso a internet;</li><li>Endereço de email.</li></ul> |
+|**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
+|**Episódios**| <ul><li>Membro externo fornece um endereço de email;</li><li>Membro externo confirma email acessando o link enviado no email fornecido;</li><li>Membro externo fornece nome completo, nome para exibição e senha da conta;</li><li>Membro externo insere as informações do time.</li></ul> |
 
----
+## Cenário 21 - C21
 
 | Título | Iniciar Conversa Direta |
 |:------:|:------------------------|
-|** Objetivo **| Mandar itens privados |
-|** Contexto **| Usuário deseja mandar itens para outros usuários de maneira privada |
-|** Atores **| Usuário |
-|** Recursos **| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
-|** Exceção **| <ul><li>Conexão com a internet perdida</li></ul> |
-|** Episódios **| <ul><li>Usuário seleciona o usuário que ele deseja enviar item;</li><li>Usuário escreve um item e pressiona o botão de enviar.</li></ul> |
+|**Objetivo**| Mandar itens privados |
+|**Contexto**| usuário deseja mandar itens para outros usuários de maneira privada |
+|**Atores**| usuário |
+|**Recursos**| <ul><li>Dispositivo desktop ou mobile com acesso a internet</li></ul> |
+|**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
+|**Episódios**| <ul><li>usuário seleciona o usuário que ele deseja enviar item;</li><li>usuário escreve um item e pressiona o botão de enviar.</li></ul> |
 
 
 [1. channel](#1-channel)</br>
@@ -231,7 +365,7 @@ Membros de um [time](#22-time) realizam chamadas de voz ou vídeo com qualquer m
 Impacto:
 Iniciar uma chamada de voz ou vídeo utilizando o ícone do telefone existente na tela do Slack.
 
-##11. Mensagem
+## 11. Mensagem
 
 Noção:
 Texto enviado por um membro em um [channel](#1-channel) que transmite uma ideia ou opinião.
