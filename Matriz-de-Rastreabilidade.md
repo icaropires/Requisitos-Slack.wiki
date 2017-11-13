@@ -1,10 +1,81 @@
 # Matriz de Rastreabilidade de Requisitos
 
 
-## Projeto Slack - Matriz de Rastreabilidade
+## Projeto Slack - Matriz de Rastreabilidade - Primeira versão
 
 ### Backward-from
 
+| RF/RNF | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
+| :----: | :-------: | :----------: | :----------: | :---------------------: |
+|RF01| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] ||
+|RF02| Adicionar Reação aos itens |  |  |  |
+|RF03| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
+|RF04| Ajustar notificações | [RP2], [RP4] | - | [OP], [I], [E] |
+|RF05| Atualizar Status ||||
+|RF06| Criar App Desktop | - | - | [OP], [I], [E] |
+|RF07| Criar App Mobile | - | - | [OP], [I], [E] |
+|RF08| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
+|RF09| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
+|RF10| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+|RF11| Criar App Personalizado | - | [MA4] | [OP] |
+|RF12| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+|RF13| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
+|RF14| Favoritar Item | [RP5] | - | [Q], [OP] |
+|RF15| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
+|RF16| Iniciar Thread | [RP6] | - |  [Q], [OP]  |
+|RF17| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I], [E] |
+|RF18| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP], [E] |
+|RF19| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
+|RF20| Pinar Item  | [RP5] | - | [Q], [OP] |
+|RF21| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |
+|RNF13| Acessibilidade | - | - | [OP], [I] |
+|RNF14| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
+|RNF15| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
+|RNF16| Eficiência na comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I], [E] |
+|RNF17| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |
+|RNF18| Ocultação dos times a externos  | - | - | [OP] |
+|RNF19| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
+|RNF20| Solicitação de Formulário Simples | - | - | [OP] |
+|RNF21| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
+
+### Forward-from
+
+| RF/RNF | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
+| :-----: | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
+|RF01| Adicionar Membro ao Time | - | - | - | - | X | X |
+|RF02| Adicionar reação aos itens | C02 | - | [US03] | X | - | -|
+|RF03| Administrar Permissões | - | - | - | - | X  | X |
+|RF04| Ajustar notificações | - | - | - | - | - | X |
+|RF05| Atualizar Status | C04 | - | US11 | - | - | - |
+|RF06| Criar App Desktop | - | - | - | X | - | X |
+|RF07| Criar App Mobile | - | - | - | X | - | X |
+|RF08| Criar Channel | C07 | UC02 | [US14] | - | X | X |
+|RF09| Criar Conta | - | - | - | - | X | - |
+|RF10| Criar Time | - | - | - | - | X | - |
+|RF11| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |
+|RF12| Entrar em um Time | C08 | UC04 | US10 | - | - | - |
+|RF13| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
+|RF14| Favoritar Item | C01 | - | [US04] | - | X | X |
+|RF15| Iniciar Conversa Direta | - | - | - | - | - | X |
+|RF16| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |
+|RF17| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |
+|RF18| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |
+|RF19| Logar no Sistema | C14 | UC05 | US12 | - | - | - |
+|RF20| Pinar Item  | C13 | UC03 | [US01] | - | - | X |
+|RF21| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|
+|RNF13| Acessibilidade | - | - | - | X | - |X|
+|RNF14| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
+|RNF15| Customização do Workspace | - | - | [US16] | - | X |X|
+|RNF16| Eficiência na comunicação | - | - | - | - | X | - |
+|RNF17| Monitorar Time | - |- | - | - | X |X|
+|RNF18| Ocultação dos times a externos |-| -| - | - | - | X |
+|RNF19| Organização do time | - | - | - | - | X |-|
+|RNF20| Solicitação de Formulário Simples | - | - | - | - | X |X|
+|RNF21| Suporte a assuntos privados | C12 | - | - | - |-|X|
+
+## Projeto Slack - Matriz de Rastreabilidade - Versão corrigida
+
+### Backward-from
 
 | RF/RNF | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
 | :----: | :-------: | :----------: | :----------: | :---------------------: |
@@ -73,6 +144,7 @@
 |RNF19| Organização do time | - | - | - | - | X |-|||
 |RNF20| Solicitação de Formulário Simples | - | - | - | - | X |X|||
 |RNF21| Suporte a assuntos privados | C12 | - | - | - |-|X|||
+
 
 ## Telas - Desktop/Web
 
