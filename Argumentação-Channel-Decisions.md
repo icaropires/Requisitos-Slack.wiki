@@ -30,7 +30,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; Durante a fase de Modelagem Tradicional, o grupo estava indeciso sobre onde manter toda a documentação. Surgiu a ideia de transformar o conteúdo produzido, até então, em um pdf gerado pelo LaTeX. A ideia gerou algumas discussões, com argumentos significativos.  
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/DecisaoModelagem.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/DecisaoModelagem.png" width=400></img>
 
 <p align='justify'>
 &nbsp;&nbsp;&nbsp;&nbsp; Na votação, o resultado foi um empate entre usar ou não o LaTeX, que acabou adiando a decisão para a aula seguinte de requisitos, na qual fomos orientados a analisar melhor a ideia da mudança por demandar muito tempo.
@@ -44,7 +44,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; Na fase de Modelagem Intencional - i*, o grupo precisava de uma ferramenta para realizar a modelagem, dentre as opções, haviam algumas indicadas pelos professores e o draw.io, utilizado por alguns dos membros em outras disciplinas para trabalhar com modelagem. Então, surgiram algumas discussões para chegar a uma decisão sobre qual ferramenta utilizar.
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/threadistar.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/threadistar.png" width=400></img>
 
 <p align='justify'>
 &nbsp;&nbsp;&nbsp;&nbsp; Na votação, o resultado foi unânime e a ferramenta utilizada para modelagem foi o draw.io.
@@ -66,4 +66,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp; O grupo também utilizou o Polly para decidir os dias nos quais algumas reuniões seriam realizadas. As votações seguiam no seguinte modelo:
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/Reuniao.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/Reuniao.png" width=400></img>
