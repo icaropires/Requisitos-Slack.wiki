@@ -1,0 +1,203 @@
+- word: Analytics
+  synonymous:
+  link:
+  alias: yes
+
+- word: Arquivo
+  synonymous: file, arquivos, files
+  link:
+  alias: yes
+
+- word: Channel
+  synonymous:
+  link:
+  alias: yes
+
+- word: Collapse
+  synonymous: estreitar, diminuir
+  link:
+  alias: yes
+
+- word: Comentado
+  synonymous:
+  link:
+  alias: yes
+
+- word: Comentário
+  synonymous: comment, comments, comentários
+  link:
+  alias: yes
+
+- word: Conversa direta
+  synonymous: conversas diretas, direct messages, direct message
+  link:
+  alias: yes
+
+- word: Edit message
+  synonymous:
+  link:
+  alias: yes
+
+- word: Emojis
+  synonymous:
+  link:
+  alias: yes
+
+- word: Expand
+  synonymous: expandir
+  link:
+  alias: yes
+
+- word: Feed
+  synonymous: feeds
+  link:
+  alias: yes
+
+- word: Highlight
+  synonymous: realçar
+  link:
+  alias: yes
+
+- word: Highlatada
+  synonymous: destacada
+  link:
+  alias: yes
+
+- word: Instalado
+  synonymous:
+  link:
+  alias: yes
+
+- word: Jump to date
+  synonymous: pular para data
+  link:
+  alias: yes
+
+- word: Logado
+  synonymous:
+  link:
+  alias: yes
+
+- word: Make Calls
+  synonymous:
+  link:
+  alias: yes
+
+- word: Mensagem
+  synonymous: message, messages
+  link:
+  alias: yes
+
+- word: Mention
+  synonymous: menção
+  link:
+  alias: yes
+
+- word: Navegador
+  synonymous:
+  link:
+  alias: yes
+
+- word: Pinar mensagens
+  synonymous:
+  link:
+  alias: yes
+
+- word: Post
+  synonymous:
+  link:
+  alias: yes
+
+- word: Pricing
+  synonymous:
+  link:
+  alias: yes
+
+- word: Quebra Automática de linha
+  synonymous:
+  link:
+  alias: yes
+
+- word: Reação à mensagem
+  synonymous:
+  link:
+  alias: yes
+
+- word: Realçada
+  synonymous:
+  link:
+  alias: yes
+
+- word: Reminder
+  synonymous: lembrete
+  link:
+  alias: yes
+
+- word: Search
+  synonymous:
+  link:
+  alias: yes
+
+- word: Shared
+  synonymous:
+  link:
+  alias: yes
+
+- word: Snippet
+  synonymous:
+  link:
+  alias: yes
+
+- word: Slack
+  synonymous:
+  link:
+  alias: yes
+
+- word: Slackbot
+  synonymous:
+  link:
+  alias: yes
+
+- word: Snoozar
+  synonymous:
+  link:
+  alias: yes
+
+  synonymous: cochilar, sonecar (https://www.conjugacao.com.br/verbo-sonecar/)
+  link:
+  alias: yes
+
+- word: Starrar
+  synonymous: favoritar
+  link:
+  alias: yes
+
+- word: Threads
+  synonymous:
+  link:
+  alias: yes
+
+- word: Time
+  synonymous:
+  link:
+  alias: yes
+
+- word: Título
+  synonymous: title
+  link:
+  alias: yes
+
+- word: Trecho de código
+  synonymous: code snippet
+  link:
+  alias: yes
+
+- word: Usuário
+  synonymous: user, users, usuários
+  link:
+  alias: yes
+
+- word: Workspace
+  synonymous: área de trabalho
+  link:
+  alias: yes
