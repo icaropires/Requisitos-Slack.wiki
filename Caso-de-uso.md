@@ -23,3 +23,4 @@
 + [UC17 - Adicionar trecho de código](https://github.com/icaropires/Requisitos-Slack/wiki/UC17)
 + [UC18 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC18)
 + [UC19 - Enviar mensagem](https://github.com/icaropires/Requisitos-Slack/wiki/UC19)
++ [UC20 - Favoritar Item](https://github.com/icaropires/Requisitos-Slack/wiki/UC20)

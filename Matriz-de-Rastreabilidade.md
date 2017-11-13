@@ -1,4 +1,4 @@
-# Matriz de Rastreabilidade de Requisitos
+h# Matriz de Rastreabilidade de Requisitos
 
 
 ## Projeto Slack - Matriz de Rastreabilidade - Primeira versão
@@ -114,25 +114,25 @@
 
 | RF/RNF | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR | Aplicação Desktop | Aplicacação Mobile |
 | :-----: | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|:---:|:---:|
-|RF01| Adicionar Membro ao Time | - | - | [US16] | - | X | X | [TL01] | [TLM01], [TLM02], [TLM03] |
-|RF02| Adicionar reação aos itens | C02 | - | [US03] | X | - | -| | |
-|RF03| Administrar Permissões | - | - | [US15] | - | X  | X |[TL02], [TL03] [TL04] [TL05], [TL06] | [TLM04], [TLM05], [TLM06]|
-|RF04| Ajustar notificações | - | - | [US20] | - | - | X | [TL07], [TL08], [TL09]| [TLM04], [TLM05], [TLM06]|
-|RF05| Atualizar Status | C04 | - | [US12] | - | - | - |||
-|RF06| Criar Channel | C07 | UC02 | [US18] | - | X | X | [TL10]| [TLM08], [TLM09]|
-|RF07| Criar Conta | - | - | [US10] | - | X | - | [TL11] | [TLM10] |
-|RF08| Criar Time | - | - | [US14] | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
-|RF09| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |||
-|RF10| Entrar em um Time | C08 | UC04 | [US11] | - | - | - |||
+|RF01| Adicionar Membro ao Time | - | [UC10] | [US16] | - | X | X | [TL01] | [TLM01], [TLM02], [TLM03] |
+|RF02| Adicionar reação aos itens | C02 | [UC11] | [US03] | X | - | -| | |
+|RF03| Administrar Permissões | - | [UC12] | [US15] | - | X  | X |[TL02], [TL03] [TL04] [TL05], [TL06] | [TLM04], [TLM05], [TLM06]|
+|RF04| Ajustar notificações | - | [UC13] | [US20] | - | - | X | [TL07], [TL08], [TL09]| [TLM04], [TLM05], [TLM06]|
+|RF05| Atualizar Status | C04 | [UC14] | [US12] | - | - | - |||
+|RF06| Criar Channel | C07 | [UC02] | [US18] | - | X | X | [TL10]| [TLM08], [TLM09]|
+|RF07| Criar Conta | - | [UC15] | [US10] | - | X | - | [TL11] | [TLM10] |
+|RF08| Criar Time | - | [UC16] | [US14] | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
+|RF09| Criar App Personalizado | C06 | [UC07] | [US08] | - | - | - |||
+|RF10| Entrar em um Time | C08 | [UC04] | [US11] | - | - | - |||
 |RF11| Enviar Item | C03, C05 | - | [US05], [US06], [US07] | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
-|RF12| Favoritar Item | C01 | - | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
-|RF13| Iniciar Conversa Direta | - | - | [US07] | - | - | X |[TL26]|[TLM18], [TLM19]|
-|RF14| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |||
-|RF15| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |[TL27]||
-|RF16| Interagir com Slackbot | C11 | UC06 | [US19] | - | - | - |[TL28]|[TLM22], [TLM23]|
-|RF17| Logar no Sistema | C14 | UC05 | [US13] | - | - | - |[TL29], [TL30]|[TLM24]|
-|RF18| Pinar Item  | C13 | UC03 | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
-|RF19| Visualizar Estatística Geral | C15 | UC08 | [US17] | X |-|X|[TL34], [TL35]||
+|RF12| Favoritar Item | C01 | [UC19] | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
+|RF13| Iniciar Conversa Direta | - | [UC20]| [US07] | - | - | X |[TL26]|[TLM18], [TLM19]|
+|RF14| Iniciar Thread | C09 | [UC01] | [US02] | - | - | - |||
+|RF15| Integrar Ferramentas | C10 | [UC09] | [US09] | - | X | X |[TL27]||
+|RF16| Interagir com Slackbot | C11 | [UC06] | [US19] | - | - | - |[TL28]|[TLM22], [TLM23]|
+|RF17| Logar no Sistema | C14 | [UC05] | [US13] | - | - | - |[TL29], [TL30]|[TLM24]|
+|RF18| Pinar Item  | C13 | [UC03] | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
+|RF19| Visualizar Estatística Geral | C15 | [UC08] | [US17] | X |-|X|[TL34], [TL35]||
 |RNF01| Acessibilidade | - | - | - | X | - |X|||
 |RNF02| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|||
 |RNF03| Suporte plataforma Desktop | - | - | - | X | - | X |||
@@ -441,3 +441,22 @@
 [US19]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us19
 [US20]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us20
 [US21]: https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o#us21
+
+[UC01]: https://github.com/icaropires/Requisitos-Slack/wiki/UC01
+[UC02]: https://github.com/icaropires/Requisitos-Slack/wiki/UC02
+[UC03]: https://github.com/icaropires/Requisitos-Slack/wiki/UC03
+[UC04]: https://github.com/icaropires/Requisitos-Slack/wiki/UC04
+[UC05]: https://github.com/icaropires/Requisitos-Slack/wiki/UC05
+[UC06]: https://github.com/icaropires/Requisitos-Slack/wiki/UC06
+[UC07]: https://github.com/icaropires/Requisitos-Slack/wiki/UC07
+[UC08]: https://github.com/icaropires/Requisitos-Slack/wiki/UC08
+[UC09]: https://github.com/icaropires/Requisitos-Slack/wiki/UC09
+[UC10]: https://github.com/icaropires/Requisitos-Slack/wiki/UC10
+[UC11]: https://github.com/icaropires/Requisitos-Slack/wiki/UC11
+[UC13]: https://github.com/icaropires/Requisitos-Slack/wiki/UC13
+[UC14]: https://github.com/icaropires/Requisitos-Slack/wiki/UC14
+[UC15]: https://github.com/icaropires/Requisitos-Slack/wiki/UC15
+[UC16]: https://github.com/icaropires/Requisitos-Slack/wiki/UC16
+[UC17]: https://github.com/icaropires/Requisitos-Slack/wiki/UC17
+[UC18]: https://github.com/icaropires/Requisitos-Slack/wiki/UC18
+[UC19]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
