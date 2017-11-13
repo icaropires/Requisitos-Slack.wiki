@@ -113,25 +113,25 @@
 
 | RF/RNF | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR | Aplicação Desktop | Aplicacação Mobile |
 | :-----: | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|:---:|:---:|
-|RF01| Adicionar Membro ao Time | - | [UC10] | [US16] | - | X | X | [TL01] | [TLM01], [TLM02], [TLM03] |
-|RF02| Adicionar reação aos itens | C02 | [UC11] | [US03] | X | - | -| | |
-|RF03| Administrar Permissões | - | [UC12] | [US15] | - | X  | X |[TL02], [TL03] [TL04] [TL05], [TL06] | [TLM04], [TLM05], [TLM06]|
-|RF04| Ajustar notificações | - | [UC13] | [US20] | - | - | X | [TL07], [TL08], [TL09]| [TLM04], [TLM05], [TLM06]|
-|RF05| Atualizar Status | C04 | [UC14] | [US12] | - | - | - |||
-|RF06| Criar Channel | C07 | [UC02] | [US18] | - | X | X | [TL10]| [TLM08], [TLM09]|
-|RF07| Criar Conta | - | [UC15] | [US10] | - | X | - | [TL11] | [TLM10] |
-|RF08| Criar Time | - | [UC16] | [US14] | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
-|RF09| Criar App Personalizado | C06 | [UC07] | [US08] | - | - | - |||
-|RF10| Entrar em um Time | C08 | [UC04] | [US11] | - | - | - |||
-|RF11| Enviar Item | C03, C05 | [UC17], [UC18], [UC19]| [US05], [US06], [US07] | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
-|RF12| Favoritar Item | C01 | [UC19] | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
-|RF13| Iniciar Conversa Direta | - | [UC20]| [US07] | - | - | X |[TL26]|[TLM18], [TLM19]|
-|RF14| Iniciar Thread | C09 | [UC01] | [US02] | - | - | - |||
-|RF15| Integrar Ferramentas | C10 | [UC09] | [US09] | - | X | X |[TL27]||
-|RF16| Interagir com Slackbot | C11 | [UC06] | [US19] | - | - | - |[TL28]|[TLM22], [TLM23]|
-|RF17| Logar no Sistema | C14 | [UC05] | [US13] | - | - | - |[TL29], [TL30]|[TLM24]|
-|RF18| Pinar Item  | C13 | [UC03] | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
-|RF19| Visualizar Estatística Geral | C15 | [UC08] | [US17] | X |-|X|[TL34], [TL35]||
+|RF01| Adicionar Membro ao Time | [C16] | [UC10] | [US16] | - | X | X | [TL01] | [TLM01], [TLM02], [TLM03] |
+|RF02| Adicionar reação aos itens | [C02] | [UC11] | [US03] | X | - | -| | |
+|RF03| Administrar Permissões | [C17] | [UC12] | [US15] | - | X  | X |[TL02], [TL03] [TL04] [TL05], [TL06] | [TLM04], [TLM05], [TLM06]|
+|RF04| Ajustar notificações | [C18] | [UC13] | [US20] | - | - | X | [TL07], [TL08], [TL09]| [TLM04], [TLM05], [TLM06]|
+|RF05| Atualizar Status | [C06] | [UC14] | [US12] | - | - | - |||
+|RF06| Criar Channel | [C08] | [UC02] | [US18] | - | X | X | [TL10]| [TLM08], [TLM09]|
+|RF07| Criar Conta | [C19] | [UC15] | [US10] | - | X | - | [TL11] | [TLM10] |
+|RF08| Criar Time | [C20] | [UC16] | [US14] | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
+|RF09| Criar App Personalizado | [C07] | [UC07] | [US08] | - | - | - |||
+|RF10| Entrar em um Time | [C09] | [UC04] | [US11] | - | - | - |||
+|RF11| Enviar Item | [C03], [C05] | [UC17], [UC18], [UC19]| [US05], [US06], [US07] | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
+|RF12| Favoritar Item | [C01] | [UC19] | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
+|RF13| Iniciar Conversa Direta | [C21] | [UC20]| [US07] | - | - | X |[TL26]|[TLM18], [TLM19]|
+|RF14| Iniciar Thread | [C10] | [UC01] | [US02] | - | - | - |||
+|RF15| Integrar Ferramentas | [C11] | [UC09] | [US09] | - | X | X |[TL27]||
+|RF16| Interagir com Slackbot | [C12] | [UC06] | [US19] | - | - | - |[TL28]|[TLM22], [TLM23]|
+|RF17| Logar no Sistema | [C15] | [UC05] | [US13] | - | - | - |[TL29], [TL30]|[TLM24]|
+|RF18| Pinar Item  | [C14] | [UC03] | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
+|RF19| Visualizar Estatística Geral | [C04] | [UC08] | [US17] | X |-|X|[TL34], [TL35]||
 |RNF01| Acessibilidade | - | - | - | X | - |X|||
 |RNF02| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|||
 |RNF03| Suporte plataforma Desktop | - | - | - | X | - | X |||
@@ -142,7 +142,7 @@
 |RNF08| Ocultação dos times a externos |-| -| - | - | - | X |||
 |RNF09| Organização do time | - | - | - | - | X |-|||
 |RNF10| Solicitação de Formulário Simples | - | - | - | - | X |X|||
-|RNF11| Suporte a assuntos privados | C12 | - | - | - |-|X||||
+|RNF11| Suporte a assuntos privados | [C12] | - | - | - |-|X||||
 
 
 ## Telas - Desktop/Web
@@ -462,3 +462,25 @@
 [UC19]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
 [UC20]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
 [UC21]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
+
+[C01]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-1---c01
+[C02]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-2---c02
+[C03]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-3---c03
+[C04]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-4---c04
+[C05]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-5---c05
+[C06]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-6---c06
+[C07]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-7---c07
+[C08]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-7---c08
+[C09]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-9---c09
+[C10]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-10---c10
+[C11]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-11---c11
+[C12]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-12---c12
+[C13]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-13---c13
+[C14]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-14---c14
+[C15]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-15---c15
+[C16]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-16---c16
+[C17]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-17---c17
+[C18]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-18---c18
+[C19]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-19---c19
+[C20]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-20---c20
+[C21]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#cen%C3%A1rio-21---c21
