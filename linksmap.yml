@@ -150,54 +150,50 @@
 
 - word: slack
   synonymous:
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slack
   alias: yes
 
 - word: slackbot
   synonymous:
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slackbot
   alias: yes
 
 - word: snoozar
-  synonymous:
-  link:
-  alias: yes
-
-  synonymous: cochilar, sonecar (https://www.conjugacao.com.br/verbo-sonecar/)
-  link:
+  synonymous: cochilar, sonecar
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snoozar
   alias: yes
 
 - word: starrar
-  synonymous: favoritar
-  link:
+  synonymous: favoritar, star, favorito, favoritos, starred, starrado, favoritado, favorite, favoritados
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#starrar
   alias: yes
 
 - word: threads
-  synonymous:
-  link:
+  synonymous: thread
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#threads
   alias: yes
 
 - word: time
-  synonymous:
-  link:
+  synonymous: team, teams, times
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#time
   alias: yes
 
 - word: título
-  synonymous: title
-  link:
+  synonymous: title, titles, títulos
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#título
   alias: yes
 
 - word: trecho de código
-  synonymous: code snippet
-  link:
+  synonymous: code snippet, text snippet, trecho de texto
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#trecho-de-código
   alias: yes
 
 - word: usuário
   synonymous: user, users, usuários
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#usuário
   alias: yes
 
 - word: workspace
   synonymous: área de trabalho, área de trabalho, workspaces
-  link:
+  link: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#workspace
   alias: yes
