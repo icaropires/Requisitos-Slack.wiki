@@ -28,7 +28,7 @@ https://get.slack.help/hc/en-us
 <p align='justify'>Este documento apresenta a especificação suplementar dos requisitos descrevendo, em detalhes, requisitos de usabilidade, confiabilidade, desempenho, suportabilidade, suas restrições de design, requisitos de sistema de ajuda, interfaces e os requisitos de licenciamento, além de apresentar uma tabela com os requisitos funcionais.
 </p>
 
-## Funcionalidade
+## Funcionalidades
 
 + [UC01 - Iniciar uma Thread](https://github.com/icaropires/Requisitos-Slack/wiki/UC01)
 + [UC02 - Criar Channel](https://github.com/icaropires/Requisitos-Slack/wiki/UC02)
@@ -153,3 +153,29 @@ https://get.slack.help/hc/en-us
 ### Informações Sobre Ícones
 
 * O sistema deverá apresentar mensagens de informação ao usuário sobre os ícones que representam funcionalidades presentes nas páginas de navegação.
+
+# Componentes Comprados
+
+### Reservas e Licenças Legais
+
+* O sistema deve ser desenvolvido levando em consideração as reservas legais e licenças dos produtos utilizados.
+
+# Interfaces
+
+## Interfaces do Usuário
+
+* O sistema deverá apresentar os componentes da aplicação de modo a não ferir a acessibilidade e a liberdade de customização do usuário final, de modo a agradar o mesmo na utilização do sistema.
+
+## Interfaces de Hardware
+
+* O hardware do sistema deverá apresentar eficiência ao processar as diversas requisições a API feitas pelos usuários, simultaneamente, além de respondê-las sem afetar rapidez e consistência da base de dados.
+
+# Observações Legais, de Copyright e Outras
+
+### Versão paga e Versão Gratuita
+
+*  O sistema poderá ser utilizado em sua forma gratuita e possuir, também, a opção paga, que disponibiliza algumas funcionalidades a mais para o usuário.
+
+### Direitos autorais
+
+* O sistema deverá mater sob proteção por lei de direitos autorais seu nome, logomarca e logotipo, sem que possam ser replicados ou plagiados.
