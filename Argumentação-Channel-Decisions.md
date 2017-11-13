@@ -8,13 +8,13 @@
 </p>
 
 
-## Argumentação na fase de ELicitação (29/08/2017)
+## Argumentação na fase de Elicitação (29/08/2017)
 
 <p align='justify'>
 &nbsp;&nbsp;&nbsp;&nbsp; Na fase de Elicitação, o grupo precisou tomar decisões sobre contexto e público alvo para levantar requisitos. Não houve divergências e as argumentações foram aceitas.
 </p>
 
-<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/threadelicitacao.png" width=800></img>
+<img src="https://github.com/icaropires/Requisitos-Slack/wiki/imagens/argumentacao_channel_decisions/threadelicitacao.png" width=400></img>
 
 ## Argumentação na fase de Modelagem de Requisitos Inicial (12/09/2017)
 
