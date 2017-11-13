@@ -231,55 +231,7 @@
 |**Exceção**| <ul><li>Conexão com a internet perdida</li></ul> |
 |**Episódios**| <ul><li>usuário seleciona o usuário que ele deseja enviar item;</li><li>usuário escreve um item e pressiona o botão de enviar.</li></ul> |
 
-[1. analytics](#1-analytics)</br>
 
-[2. arquivo](#2-arquivo)</br>
-
-[1. channel](#1-channel)</br>
-
-[2. collapse](#2-collapse)</br>
-
-[3. edit](#3-edit)</br>
-
-[4. emojis](#4-emojis)</br>
-
-[5. expand](#5-expand)</br>
-
-[6. feed](#6-feed)</br>
-
-[7. highlight](#7-highlight)</br>
-
-[8. highlatada](#8-highlatada)</br>
-
-[9. jump to date](#9-jump-to-date)</br>
-
-[10. make](#10-make)</br>
-
-[11. mensagem](#11-mensagem)</br>
-
-[12. mention](#12-mention)</br>
-
-[13. pinar mensagens](#13-pinar-mensagens)</br>
-
-[14. post](#14-post)</br>
-
-[15. reminder](#15-reminder)</br>
-
-[16. search](#16-search)</br>
-
-[17. slackbot](#17-slackbot)</br>
-
-[18. snippet](#18-snippet)</br>
-
-[19. snoozar](#19-snoozar)</br>
-
-[20. starrar](#20-starrar)</br>
-
-[21. threads](#21-threads)</br>
-
-[22. time](#22-time)</br>
-
-[23. workspace](#23-workspace)</br>
 
 # A
 
