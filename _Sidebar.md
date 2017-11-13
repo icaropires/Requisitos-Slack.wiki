@@ -44,7 +44,7 @@
 
 * [I*](https://github.com/icaropires/Requisitos-Slack/wiki/Modelagem-Intencional---i-*)
 
-* [NFR Framework]()
+* [NFR Framework](https://github.com/icaropires/Requisitos-Slack/wiki/Modelagem-NFR)
 
 ---
 
