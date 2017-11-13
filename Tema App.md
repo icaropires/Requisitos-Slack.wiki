@@ -1,6 +1,6 @@
 # Tema: App
 
-## Épico - [EP1] Integrar apps
+## Épico - [EP3] Integrar apps
 
 <p align='justify'>
 Como usuário, eu gostaria de integrar apps.

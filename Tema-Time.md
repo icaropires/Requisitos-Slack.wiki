@@ -8,64 +8,53 @@ Como um usuário eu gostaria de organizar um time.
 
 ### Histórias de usuário
 
-<a name="us13">
-
-#### Feature: Visualizar estatísticas
-* [US13] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
-
-</a>
-
 <a name="us14">
 
-#### Feature: Criar channels
-* [US14] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
+#### Feature: Criar Time
+* [US14] Como membro externo, eu quero criar time para que eu tenha um local de comunicação com a minha equipe.
 
 </a>
 
 <a name="us15">
 
-#### Feature: Adicionar membro
-* [US15] Como usuário, eu quero adicionar membro para que eu consiga integrar mais pessoas a minha equipe.
+#### Feature: Administrar permissões
+* [US15] Como gerente, eu quero administrar permissões para que eu controle quem pode realizar algumas ações no time.
 
 </a>
 
 <a name="us16">
 
-#### Feature: Administrar permissões
-* [US16] Como gerente, eu quero administrar permissões para que eu controle quem pode realizar algumas ações no time.
+#### Feature: Adicionar membro
+* [US16] Como usuário, eu quero adicionar membro para que eu consiga integrar mais pessoas a minha equipe.
 
 </a>
 
 <a name="us17">
 
-#### Feature: Criar Time
-* [US17] Como membro externo, eu quero criar time para que eu tenha um local de comunicação com a minha equipe.
+#### Feature: Visualizar estatísticas
+* [US17] Como usuário, eu gostaria de visualizar as estatísticas do time para gerenciar a atividades dos membros.
+
+</a>
+
+<a name="us18">
+
+#### Feature: Criar channels
+* [US18] Como usuário, eu quero criar channels para manter as conversas do time organizadas por channel.
 
 </a>
 
 ### Testes de Aceitação
 
-#### US-13
-
-* O usuário tem que ser capaz de visualizar as estatísticas do grupo.
-* O usuario tem que ser capaz de visualizar as estatísticas individuais.
-* O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
-* O usuário deve ser capaz de visualizar as estatísticas dos channels.
-* A autorização de acesso a essas estatísticas deve poder ser personalizada.
-
 #### US-14
 
-* O usuário deve ser capaz de criar um novo channel.
-* O channel deve poder ser achado por outros usuários.
-* Deve ser possível adicionar novos usuários a um channel.
-* Adicionar um channel e adicionar usuários ao channel deve ser limitado pelas permissões do usuário.
+* O membro externo deve ser capaz de criar um time.
+* O membro externo deve ser capaz de fornecer seu email para criar o time.
+* O membro externo deve ser capaz de fornecer seu nome para criar o time.
+* O membro externo deve ser capaz de fornecer o nome do time.
+* O membro externo deve ser capaz de fornecer o objetivo do time.
+* O membro externo deve ser capaz de fornecer o número mínimo e máximo de membros do time.
 
 #### US-15
-
-* O usuário deve ser capaz de convidar outros membros enviando convite no email do convidado.
-* O usuário deve ser capaz de enviar a URL do time para algum convidado.
-
-#### US-16
 
 * O gerente deve ser capaz de escolher qual grupo de usuários pode convidar membros externos para entrar no time.
 * O gerente deve ser capaz de escolher qual grupo de usuários pode enviar itens no channel #general.
@@ -76,18 +65,46 @@ Como um usuário eu gostaria de organizar um time.
 * O gerente deve ser capaz de escolher qual grupo de usuários pode remover membros de algum channel.
 * O gerente deve ser capaz de escolher qual grupo de usuários pode ter acesso a estatística do time.
 
+#### US-16
+
+* O usuário deve ser capaz de convidar outros membros enviando convite no email do convidado.
+* O usuário deve ser capaz de enviar a URL do time para algum convidado.
+
 #### US-17
 
-* O membro externo deve ser capaz de criar um time.
-* O membro externo deve ser capaz de fornecer seu email para criar o time.
-* O membro externo deve ser capaz de fornecer seu nome para criar o time.
-* O membro externo deve ser capaz de fornecer o nome do time.
-* O membro externo deve ser capaz de fornecer o objetivo do time.
-* O membro externo deve ser capaz de fornecer o número mínimo e máximo de membros do time.
+* O usuário tem que ser capaz de visualizar as estatísticas do grupo.
+* O usuario tem que ser capaz de visualizar as estatísticas individuais.
+* O usuário deve ser capaz de visualizar as estatísticas de conversas diretas.
+* O usuário deve ser capaz de visualizar as estatísticas dos channels.
+* A autorização de acesso a essas estatísticas deve poder ser personalizada.
+
+#### US-18
+
+* O usuário deve ser capaz de criar um novo channel.
+* O channel deve poder ser achado por outros usuários.
+* Deve ser possível adicionar novos usuários a um channel.
+* Adicionar um channel e adicionar usuários ao channel deve ser limitado pelas permissões do usuário.
 
 ### Tarefas
 
-#### US-13
+#### US-14
+
+* Criar formulário para membro externo fornecer email e nome completo.
+
+* Criar formulário para membro externo fornecer nome, objetivo e número mínimo e máximo do time.
+
+#### US-15
+
+* Criar formulário com seleção do grupo de usuários que pode ter acesso a certas funcionalidades do sistema.
+
+#### US-16
+
+* Criar formulário com endereço de email e nome completo do convidado.
+
+* Criar URL com tempo de expiração para ser usada por um convidado que deseja entrar no time.
+
+
+#### US-17
 
 * Coletar as estatísticas do time.
 
@@ -111,7 +128,7 @@ Como um usuário eu gostaria de organizar um time.
 
 * Adicionar configurações de privacidade a qual irá deixar usuários escolherem se querem essas estatísticas ou não.
 
-#### US-14
+#### US-18
 
 * Criar formulário para criação de um time.
 
@@ -120,19 +137,3 @@ Como um usuário eu gostaria de organizar um time.
 * Criar o channel quando o formulário for preenchido corretamente.
 
 * Adicionar opções para criação de times nas diferentes plataformas do slack.
-
-#### US-15
-
-* Criar formulário com endereço de email e nome completo do convidado.
-
-* Criar URL com tempo de expiração para ser usada por um convidado que deseja entrar no time.
-
-#### US-16
-
-* Criar formulário com seleção do grupo de usuários que pode ter acesso a certas funcionalidades do sistema.
-
-#### US-17
-
-* Criar formulário para membro externo fornecer email e nome completo.
-
-* Criar formulário para membro externo fornecer nome, objetivo e número mínimo e máximo do time.

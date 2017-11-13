@@ -1,6 +1,6 @@
 # Tema: item
 
-## Épico - [EP3] Interagir com item
+## Épico - [EP1] Interagir com item
 
 <p align='justify'>
 Como usuário, eu gostaria de interagir com itens.
@@ -36,7 +36,7 @@ Como usuário, eu gostaria de interagir com itens.
 
 </a>
 
-## Épico - [EP1] Enviar item
+## Épico - [EP2] Enviar item
 
 <p align='justify'>
 Como usuário, eu gostaria de enviar itens.

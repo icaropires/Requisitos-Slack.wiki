@@ -27,15 +27,15 @@
 
 #### Modelagem Ágil
 
+* [Tema Item](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item)
+
 * [Tema App](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-App)
 
-* [Tema Customização](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o)
-
-* [Tema Item](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Item)
+* [Tema Conta](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Conta)
 
 * [Tema Time](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Time)
 
-* [Tema Conta](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Conta)
+* [Tema Customização](https://github.com/icaropires/Requisitos-Slack/wiki/Tema-Customiza%C3%A7%C3%A3o)
 
 #### Modelagem orientada a meta
 
