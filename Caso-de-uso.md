@@ -18,6 +18,7 @@
 + [UC11 - Adicionar reações aos itens](https://github.com/icaropires/Requisitos-Slack/wiki/UC11)
 + [UC13 - Ajustar notificações](https://github.com/icaropires/Requisitos-Slack/wiki/UC13)
 + [UC14 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC14)
++ [UC15 - Criar conta](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)
 + [UC16 - Criar Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC16)
 + [UC17 - Adicionar trecho de código](https://github.com/icaropires/Requisitos-Slack/wiki/UC17)
 + [UC18 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC18)
