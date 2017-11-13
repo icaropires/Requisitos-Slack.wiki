@@ -43,34 +43,34 @@
 | :-------: | :--------------: |:------------:|:--------------------:|:-------------------------:|:--:|:---:|
 | Adicionar Membro ao Time | - | - | - | - | X | X |
 | Adicionar reação aos itens | C02 | - | [US03] | X | - | -|
-| Administrar Permissões | - | - | - | - | X  | X |
-| Ajustar notificações | - | - | - | - | - | X |
-| Atualizar Status | C04 | - | US11 | - | - | - |
+| Administrar Permissões | - | - | - | X | X  | X |
+| Ajustar notificações | - | - | - | X | - | X |
+| Atualizar Status | C04 | - | US11 | X | - | - |
 | Criar App Desktop | - | - | - | X | - | X |
 | Criar App Mobile | - | - | - | X | - | X |
 | Criar Channel | C07 | UC02 | [US14] | - | X | X |
 | Criar Conta | - | - | - | - | X | - |
-| Criar Time | - | - | - | - | X | - |
-| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |
+| Criar Time | - | - | - | X | X | - |
+| Criar App Personalizado | C06 | UC07 | [US08] | X | - | - |
 | Entrar em um Time | C08 | UC04 | US10 | - | - | - |
 | Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
-| Favoritar Item | C01 | - | [US04] | - | X | X |
-| Iniciar Conversa Direta | - | - | - | - | - | X |
-| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |
-| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |
+| Favoritar Item | C01 | - | [US04] | X | X | X |
+| Iniciar Conversa Direta | - | - | - | X | - | X |
+| Iniciar Thread | C09 | UC01 | [US02] | X | - | - |
+| Integrar Ferramentas | C10 | UC09 | [US09] | X | X | X |
 | Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |
 | Logar no Sistema | C14 | UC05 | US12 | - | - | - |
-| Pinar Item  | C13 | UC03 | [US01] | - | - | X |
+| Pinar Item  | C13 | UC03 | [US01] |X | - | X |
 | Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|
 | Acessibilidade | - | - | - | X | - |X|
-| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
-| Customização do Workspace | - | - | [US16] | - | X |X|
-| Eficiência na comunicação | - | - | - | - | X | - |
-| Monitorar Time | - |- | - | - | X |X|
-| Ocultação dos times a externos |-| -| - | - | - | X |
-| Organização do time | - | - | - | - | X |-|
-| Solicitação de Formulário Simples | - | - | - | - | X |X|
-| Suporte a assuntos privados | C12 | - | - | - |-|X|
+| Acesso Rápido a Itens Importantes | - | - | - | X |-|X|
+| Customização do Workspace | - | - | [US16] | X | X |X|
+| Eficiência na comunicação | - | - | - | X | X | - |
+| Monitorar Time | - |- | - | X | X |X|
+| Ocultação dos times a externos |-| -| - | X | - | X |
+| Organização do time | - | - | - | X | X |-|
+| Solicitação de Formulário Simples | - | - | - | X | X |X|
+| Suporte a assuntos privados | C12 | - | - | X |-|X|
 
 ## Projeto Slack - Matriz de Rastreabilidade - Versão corrigida
 
