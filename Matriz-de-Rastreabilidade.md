@@ -123,7 +123,7 @@
 |RF08| Criar Time | - | [UC16] | [US14] | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
 |RF09| Criar App Personalizado | C06 | [UC07] | [US08] | - | - | - |||
 |RF10| Entrar em um Time | C08 | [UC04] | [US11] | - | - | - |||
-|RF11| Enviar Item | C03, C05 | - | [US05], [US06], [US07] | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
+|RF11| Enviar Item | C03, C05 | [UC17], [UC18], [UC19]| [US05], [US06], [US07] | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
 |RF12| Favoritar Item | C01 | [UC19] | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
 |RF13| Iniciar Conversa Direta | - | [UC20]| [US07] | - | - | X |[TL26]|[TLM18], [TLM19]|
 |RF14| Iniciar Thread | C09 | [UC01] | [US02] | - | - | - |||
@@ -452,6 +452,7 @@
 [UC09]: https://github.com/icaropires/Requisitos-Slack/wiki/UC09
 [UC10]: https://github.com/icaropires/Requisitos-Slack/wiki/UC10
 [UC11]: https://github.com/icaropires/Requisitos-Slack/wiki/UC11
+[UC12]: https://github.com/icaropires/Requisitos-Slack/wiki/UC12
 [UC13]: https://github.com/icaropires/Requisitos-Slack/wiki/UC13
 [UC14]: https://github.com/icaropires/Requisitos-Slack/wiki/UC14
 [UC15]: https://github.com/icaropires/Requisitos-Slack/wiki/UC15
@@ -459,3 +460,5 @@
 [UC17]: https://github.com/icaropires/Requisitos-Slack/wiki/UC17
 [UC18]: https://github.com/icaropires/Requisitos-Slack/wiki/UC18
 [UC19]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
+[UC20]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19
+[UC21]: https://github.com/icaropires/Requisitos-Slack/wiki/UC19

@@ -16,6 +16,7 @@
 + [UC09 - Integrar ferramentas](https://github.com/icaropires/Requisitos-Slack/wiki/UC09)
 + [UC10 - Adicionar membro ao Time](https://github.com/icaropires/Requisitos-Slack/wiki/UC10)
 + [UC11 - Adicionar reações aos itens](https://github.com/icaropires/Requisitos-Slack/wiki/UC11)
++ [UC12 - Administrar permissões](https://github.com/icaropires/Requisitos-Slack/wiki/UC11)
 + [UC13 - Ajustar notificações](https://github.com/icaropires/Requisitos-Slack/wiki/UC13)
 + [UC14 - Atualizar status](https://github.com/icaropires/Requisitos-Slack/wiki/UC14)
 + [UC15 - Criar conta](https://github.com/icaropires/Requisitos-Slack/wiki/UC15)
@@ -24,3 +25,4 @@
 + [UC18 - Compartilhar arquivos](https://github.com/icaropires/Requisitos-Slack/wiki/UC18)
 + [UC19 - Enviar mensagem](https://github.com/icaropires/Requisitos-Slack/wiki/UC19)
 + [UC20 - Favoritar Item](https://github.com/icaropires/Requisitos-Slack/wiki/UC20)
++ [UC21 -  Iniciar conversa direta](https://github.com/icaropires/Requisitos-Slack/wiki/UC21)
