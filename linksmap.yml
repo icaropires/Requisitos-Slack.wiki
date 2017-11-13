@@ -50,52 +50,52 @@
 
 - word: feed
   synonymous: feeds
-  link:
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#feed)
   alias: yes
 
 - word: highlight
-  synonymous: realçar
-  link:
+  synonymous: highlights, realçar, ressaltar, evidênciar, destacar, relevar
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
   alias: yes
 
 - word: highlatada
-  synonymous: destacada
-  link:
+  synonymous: highlatadas, destacada, destacadas, realçada, ressaltada, evidenciada
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
   alias: yes
 
 - word: instalado
-  synonymous:
-  link:
+  synonymous: instalados
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#instalado)
   alias: yes
 
 - word: jump to date
   synonymous: pular para data
-  link:
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#jump-to-date)
   alias: yes
 
 - word: logado
-  synonymous:
-  link:
+  synonymous: logados, autenticado, identificado, conectado
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
   alias: yes
 
 - word: make calls
-  synonymous:
-  link:
+  synonymous: fazer chamadas, ligar, realizar chamada de voz
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#make-calls)
   alias: yes
 
 - word: mensagem
-  synonymous: message, messages
-  link:
+  synonymous: mensagens, message, messages
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mensagem)
   alias: yes
 
 - word: mention
-  synonymous: menção
-  link:
+  synonymous: mentions, menção, mensionar, nomear, citar, apontar 
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
   alias: yes
 
 - word: navegador
-  synonymous:
-  link:
+  synonymous: browser 
+  link: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#navegador)
   alias: yes
 
 - word: pinar mensagens
