@@ -5,73 +5,73 @@
 
 ### Backward-from
 
-| RF/RNF | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
-| :----: | :-------: | :----------: | :----------: | :---------------------: |
-|RF01| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] ||
-|RF02| Adicionar Reação aos itens |  |  |  |
-|RF03| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
-|RF04| Ajustar notificações | [RP2], [RP4] | - | [OP], [I], [E] |
-|RF05| Atualizar Status ||||
-|RF06| Criar App Desktop | - | - | [OP], [I], [E] |
-|RF07| Criar App Mobile | - | - | [OP], [I], [E] |
-|RF08| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
-|RF09| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
-|RF10| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
-|RF11| Criar App Personalizado | - | [MA4] | [OP] |
-|RF12| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
-|RF13| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
-|RF14| Favoritar Item | [RP5] | - | [Q], [OP] |
-|RF15| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
-|RF16| Iniciar Thread | [RP6] | - |  [Q], [OP]  |
-|RF17| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I], [E] |
-|RF18| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP], [E] |
-|RF19| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
-|RF20| Pinar Item  | [RP5] | - | [Q], [OP] |
-|RF21| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |
-|RNF13| Acessibilidade | - | - | [OP], [I] |
-|RNF14| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
-|RNF15| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
-|RNF16| Eficiência na comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I], [E] |
-|RNF17| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |
-|RNF18| Ocultação dos times a externos  | - | - | [OP] |
-|RNF19| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
-|RNF20| Solicitação de Formulário Simples | - | - | [OP] |
-|RNF21| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
+| Requisito | Rich Picture | Argumentação | Documento de Elicitação |
+| :-------: | :----------: | :----------: | :---------------------: |
+| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] |
+| Adicionar Reação aos itens |  |  |  |
+| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
+| Ajustar notificações | [RP2], [RP4] | - | [OP], [I], [E] |
+| Atualizar Status ||||
+| Criar App Desktop | - | - | [OP], [I], [E] |
+| Criar App Mobile | - | - | [OP], [I], [E] |
+| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
+| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
+| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+| Criar App Personalizado | - | [MA4] | [OP] |
+| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
+| Favoritar Item | [RP5] | - | [Q], [OP] |
+| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
+| Iniciar Thread | [RP6] | - |  [Q], [OP]  |
+| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I], [E] |
+| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP], [E] |
+| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
+| Pinar Item  | [RP5] | - | [Q], [OP] |
+| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |
+| Acessibilidade | - | - | [OP], [I] |
+| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
+| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
+| Eficiência na comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I], [E] |
+| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |
+| Ocultação dos times a externos  | - | - | [OP] |
+| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
+| Solicitação de Formulário Simples | - | - | [OP] |
+| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
 
 ### Forward-from
 
-| RF/RNF | Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
-| :-----: | :-----------------------: | :------------------: |:--:|:---:|:---:|:---:|:---:|
-|RF01| Adicionar Membro ao Time | - | - | - | - | X | X |
-|RF02| Adicionar reação aos itens | C02 | - | [US03] | X | - | -|
-|RF03| Administrar Permissões | - | - | - | - | X  | X |
-|RF04| Ajustar notificações | - | - | - | - | - | X |
-|RF05| Atualizar Status | C04 | - | US11 | - | - | - |
-|RF06| Criar App Desktop | - | - | - | X | - | X |
-|RF07| Criar App Mobile | - | - | - | X | - | X |
-|RF08| Criar Channel | C07 | UC02 | [US14] | - | X | X |
-|RF09| Criar Conta | - | - | - | - | X | - |
-|RF10| Criar Time | - | - | - | - | X | - |
-|RF11| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |
-|RF12| Entrar em um Time | C08 | UC04 | US10 | - | - | - |
-|RF13| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
-|RF14| Favoritar Item | C01 | - | [US04] | - | X | X |
-|RF15| Iniciar Conversa Direta | - | - | - | - | - | X |
-|RF16| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |
-|RF17| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |
-|RF18| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |
-|RF19| Logar no Sistema | C14 | UC05 | US12 | - | - | - |
-|RF20| Pinar Item  | C13 | UC03 | [US01] | - | - | X |
-|RF21| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|
-|RNF13| Acessibilidade | - | - | - | X | - |X|
-|RNF14| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
-|RNF15| Customização do Workspace | - | - | [US16] | - | X |X|
-|RNF16| Eficiência na comunicação | - | - | - | - | X | - |
-|RNF17| Monitorar Time | - |- | - | - | X |X|
-|RNF18| Ocultação dos times a externos |-| -| - | - | - | X |
-|RNF19| Organização do time | - | - | - | - | X |-|
-|RNF20| Solicitação de Formulário Simples | - | - | - | - | X |X|
-|RNF21| Suporte a assuntos privados | C12 | - | - | - |-|X|
+| Requisito | Cenário / Léxico | Casos de Uso | Histórias de Usuário | Especificação Suplementar | i* | NFR |
+| :-------: | :--------------: |:------------:|:--------------------:|:-------------------------:|:--:|:---:|
+| Adicionar Membro ao Time | - | - | - | - | X | X |
+| Adicionar reação aos itens | C02 | - | [US03] | X | - | -|
+| Administrar Permissões | - | - | - | - | X  | X |
+| Ajustar notificações | - | - | - | - | - | X |
+| Atualizar Status | C04 | - | US11 | - | - | - |
+| Criar App Desktop | - | - | - | X | - | X |
+| Criar App Mobile | - | - | - | X | - | X |
+| Criar Channel | C07 | UC02 | [US14] | - | X | X |
+| Criar Conta | - | - | - | - | X | - |
+| Criar Time | - | - | - | - | X | - |
+| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |
+| Entrar em um Time | C08 | UC04 | US10 | - | - | - |
+| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |
+| Favoritar Item | C01 | - | [US04] | - | X | X |
+| Iniciar Conversa Direta | - | - | - | - | - | X |
+| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |
+| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |
+| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |
+| Logar no Sistema | C14 | UC05 | US12 | - | - | - |
+| Pinar Item  | C13 | UC03 | [US01] | - | - | X |
+| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|
+| Acessibilidade | - | - | - | X | - |X|
+| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|
+| Customização do Workspace | - | - | [US16] | - | X |X|
+| Eficiência na comunicação | - | - | - | - | X | - |
+| Monitorar Time | - |- | - | - | X |X|
+| Ocultação dos times a externos |-| -| - | - | - | X |
+| Organização do time | - | - | - | - | X |-|
+| Solicitação de Formulário Simples | - | - | - | - | X |X|
+| Suporte a assuntos privados | C12 | - | - | - |-|X|
 
 ## Projeto Slack - Matriz de Rastreabilidade - Versão corrigida
 
@@ -79,36 +79,36 @@
 
 | RF/RNF | Requisito | Rich Picture | Argumentação | Documento de Elicitação |
 | :----: | :-------: | :----------: | :----------: | :---------------------: |
-|RF01| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] ||
+|RF01| Adicionar Membro ao Time | [RP1], [RP5], [RP6], [RP7], [RP8] | - | [OP], [I] |
 |RF02| Adicionar Reação aos itens |  |  |  |
 |RF03| Administrar Permissões | [RP4], [RP8] | [MA4] | [OP],[I] |
 |RF04| Ajustar notificações | [RP2], [RP4] | - | [OP], [I], [E] |
 |RF05| Atualizar Status ||||
-|RF06| Criar App Desktop | - | - | [OP], [I], [E] |
-|RF07| Criar App Mobile | - | - | [OP], [I], [E] |
-|RF08| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
-|RF09| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
-|RF10| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
-|RF11| Criar App Personalizado | - | [MA4] | [OP] |
-|RF12| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
-|RF13| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
-|RF14| Favoritar Item | [RP5] | - | [Q], [OP] |
-|RF15| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
-|RF16| Iniciar Thread | [RP6] | - |  [Q], [OP]  |
-|RF17| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I], [E] |
-|RF18| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP], [E] |
-|RF19| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
-|RF20| Pinar Item  | [RP5] | - | [Q], [OP] |
-|RF21| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |
-|RNF13| Acessibilidade | - | - | [OP], [I] |
-|RNF14| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
-|RNF15| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
-|RNF16| Eficiência na comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I], [E] |
-|RNF17| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |
-|RNF18| Ocultação dos times a externos  | - | - | [OP] |
-|RNF19| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
-|RNF20| Solicitação de Formulário Simples | - | - | [OP] |
-|RNF21| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
+|RF06| Criar Channel | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP] |
+|RF07| Criar Conta | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP], [I] |
+|RF08| Criar Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+|RF09| Criar App Personalizado | - | [MA4] | [OP] |
+|RF10| Entrar em um Time | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [OP] |
+|RF11| Enviar Item | [RP1], [RP3], [RP6], [RP7], [RP8] | - | [Q], [OP], [I] |
+|RF12| Favoritar Item | [RP5] | - | [Q], [OP] |
+|RF13| Iniciar Conversa Direta | [RP6] | - | [OP], [I] |
+|RF14| Iniciar Thread | [RP6] | - |  [Q], [OP]  |
+|RF15| Integrar Ferramentas | [RP1], [RP3], [RP7] | [MA4] | [Q], [OP], [I], [E] |
+|RF16| Interagir com Slackbot | [RP7] | [MA1], [MA2] | [OP], [E] |
+|RF17| Logar no Sistema | [RP4], [RP6] | - | [OP], [I] |
+|RF18| Pinar Item  | [RP5] | - | [Q], [OP] |
+|RF19| Visualizar Estatística Geral | [RP3], [RP6], [RP7] | [MA3], [MA4] | [Q], [OP] |
+|RNF01| Acessibilidade | - | - | [OP], [I] |
+|RNF02| Acesso Rápido a Itens Importantes | [RP5] | - | [OP], [I] |
+|RNF03| Suporte plataforma Desktop | - | - | [OP], [I], [E] |
+|RNF04| Suporte plataforma Mobile | - | - | [OP], [I], [E] |
+|RNF05| Customização do Workspace | [RP1], [RP3], [RP7] | [MA4], [MA5] | [OP], [I] |
+|RNF06| Eficiência na comunicação | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP], [I], [E] |
+|RNF07| Monitorar Time | [RP4], [RP8] | [MA3], [MA4] | [OP] |
+|RNF08| Ocultação dos times a externos  | - | - | [OP] |
+|RNF09| Organização do time | [RP1], [RP3], [RP6], [RP7], [RP8] | [MA1] | [OP] |
+|RNF10| Solicitação de Formulário Simples | - | - | [OP] |
+|RNF11| Suporte a assuntos privados | [RP2], [RP4], [RP6] | - | [Q], [OP] |  |
 
 ### Forward-from
 
@@ -119,31 +119,31 @@
 |RF03| Administrar Permissões | - | - | - | - | X  | X |[TL02], [TL03] [TL04] [TL05], [TL06] | [TLM04], [TLM05], [TLM06]|
 |RF04| Ajustar notificações | - | - | - | - | - | X | [TL07], [TL08], [TL09]| [TLM04], [TLM05], [TLM06]|
 |RF05| Atualizar Status | C04 | - | US11 | - | - | - |||
-|RF06| Criar App Desktop | - | - | - | X | - | X |||
-|RF07| Criar App Mobile | - | - | - | X | - | X |||
-|RF08| Criar Channel | C07 | UC02 | [US14] | - | X | X | [TL10]| [TLM08], [TLM09]|
-|RF09| Criar Conta | - | - | - | - | X | - | [TL11] | [TLM10] |
-|RF10| Criar Time | - | - | - | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
-|RF11| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |||
-|RF12| Entrar em um Time | C08 | UC04 | US10 | - | - | - |||
-|RF13| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
-|RF14| Favoritar Item | C01 | - | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
-|RF15| Iniciar Conversa Direta | - | - | - | - | - | X |[TL26]|[TLM18], [TLM19]|
-|RF16| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |||
-|RF17| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |[TL27]||
-|RF18| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |[TL28]|[TLM22], [TLM23]|
-|RF19| Logar no Sistema | C14 | UC05 | US12 | - | - | - |[TL29], [TL30]|[TLM24]|
-|RF20| Pinar Item  | C13 | UC03 | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
-|RF21| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|[TL34], [TL35]||
-|RNF13| Acessibilidade | - | - | - | X | - |X|||
-|RNF14| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|||
-|RNF15| Customização do Workspace | - | - | [US16] | - | X |X|||
-|RNF16| Eficiência na comunicação | - | - | - | - | X | - |||
-|RNF17| Monitorar Time | - |- | - | - | X |X|||
-|RNF18| Ocultação dos times a externos |-| -| - | - | - | X |||
-|RNF19| Organização do time | - | - | - | - | X |-|||
-|RNF20| Solicitação de Formulário Simples | - | - | - | - | X |X|||
-|RNF21| Suporte a assuntos privados | C12 | - | - | - |-|X|||
+|RF06| Criar Channel | C07 | UC02 | [US14] | - | X | X | [TL10]| [TLM08], [TLM09]|
+|RF07| Criar Conta | - | - | - | - | X | - | [TL11] | [TLM10] |
+|RF08| Criar Time | - | - | - | - | X | - | [TL17] | [TLM11], [TLM12], [TLM13]|
+|RF09| Criar App Personalizado | C06 | UC07 | [US08] | - | - | - |||
+|RF10| Entrar em um Time | C08 | UC04 | US10 | - | - | - |||
+|RF11| Enviar Item | C03, C05 | - | US05, US06, US07 | - | X | X |[TL18], [TL19], [TL20], [TL21], [TL22], [TL23], [TL24]|[TLM14]|
+|RF12| Favoritar Item | C01 | - | [US04] | - | X | X |[TL25]|[TLM15], [TLM16], [TLM17]|
+|RF13| Iniciar Conversa Direta | - | - | - | - | - | X |[TL26]|[TLM18], [TLM19]|
+|RF14| Iniciar Thread | C09 | UC01 | [US02] | - | - | - |||
+|RF15| Integrar Ferramentas | C10 | UC09 | [US09] | - | X | X |[TL27]||
+|RF16| Interagir com Slackbot | C11 | UC06 | [US15] | - | - | - |[TL28]|[TLM22], [TLM23]|
+|RF17| Logar no Sistema | C14 | UC05 | US12 | - | - | - |[TL29], [TL30]|[TLM24]|
+|RF18| Pinar Item  | C13 | UC03 | [US01] | - | - | X |[TL32], [TL33]|[TLM25], [TLM26]|
+|RF19| Visualizar Estatística Geral | C15 | UC08 | [US13] | X |-|X|[TL34], [TL35]||
+|RNF01| Acessibilidade | - | - | - | X | - |X|||
+|RNF02| Acesso Rápido a Itens Importantes | - | - | - | - |-|X|||
+|RNF03| Suporte plataforma Desktop | - | - | - | X | - | X |||
+|RNF04| Suporte plataforma Mobile | - | - | - | X | - | X ||[TLM07]|
+|RNF05| Customização do Workspace | - | - | [US16] | - | X |X|||
+|RNF06| Eficiência na comunicação | - | - | - | - | X | - |||
+|RNF07| Monitorar Time | - |- | - | - | X |X|||
+|RNF08| Ocultação dos times a externos |-| -| - | - | - | X |||
+|RNF09| Organização do time | - | - | - | - | X |-|||
+|RNF10| Solicitação de Formulário Simples | - | - | - | - | X |X|||
+|RNF11| Suporte a assuntos privados | C12 | - | - | - |-|X||||
 
 
 ## Telas - Desktop/Web
