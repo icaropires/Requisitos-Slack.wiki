@@ -684,7 +684,7 @@ Objeto
 ### Sinônimo(s)
 [trecho de código]
 
-<a name="a">
+<a name="abcd">
 
 ## Slack
 
@@ -982,7 +982,7 @@ Organizar [channels] e espaço das [mensagens] na interface do [Slack].
 [snippet]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
 [trecho de código]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
 
-[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#a
+[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#abcd
 
 [slackbot]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slackbot
 
