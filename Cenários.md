@@ -684,8 +684,12 @@ Objeto
 ### Sinônimo(s)
 [trecho de código]
 
+<a name="a">
 
 ## Slack
+
+</a>
+
 ### Noção
 Software para organização e comunicação corporativa ou em projetos de menor porte.
 
@@ -978,7 +982,7 @@ Organizar [channels] e espaço das [mensagens] na interface do [Slack].
 [snippet]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
 [trecho de código]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
 
-[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slack
+[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#a
 
 [slackbot]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slackbot
 
