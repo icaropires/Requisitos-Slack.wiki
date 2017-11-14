@@ -234,7 +234,7 @@
 # A
 
 
-## [Analytics]
+## Analytics
 ### Noção 	
 O campo responsável pela análise e interpretação de dados.
 
@@ -247,9 +247,9 @@ Prover informações relevantes aos membros/gerentes de um grupo de trabalho.
 ### Sinônimo(s)
  [estatística], [estatísticas], [analytic]
 
-## [Arquivo]
+## Arquivo
 
-## [Arquivo]
+## Arquivo
 ### Noção
 Uma [mensagem], [arquivo] de texto, [arquivo] de áudio, código, etc.
 
@@ -265,7 +265,7 @@ Pessoas trabalhando num projeto geralmente precisam enviar entre si [arquivos] p
 # C
 
 
-## [Channel]
+## Channel
 ### Noção
 [Channels] são [canais] de comunicação de um [time] do [Slack] no qual cada [time] pode ter vários [channels] podendo esses serem privados para alguns [usuários] ou não.
 
@@ -279,7 +279,7 @@ Dividir grupos em subgrupos com objetivos mais específicos.
 [canal], [canais], [channels]
 
 
-## [Collapse]
+## Collapse
 ### Noção
 Possibilidade de [estreitar] todos os [arquivos] de um [canal] atual.
 
@@ -293,7 +293,7 @@ Verbo
 [estreitar], [estreitado], [estreitados], [diminuir], [colapsar], [colapsado], [colapsados]
 
 
-## [Comentado]
+## Comentado
 ### Noção
 [Mensagem]/[post]/[arquivo] que recebeu um [comentário].
 
@@ -307,7 +307,7 @@ Textos relacionados a [mensagem]/[post]/[arquivo] ficam relacionados a ele na [c
 [commented], [comentados]
 
 
-## [Comentário]
+## Comentário
 ### Noção
 [Trecho de texto] que algum [usuário] escreveu relacionado ao objeto que está sendo [comentado]
 
@@ -321,7 +321,7 @@ Organização de texto relacionado a um objeto específico ([mensagem]/[arquivo]
 [comment], [comments], [comentários]
 
 
-## [Conversa direta]
+## Conversa direta
 ### Noção
 Conversa privada com outro [usuário] do [slack].
 
@@ -337,7 +337,7 @@ Poder conversar diretamente com outro [usuário] que esteja no mesmo [time] que 
 # E
 
 
-## [Edit message]
+## Edit message
 ### Noção
 Membros de um [time] podem [editar mensagens] enviadas por ele anteriormente.
 
@@ -350,7 +350,7 @@ Modificar [mensagem] enviada.
 ### Sinônimo(s)
  [editar mensagem], [editar mensagens], [edit messages]
 
-## [Emojis]
+## Emojis
 ### Noção
 Símbolos que transmitem uma ideia, palavra ou frase.
 
@@ -364,7 +364,7 @@ Membros de um [time] podem expressar ideias, reações, palavras ou frases atrav
  [emoji], [carinhas], [emojisar]
 
 
-## [Expand]
+## Expand
 ### Noção
 Possibilidade de [expandir] todos os [arquivos] de um [canal] atual.
 
@@ -380,7 +380,7 @@ Verbo
 # F
 
 
-## [Feed]
+## Feed
 ### Noção
 Adicionar um [feed] do diretório de aplicativos
 
@@ -396,7 +396,7 @@ Manter membros informados sobre assuntos relacionados ao [time].
 # H
 
 
-## [Highlight]
+## Highlight
 ### Noção
 Os [highlights] são uma forma de atualizar um [usuário] de maneira mais rápida sobre assuntos importantes de [mensagens] que ele ainda não visualizou. Eles se baseiam na atividade individual de cada [usuário] (na interação com apps, outras pessoas e [channels] que ocorrem regularmente e nas [mensagens] starradas) ou na atividade não acompanhada de um [channel], ou seja, quando um [usuário] não visualiza um [channel] há um tempo razoável e as [mensagens] importantes enviadas são highlightadas para agilizar a atualização da pessoa acerca dos assuntos já abordados. Individualmente, são mostradas na seção “all unreads” e no contexto de um [channel] no próprio local onde as [mensagens] são exibidas.
 
@@ -410,7 +410,7 @@ Facilitar acompanhamento de decisões passadas.
 [realçar]
 
 
-## [Highlatada]
+## Highlatada
 ### Noção
 Adjetivo usado para descrever [mensagens] que foram [marcadas] pois não foram lidas por algum [usuário].
 
@@ -426,7 +426,7 @@ Atualizar [usuário] sobre assuntos passados não lidos.
 # I
 
 
-## [Instalado]
+## Instalado
 ### Noção
 Software o qual foi realizada a operação de instalação nele em um dispositivo.
 
@@ -442,7 +442,7 @@ installed
 # J
 
 
-## [Jump to date]
+## Jump to date
 ### Noção
 Ir para uma data específica na linha do tempo do [slack].
 
@@ -458,7 +458,7 @@ Verbo
 # L
 
 
-## [Logado]
+## Logado
 ### Noção
 Alguém que realizou o login
 
@@ -474,7 +474,7 @@ logged
 # M
 
 
-## [Make Calls]
+## Make Calls
 ### Noção
 Membros de um [time] realizam chamadas de voz ou vídeo com qualquer membro do seu [time], seja dentro de [canais] ou através de [mensagens] diretas.
 
@@ -488,7 +488,7 @@ Iniciar uma chamada de voz ou vídeo utilizando o ícone do telefone existente n
 [ligar]
 
 
-## [Mensagem]
+## Mensagem
 ### Noção
 Texto enviado por um membro em um [channel] que transmite uma ideia ou opinião.
 
@@ -504,7 +504,7 @@ Objeto
 [message], [messages]
 
 
-## [Mention]
+## Mention
 ### Noção
 Membros de um [time] podem mencionar outros [usuários], [channels] ou todos do [time] fazendo [menção] a eles através do caractere '@'.
 
@@ -521,7 +521,7 @@ Registrar menções a algum [usuário] para posterior consulta.
 # N
 
 
-## [Navegador]
+## Navegador
 ### Noção
 Software utilizado para navegar na internet
 
@@ -551,7 +551,7 @@ Fácil acesso posterior aos itens por todo o [channel]/pessoas envolvidas na [co
 [pin]
 
 
-## [Post]
+## Post
 ### Noção
 Um [post] é uma maneira de criar e compartilhar conteúdos (como planos de projeto, por exemplo) diretamente no [Slack]. Nele, existem as opções de permitir que outras pessoas colaborem e criar um link público que pode ser visualizado em um [navegador].
 
@@ -565,7 +565,7 @@ Permite trabalho cooperativo em um projeto maior do que uma [mensagem], oferecen
 [posts], [postar]
 
 
-## [Pricing]
+## Pricing
 ### Noção
 Modalidade de pagamento do [usuário].
 
@@ -581,7 +581,7 @@ De acordo com o [pricing] do [usuário], ele pode ter acesso a mais ou menos rec
 # Q
 
 
-## [Quebra Automática de linha]
+## Quebra Automática de linha
 ### Noção
 Quando se escreve uma linha muito longa, no caso do uso do [wrap], em certo ponto dela, ela será quebrada e dividida em duas ou mais. No caso disso ser feito automaticamente, o próprio [slack] o fará em trechos de código ou de texto.
 
@@ -610,7 +610,7 @@ Poder expressar sentimentos relacionados a [mensagem] através de [emojis].
 ### Sinônimo(s)
 reações à [mensagem], [reagir]
 
-## [Realçada]
+## Realçada
 ### Noção
 Adjetivo usado para descrever [mensagens] que foram [marcadas] pois não foram lidas por algum [usuário].
 
@@ -624,7 +624,7 @@ Atualizar [usuário] sobre assuntos passados não lidos.
 [realçadas], [highlitada], [highlatadas], [destacada], [destacadas], [marcada], [marcadas]
 
 
-## [Reminder]
+## Reminder
 ### Noção
 Um [usuário] utiliza o [slackbot] para ele lembrar ele mesmo ou outro [usuário] de algo importante.
 
@@ -641,7 +641,7 @@ Objeto
 # S
 
 
-## [Search]
+## Search
 ### Noção
 [Busca] de [mensagens] ou [arquivo] realizadas por um [usuário].
 
@@ -655,7 +655,7 @@ Verbo
 [busca], [pesquisa]
 
 
-## [Shared]
+## Shared
 ### Noção
 [arquivo]/[post]/code [snippet] que foi enviado em alguma [conversa direta]/[channel] com disponibilidade para que outros [usuários] possam visualizar o conteúdo.
 
@@ -669,7 +669,7 @@ Outros [usuários] podem visualizar e baixar o conteúdo que está [shared].
 [compartilhado], [compartilhados]
 
 
-## [Snippet]
+## Snippet
 
 ### Noção
 [Mensagens] com suporte para sintaxe de códigos e formatação de texto.
@@ -685,7 +685,7 @@ Objeto
 [trecho de código]
 
 
-## [Slack]
+## Slack
 ### Noção
 Software para organização e comunicação corporativa ou em projetos de menor porte.
 
@@ -698,7 +698,7 @@ Ferramento do qual o projeto se trata.
 ### Sinônimo(s)
 
 
-## [Slackbot]
+## Slackbot
 ### Noção
 Bot do [slack] utilizado para algumas finalidades dentro do aplicativo, como tirar dúvidas, definir respostas personalizadas, etc.
 
@@ -711,7 +711,7 @@ Aumentar interação dos [usuários] com o aplicativo.
 ### Sinônimo(s)
 
 
-## [Snoozar]
+## Snoozar
 ### Noção
 Membros de um [time] podem ativar o modo [cochilar] no [Slack], para quando precisarem de um tempo de inatividade.
 
@@ -725,7 +725,7 @@ Notificações serão desabilitadas enquanto o modo [cochilar] estiver ativado
 [cochilar], [sonecar] (https://www.conjugacao.com.br/verbo-[sonecar]/)
 
 
-## [Starrar]
+## Starrar
 ### Noção
 [Channels] e [mensagens] starradas ficam [marcadas] para um [usuário] no campo "[Starred] Items" para posterior visualização.
 
@@ -741,7 +741,7 @@ Marcar [mensagens] ou [channels] como importante pessoalmente, além da possibil
 # T
 
 
-## [Threads]
+## Threads
 ### Noção
 [Threads] são assuntos em paralelo dentro de um [channel] que podem ser iniciadas a partir de alguma [mensagem] enviada.
 
@@ -755,7 +755,7 @@ Objeto
 Organizar conversas específicas em assuntos separados.
 
 
-## [Time]
+## Time
 ### Noção
 Grupo no [Slack] formado de [channels], membros do [time] e administradores.
 
@@ -769,7 +769,7 @@ Utilizar o [Slack].
 [team], [teams], [times]
 
 
-## [Título]
+## Título
 ### Noção
 Expressão que identifica um conteúdo.
 
@@ -784,7 +784,7 @@ Dá ideia do conteúdo.
 [title], [titles], [títulos]
 
 
-## [Trecho de código]
+## Trecho de código
 ### Noção
 Apenas uma parte de um código de programação, marcação, etc.
 
@@ -800,7 +800,7 @@ code [snippet], text [snippet], [trecho de texto]
 # U
 
 
-## [Usuário]
+## Usuário
 ### Noção
 Pessoa(s) que esta(ão) usando o [slack] no momento
 
@@ -816,7 +816,7 @@ Irá realizar todas as ações no [slack], em grupo ou não.
 # W
 
 
-## [Workspace]
+## Workspace
 ### Noção  
 Àrea de trabalho que agrupa vários [channels] de uma equipe.
 
@@ -829,156 +829,156 @@ Organizar [channels] e espaço das [mensagens] na interface do [Slack].
 ### Sinônimo(s)
 [área de trabalho], [área de trabalho], [workspaces]
 
-[analytics]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#analytics
-[estatística]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#analytics
-[estatísticas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#analytics
-[analytic]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#analytics
+[analytics]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#analytics
+[estatística]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#analytics
+[estatísticas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#analytics
+[analytic]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#analytics
 
-[arquivo]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#arquivo
-[file]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#arquivo
-[arquivos]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#arquivo
-[files]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#arquivo
+[arquivo]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#arquivo
+[file]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#arquivo
+[arquivos]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#arquivo
+[files]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#arquivo
 
-[channel]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#channel
-[canal]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#channel
-[canais]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#channel
-[channels]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#channel
+[channel]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#channel
+[canal]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#channel
+[canais]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#channel
+[channels]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#channel
 
-[collapse]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[estreitar]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[estreitado]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[estreitados]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[diminuir]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[colapsar]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[colapsado]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
-[colapsados]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#collapse
+[collapse]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[estreitar]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[estreitado]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[estreitados]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[diminuir]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[colapsar]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[colapsado]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
+[colapsados]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#collapse
 
-[comentado]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#comentado
-[commented]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#comentado
-[comentados]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#comentado
+[comentado]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#comentado
+[commented]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#comentado
+[comentados]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#comentado
 
-[comentário]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#coment%C3%A1rio
-[comment]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#coment%C3%A1rio
-[comments]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#coment%C3%A1rio
-[comentários]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#coment%C3%A1rio
+[comentário]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#coment%C3%A1rio
+[comment]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#coment%C3%A1rio
+[comments]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#coment%C3%A1rio
+[comentários]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#coment%C3%A1rio
 
-[conversa direta]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#conversa-direta
-[conversas diretas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#conversa-direta
-[direct messages]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#conversa-direta
-[direct message]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#conversa-direta
+[conversa direta]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#conversa-direta
+[conversas diretas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#conversa-direta
+[direct messages]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#conversa-direta
+[direct message]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#conversa-direta
 
-[edit message]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#edit-[message]
-[editar mensagem]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#edit-[message]
-[editar mensagens]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#edit-[message]
-[edit messages]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#edit-[message]
+[edit message]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#edit-message
+[editar mensagem]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#edit-message
+[editar mensagens]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#edit-message
+[edit messages]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#edit-message
 
-[emojis]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#emojis
-[emoji]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#emojis
-[carinhas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#emojis
-[emojisar]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#emojis
+[emojis]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#emojis
+[emoji]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#emojis
+[carinhas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#emojis
+[emojisar]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#emojis
 
-[expand]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#expand
-[expandir]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#expand
-[expandido]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#expand
-[irá expandir]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#expand
-[expandirá]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#expand
+[expand]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
+[expandir]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
+[expandido]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
+[irá expandir]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
+[expandirá]: https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#expand
 
-[feed]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#feed)
-[feeds]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#feed)
+[feed]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#feed)
+[feeds]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#feed)
 
-[highlight]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[highlights]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[realçar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[ressaltar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[evidênciar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[destacar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
-[relevar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlight)
+[highlight]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[highlights]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[realçar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[ressaltar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[evidênciar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[destacar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
+[relevar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlight)
 
-[highlatada]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[highlatadas]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[destacada]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[destacadas]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[realçada]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[ressaltada]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
-[evidenciada]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#highlatada)
+[highlatada]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[highlatadas]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[destacada]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[destacadas]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[realçada]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[ressaltada]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
+[evidenciada]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#highlatada)
 
-[instalado]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#instalado)
-[instalados]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#instalado)
+[instalado]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#instalado)
+[instalados]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#instalado)
 
-[jump to date]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#jump-to-date)
-[pular para data]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#jump-to-date)
+[jump to date]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#jump-to-date)
+[pular para data]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#jump-to-date)
 
-[logado]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#logado)
-[logados]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#logado)
-[autenticado]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#logado)
-[identificado]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#logado)
-[conectado]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#logado)
+[logado]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
+[logados]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
+[autenticado]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
+[identificado]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
+[conectado]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#logado)
 
-[make calls]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#make-calls)
-[fazer chamadas]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#make-calls)
-[ligar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#make-calls)
-[realizar chamada de voz]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#make-calls)
+[make calls]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#make-calls)
+[fazer chamadas]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#make-calls)
+[ligar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#make-calls)
+[realizar chamada de voz]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#make-calls)
 
-[mensagem]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mensagem)
-[mensagens]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mensagem)
-[message]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mensagem)
-[messages]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mensagem)
+[mensagem]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mensagem)
+[mensagens]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mensagem)
+[message]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mensagem)
+[messages]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mensagem)
 
-[mention]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[mentions]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[menção]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[mensionar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[nomear]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[citar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
-[apontar]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#mention)
+[mention]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[mentions]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[menção]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[mensionar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[nomear]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[citar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
+[apontar]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#mention)
 
-[navegador]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#navegador)
-[browser]: (https://github.com/icaropires/Requisitos-[Slack]/wiki/Cen%C3%A1rios#navegador)
+[navegador]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#navegador)
+[browser]: (https://github.com/icaropires/Requisitos-Slack/wiki/Cen%C3%A1rios#navegador)
 
-[pinar mensagens]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#pin
-[pin]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#pin
+[pinar mensagens]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pin
+[pin]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pin
 
-[post]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#post
-[posts]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#post
-[postar]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#post
+[post]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#post
+[posts]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#post
+[postar]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#post
 
-[pricing]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#pricing
-[preço]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#pricing
-[precificação]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#pricing
+[pricing]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pricing
+[preço]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pricing
+[precificação]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#pricing
 
-[quebra automática de linha]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#quebra-automática-de-linha
-[wrap]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#quebra-automática-de-linha
-[line break]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#quebra-automática-de-linha
+[quebra automática de linha]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#quebra-automática-de-linha
+[wrap]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#quebra-automática-de-linha
+[line break]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#quebra-automática-de-linha
 
-[reação à mensagem]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reação-à-mensagem
-[reações à mensagem]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reação-à-mensagem
-[reagir]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reação-à-mensagem
+[reação à mensagem]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reação-à-mensagem
+[reações à mensagem]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reação-à-mensagem
+[reagir]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reação-à-mensagem
 
-[realçada]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[realçadas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[highlitada]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[highlatadas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[destacada]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[destacadas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[marcada]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
-[marcadas]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reaçalda
+[realçada]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[realçadas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[highlitada]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[highlatadas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[destacada]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[destacadas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[marcada]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
+[marcadas]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reaçalda
 
-[reminder]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reminder
-[lembrete]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reminder
-[lembretes]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#reminder
+[reminder]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reminder
+[lembrete]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reminder
+[lembretes]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#reminder
 
-[search]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#search
-[busca]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#search
-[pesquisa]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#search
+[search]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#search
+[busca]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#search
+[pesquisa]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#search
 
-[shared]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#shared
-[compartilhado]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#shared
-[compartilhados]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#shared
+[shared]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#shared
+[compartilhado]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#shared
+[compartilhados]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#shared
 
-[snippet]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#snippet
-[trecho de código]: https://github.com/icaropires/Requisitos-[Slack]/wiki/Cenários#snippet
+[snippet]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
+[trecho de código]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#snippet
 
-[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slack
+[slack]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#user-content-slack
 
 [slackbot]: https://github.com/icaropires/Requisitos-Slack/wiki/Cenários#slackbot
 
